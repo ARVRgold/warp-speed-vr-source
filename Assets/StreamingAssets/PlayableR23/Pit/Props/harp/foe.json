@@ -1,0 +1,53 @@
+{
+ "id": "harp",
+ "title": "HARP",
+ "card": "",
+ "floor": 9,
+ "size": 9.0,
+ "radius": 3.0,
+ "height": 9.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "peg": {
+   "bone": "root",
+   "at": [
+    0.0164,
+    6.4497,
+    0.0
+   ]
+  },
+  "foot": {
+   "bone": "root",
+   "at": [
+    0.0164,
+    3.5702,
+    0.0
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    -0.447,
+    -0.1232,
+    0.4021
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 10474
+}

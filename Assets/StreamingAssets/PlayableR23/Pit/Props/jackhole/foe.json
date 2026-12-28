@@ -1,0 +1,37 @@
+{
+ "id": "jackhole",
+ "title": "JACKHOLE",
+ "card": "",
+ "floor": 11,
+ "size": 2.0,
+ "radius": 1.0,
+ "height": 2.0,
+ "accent": [
+  1.0,
+  0.839,
+  0.102
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "hole": {
+   "bone": "body",
+   "at": [
+    0.0,
+    -0.16,
+    0.3
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 2072
+}

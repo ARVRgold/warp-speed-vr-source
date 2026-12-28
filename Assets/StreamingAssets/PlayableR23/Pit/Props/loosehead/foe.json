@@ -1,0 +1,45 @@
+{
+ "id": "loosehead",
+ "title": "LOOSEHEAD",
+ "card": "",
+ "floor": 8,
+ "size": 0.45,
+ "radius": 0.135,
+ "height": 0.45,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "grip": {
+   "bone": "hairT",
+   "at": [
+    0.0,
+    0.035,
+    0.0
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.005,
+    0.14
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 3336
+}

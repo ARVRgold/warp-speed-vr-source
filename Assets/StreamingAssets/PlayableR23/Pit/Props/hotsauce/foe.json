@@ -1,0 +1,37 @@
+{
+ "id": "hotsauce",
+ "title": "HOT SAUCE",
+ "card": "One squeeze and everybody cries.",
+ "floor": 0,
+ "size": 0.42,
+ "radius": 0.09,
+ "height": 0.42,
+ "accent": [
+  1.0,
+  0.353,
+  0.122
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.095,
+    0.024
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 6616
+}

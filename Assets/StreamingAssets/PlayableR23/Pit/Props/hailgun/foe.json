@@ -1,0 +1,37 @@
+{
+ "id": "hailgun",
+ "title": "HAILGUN",
+ "card": "",
+ "floor": 5,
+ "size": 2.2,
+ "radius": 0.66,
+ "height": 2.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "mouth": {
+   "bone": "mouth",
+   "at": [
+    0.0,
+    0.0,
+    0.16
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 5912
+}

@@ -1,0 +1,53 @@
+{
+ "id": "jackhammer",
+ "title": "THE JACKHAMMER",
+ "card": "Finds an input. Any input.",
+ "floor": 10,
+ "size": 1.2,
+ "radius": 0.22,
+ "height": 1.2,
+ "accent": [
+  1.0,
+  0.478,
+  0.165
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "gripL": {
+   "bone": "root",
+   "at": [
+    -0.42,
+    0.0,
+    0.0
+   ]
+  },
+  "gripR": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "tip": {
+   "bone": "bit",
+   "at": [
+    0.0,
+    -0.35,
+    0.0
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 5464
+}

@@ -1,0 +1,28 @@
+{
+ "id": "bubblering",
+ "title": "BUBBLERING",
+ "card": "",
+ "floor": 6,
+ "size": 1.6,
+ "radius": 0.48,
+ "height": 1.6,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "shot",
+ "triangles": 1608
+}

@@ -1,0 +1,53 @@
+{
+ "id": "harpgrip",
+ "title": "THE LAST STRING",
+ "card": "Pull. He is asleep and he bites.",
+ "floor": 9,
+ "size": 0.52,
+ "radius": 0.24,
+ "height": 0.2,
+ "accent": [
+  0.208,
+  0.91,
+  1.0
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "string": {
+   "bone": "str",
+   "at": [
+    0.0,
+    0.0,
+    0.105
+   ]
+  },
+  "gripL": {
+   "bone": "root",
+   "at": [
+    -0.125,
+    0.0,
+    0.0
+   ]
+  },
+  "gripR": {
+   "bone": "root",
+   "at": [
+    0.125,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 2572
+}

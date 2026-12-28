@@ -1,0 +1,37 @@
+{
+ "id": "lamp_pumpkin",
+ "title": "LAMP PUMPKIN",
+ "card": "",
+ "floor": 8,
+ "size": 0.5,
+ "radius": 0.15,
+ "height": 0.5,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "lamp": {
+   "bone": "all",
+   "at": [
+    0.0,
+    0.19,
+    0.05
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 2260
+}

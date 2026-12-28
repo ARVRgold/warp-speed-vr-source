@@ -1,0 +1,77 @@
+{
+ "id": "bow",
+ "title": "THE BOW",
+ "card": "Two necks, one string, no manners.",
+ "floor": 9,
+ "size": 1.12,
+ "radius": 0.2,
+ "height": 1.12,
+ "accent": [
+  0.208,
+  0.91,
+  1.0
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "nock": {
+   "bone": "nock",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "rest": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.085,
+    0.03
+   ]
+  },
+  "tip1": {
+   "bone": "bU",
+   "at": [
+    0.0,
+    0.173,
+    -0.18
+   ]
+  },
+  "tip2": {
+   "bone": "bD",
+   "at": [
+    0.0,
+    -0.268,
+    -0.212
+   ]
+  },
+  "sight": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.222,
+    0.014
+   ]
+  },
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.0,
+    0.046
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 6957
+}

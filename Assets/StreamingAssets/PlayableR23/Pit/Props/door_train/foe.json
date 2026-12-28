@@ -1,0 +1,29 @@
+{
+ "id": "door_train",
+ "title": "NIGHT TRAIN",
+ "card": "",
+ "floor": 10,
+ "size": 2.1,
+ "radius": 0.6,
+ "height": 2.1,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "door",
+ "triangles": 3996,
+ "wide": 1.2
+}

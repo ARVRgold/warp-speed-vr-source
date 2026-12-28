@@ -1,0 +1,45 @@
+{
+ "id": "heart",
+ "title": "HEART",
+ "card": "",
+ "floor": 6,
+ "size": 3.0,
+ "radius": 0.8999999999999999,
+ "height": 3.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "cone": {
+   "bone": "cone",
+   "at": [
+    0.0,
+    0.0,
+    0.25
+   ]
+  },
+  "mouth": {
+   "bone": "cone",
+   "at": [
+    0.0,
+    0.0,
+    0.35
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 6812
+}

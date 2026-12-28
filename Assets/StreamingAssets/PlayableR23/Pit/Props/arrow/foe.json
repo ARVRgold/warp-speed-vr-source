@@ -1,0 +1,28 @@
+{
+ "id": "arrow",
+ "title": "ARROW",
+ "card": "",
+ "floor": 9,
+ "size": 0.76,
+ "radius": 0.22799999999999998,
+ "height": 0.76,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "shot",
+ "triangles": 954
+}

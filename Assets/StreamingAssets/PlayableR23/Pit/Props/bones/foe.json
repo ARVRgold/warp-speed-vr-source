@@ -1,0 +1,53 @@
+{
+ "id": "bones",
+ "title": "BONES",
+ "card": "",
+ "floor": 8,
+ "size": 2.4,
+ "radius": 0.72,
+ "height": 1.5,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "bone1": {
+   "bone": "b1",
+   "at": [
+    0.0,
+    0.5296,
+    0.2495
+   ]
+  },
+  "bone2": {
+   "bone": "b2",
+   "at": [
+    0.0,
+    0.5296,
+    0.2223
+   ]
+  },
+  "bone3": {
+   "bone": "b3",
+   "at": [
+    0.0,
+    0.6316,
+    0.2386
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 5724
+}

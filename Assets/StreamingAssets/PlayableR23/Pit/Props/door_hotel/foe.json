@@ -1,0 +1,29 @@
+{
+ "id": "door_hotel",
+ "title": "DOOR HOTEL",
+ "card": "",
+ "floor": 8,
+ "size": 3.0,
+ "radius": 1.35,
+ "height": 3.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "door",
+ "triangles": 4576,
+ "wide": 2.4
+}

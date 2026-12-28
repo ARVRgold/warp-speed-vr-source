@@ -1,0 +1,53 @@
+{
+ "id": "lever_big",
+ "title": "LEVER BIG",
+ "card": "",
+ "floor": 7,
+ "size": 1.5,
+ "radius": 0.44999999999999996,
+ "height": 1.5,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "grip": {
+   "bone": "lever",
+   "at": [
+    0.0,
+    0.9,
+    0.0
+   ]
+  },
+  "gripL": {
+   "bone": "lever",
+   "at": [
+    -0.2,
+    0.9,
+    0.0
+   ]
+  },
+  "gripR": {
+   "bone": "lever",
+   "at": [
+    0.2,
+    0.9,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 6460
+}

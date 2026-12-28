@@ -1,0 +1,45 @@
+{
+ "id": "maw",
+ "title": "MAW",
+ "card": "",
+ "floor": 6,
+ "size": 5.2,
+ "radius": 1.56,
+ "height": 3.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "mic": {
+   "bone": "mic",
+   "at": [
+    0.0,
+    -1.78,
+    0.0
+   ]
+  },
+  "throat": {
+   "bone": "all",
+   "at": [
+    0.0,
+    -0.2,
+    -2.6
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 9622
+}

@@ -1,0 +1,37 @@
+{
+ "id": "michead",
+ "title": "MIC DROP",
+ "card": "",
+ "floor": 0,
+ "size": 0.24,
+ "radius": 0.12,
+ "height": 0.24,
+ "accent": [
+  1.0,
+  0.247,
+  0.549
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "cable": {
+   "bone": "skull",
+   "at": [
+    0.0,
+    0.12,
+    0.0
+   ]
+  }
+ },
+ "kind": "thing",
+ "triangles": 4966
+}

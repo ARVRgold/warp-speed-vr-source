@@ -1,0 +1,45 @@
+{
+ "id": "hookring",
+ "title": "HOOKRING",
+ "card": "",
+ "floor": 10,
+ "size": 0.9,
+ "radius": 0.27,
+ "height": 0.95,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "hook": {
+   "bone": "ring",
+   "at": [
+    0.0,
+    -0.58,
+    0.02
+   ]
+  },
+  "tip": {
+   "bone": "ring",
+   "at": [
+    0.0,
+    -0.33,
+    0.02
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 2160
+}

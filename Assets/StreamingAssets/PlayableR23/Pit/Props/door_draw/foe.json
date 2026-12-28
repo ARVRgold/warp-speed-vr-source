@@ -1,0 +1,46 @@
+{
+ "id": "door_draw",
+ "title": "DRAWBRIDGE",
+ "card": "",
+ "floor": 9,
+ "size": 3.84,
+ "radius": 1.6,
+ "height": 3.84,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "chain1": {
+   "bone": "leaf",
+   "at": [
+    -1.42,
+    3.86,
+    0.02
+   ]
+  },
+  "chain2": {
+   "bone": "leaf",
+   "at": [
+    1.42,
+    3.86,
+    0.02
+   ]
+  }
+ },
+ "kind": "door",
+ "triangles": 6974,
+ "wide": 3.2
+}

@@ -1,0 +1,53 @@
+{
+ "id": "car4",
+ "title": "CAR4",
+ "card": "",
+ "floor": 10,
+ "size": 3.8,
+ "radius": 1.19,
+ "height": 2.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "roof": {
+   "bone": "body",
+   "at": [
+    0.0,
+    1.27,
+    0.1
+   ]
+  },
+  "hood": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.7,
+    1.15
+   ]
+  },
+  "back": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.45,
+    -1.92
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 4528
+}

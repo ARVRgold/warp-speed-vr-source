@@ -1,0 +1,37 @@
+{
+ "id": "dartboard",
+ "title": "DARTBOARD",
+ "card": "",
+ "floor": 7,
+ "size": 1.8,
+ "radius": 0.54,
+ "height": 1.8,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "mouth": {
+   "bone": "all",
+   "at": [
+    0.0,
+    -0.8,
+    0.18
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 2040
+}

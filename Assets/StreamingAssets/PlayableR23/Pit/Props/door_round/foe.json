@@ -1,0 +1,29 @@
+{
+ "id": "door_round",
+ "title": "IRIS",
+ "card": "",
+ "floor": 7,
+ "size": 2.4,
+ "radius": 1.08,
+ "height": 2.4,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "door",
+ "triangles": 3568,
+ "wide": 2.4
+}

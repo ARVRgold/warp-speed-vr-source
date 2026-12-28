@@ -1,0 +1,28 @@
+{
+ "id": "buttonshot",
+ "title": "BUTTONSHOT",
+ "card": "",
+ "floor": 11,
+ "size": 0.5,
+ "radius": 0.15,
+ "height": 0.5,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "shot",
+ "triangles": 180
+}

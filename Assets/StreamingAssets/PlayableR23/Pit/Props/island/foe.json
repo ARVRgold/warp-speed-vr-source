@@ -1,0 +1,28 @@
+{
+ "id": "island",
+ "title": "ISLAND",
+ "card": "",
+ "floor": 3,
+ "size": 2.8,
+ "radius": 0.84,
+ "height": 0.8,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "scene",
+ "triangles": 6392
+}

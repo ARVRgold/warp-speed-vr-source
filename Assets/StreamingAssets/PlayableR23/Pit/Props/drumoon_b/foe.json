@@ -1,0 +1,37 @@
+{
+ "id": "drumoon_b",
+ "title": "DRUMOON B",
+ "card": "",
+ "floor": 7,
+ "size": 1.2,
+ "radius": 0.36,
+ "height": 1.2,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "top": {
+   "bone": "skin",
+   "at": [
+    0.0,
+    0.0384,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 4106
+}

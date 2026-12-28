@@ -1,0 +1,37 @@
+{
+ "id": "harpoon",
+ "title": "HARPOON",
+ "card": "",
+ "floor": 6,
+ "size": 0.75,
+ "radius": 0.22499999999999998,
+ "height": 0.75,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "cable": {
+   "bone": "all",
+   "at": [
+    0.0,
+    0.0,
+    -0.4
+   ]
+  }
+ },
+ "kind": "shot",
+ "triangles": 372
+}

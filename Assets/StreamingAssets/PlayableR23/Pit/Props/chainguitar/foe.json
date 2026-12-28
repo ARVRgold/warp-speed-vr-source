@@ -1,0 +1,61 @@
+{
+ "id": "chainguitar",
+ "title": "CHAINGUITAR",
+ "card": "",
+ "floor": 8,
+ "size": 1.15,
+ "radius": 0.345,
+ "height": 1.15,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "grip": {
+   "bone": "all",
+   "at": [
+    0.0,
+    0.245,
+    0.01
+   ]
+  },
+  "grip2": {
+   "bone": "all",
+   "at": [
+    -0.1,
+    -0.133,
+    0.118
+   ]
+  },
+  "tip": {
+   "bone": "all",
+   "at": [
+    0.0,
+    1.02,
+    0.0
+   ]
+  },
+  "amp": {
+   "bone": "all",
+   "at": [
+    0.0,
+    -0.275,
+    0.07
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 4330
+}

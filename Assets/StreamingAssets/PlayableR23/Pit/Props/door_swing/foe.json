@@ -1,0 +1,29 @@
+{
+ "id": "door_swing",
+ "title": "KITCHEN DOOR",
+ "card": "No shoes, no service, no survivors.",
+ "floor": 2,
+ "size": 2.6,
+ "radius": 1.2,
+ "height": 2.6,
+ "accent": [
+  1.0,
+  0.824,
+  0.122
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "door",
+ "triangles": 6552,
+ "wide": 2.4
+}

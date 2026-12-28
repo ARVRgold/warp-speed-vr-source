@@ -1,0 +1,29 @@
+{
+ "id": "door_tin",
+ "title": "TIN DOOR",
+ "card": "It bites after closing time.",
+ "floor": 1,
+ "size": 2.6,
+ "radius": 1.2,
+ "height": 2.6,
+ "accent": [
+  1.0,
+  0.247,
+  0.604
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "door",
+ "triangles": 6980,
+ "wide": 2.4
+}

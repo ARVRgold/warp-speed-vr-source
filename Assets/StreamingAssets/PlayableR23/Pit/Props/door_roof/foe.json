@@ -1,0 +1,29 @@
+{
+ "id": "door_roof",
+ "title": "ROOF",
+ "card": "",
+ "floor": 10,
+ "size": 2.6,
+ "radius": 1.0,
+ "height": 2.6,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "door",
+ "triangles": 4052,
+ "wide": 2.0
+}

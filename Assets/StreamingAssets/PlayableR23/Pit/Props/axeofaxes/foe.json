@@ -1,0 +1,61 @@
+{
+ "id": "axeofaxes",
+ "title": "THE AXE OF AXES",
+ "card": "It chops. It shreds. It judges.",
+ "floor": 9,
+ "size": 1.5,
+ "radius": 0.3,
+ "height": 1.5,
+ "accent": [
+  1.0,
+  0.541,
+  0.165
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "grip2": {
+   "bone": "root",
+   "at": [
+    0.0,
+    -0.34,
+    0.0
+   ]
+  },
+  "edge": {
+   "bone": "body",
+   "at": [
+    -0.32,
+    0.08,
+    0.0
+   ]
+  },
+  "mouth": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.42,
+    0.0
+   ]
+  },
+  "strings": {
+   "bone": "hum",
+   "at": [
+    0.0,
+    0.02,
+    0.001
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 6956
+}

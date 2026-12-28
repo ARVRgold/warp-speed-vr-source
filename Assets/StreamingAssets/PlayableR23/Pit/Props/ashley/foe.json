@@ -1,0 +1,133 @@
+{
+ "id": "ashley",
+ "title": "ASHLEY",
+ "card": "Wings too large. Hiccups. Stage fright. Your friend.",
+ "floor": 9,
+ "size": 9.0,
+ "radius": 1.6,
+ "height": 3.2,
+ "accent": [
+  1.0,
+  0.604,
+  0.165
+ ],
+ "stride": 3.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "head",
+ "aimLimit": [
+  50,
+  26
+ ],
+ "hit": [],
+ "points": {
+  "seat": {
+   "bone": "chest",
+   "at": [
+    0.0,
+    1.04,
+    1.0
+   ]
+  },
+  "seat2": {
+   "bone": "chest",
+   "at": [
+    0.0,
+    1.04,
+    -0.5
+   ]
+  },
+  "seat3": {
+   "bone": "hips",
+   "at": [
+    0.0,
+    1.1,
+    0.6
+   ]
+  },
+  "seat4": {
+   "bone": "hips",
+   "at": [
+    0.0,
+    1.1,
+    -0.9
+   ]
+  },
+  "rein1": {
+   "bone": "head",
+   "at": [
+    -0.685,
+    0.04,
+    0.64
+   ]
+  },
+  "rein2": {
+   "bone": "head",
+   "at": [
+    0.685,
+    0.04,
+    0.64
+   ]
+  },
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -0.14,
+    1.72
+   ]
+  },
+  "nose": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.13,
+    1.8
+   ]
+  },
+  "eye1": {
+   "bone": "eyeL",
+   "at": [
+    -0.03,
+    0.0,
+    0.22
+   ]
+  },
+  "eye2": {
+   "bone": "eyeR",
+   "at": [
+    0.03,
+    0.0,
+    0.22
+   ]
+  },
+  "back": {
+   "bone": "hips",
+   "at": [
+    0.0,
+    1.1,
+    -0.9
+   ]
+  },
+  "chin": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -0.4,
+    1.05
+   ]
+  },
+  "tail": {
+   "bone": "tail5",
+   "at": [
+    0.0,
+    0.5525,
+    -1.8017
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 18578
+}

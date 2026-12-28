@@ -1,0 +1,45 @@
+{
+ "id": "axe",
+ "title": "THE AXE",
+ "card": "Six strings, two horns, no manners.",
+ "floor": 1,
+ "size": 1.42,
+ "radius": 0.25,
+ "height": 1.42,
+ "accent": [
+  1.0,
+  0.184,
+  0.306
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "tip": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.61,
+    0.0
+   ]
+  },
+  "face": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.22,
+    -0.05
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 6974
+}

@@ -1,0 +1,28 @@
+{
+ "id": "legalpaper",
+ "title": "LEGALPAPER",
+ "card": "",
+ "floor": 3,
+ "size": 0.36,
+ "radius": 0.108,
+ "height": 0.36,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "shot",
+ "triangles": 348
+}

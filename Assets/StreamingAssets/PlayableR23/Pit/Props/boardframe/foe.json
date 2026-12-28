@@ -1,0 +1,53 @@
+{
+ "id": "boardframe",
+ "title": "BOARDFRAME",
+ "card": "",
+ "floor": 8,
+ "size": 1.6,
+ "radius": 0.48,
+ "height": 1.6,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "slot1": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.35,
+    0.1
+   ]
+  },
+  "slot2": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.8,
+    0.1
+   ]
+  },
+  "slot3": {
+   "bone": "root",
+   "at": [
+    0.0,
+    1.25,
+    0.1
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 3526
+}

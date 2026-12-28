@@ -1,0 +1,29 @@
+{
+ "id": "door_glass",
+ "title": "QUIET DOOR",
+ "card": "It heard you.",
+ "floor": 3,
+ "size": 2.6,
+ "radius": 1.2,
+ "height": 2.6,
+ "accent": [
+  0.659,
+  1.0,
+  0.122
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "door",
+ "triangles": 6340,
+ "wide": 2.4
+}

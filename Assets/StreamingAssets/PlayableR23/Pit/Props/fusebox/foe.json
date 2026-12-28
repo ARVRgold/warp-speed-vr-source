@@ -1,0 +1,37 @@
+{
+ "id": "fusebox",
+ "title": "FUSEBOX",
+ "card": "",
+ "floor": 11,
+ "size": 1.9,
+ "radius": 0.95,
+ "height": 1.3,
+ "accent": [
+  1.0,
+  0.839,
+  0.102
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "slot": {
+   "bone": "body",
+   "at": [
+    0.0,
+    -0.18,
+    0.32
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 1780
+}

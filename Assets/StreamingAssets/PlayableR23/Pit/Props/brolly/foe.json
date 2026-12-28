@@ -1,0 +1,45 @@
+{
+ "id": "brolly",
+ "title": "LOST BROLLY",
+ "card": "Unclaimed since the flood.",
+ "floor": 1,
+ "size": 0.98,
+ "radius": 0.12,
+ "height": 0.98,
+ "accent": [
+  0.09,
+  0.765,
+  0.698
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "tip": {
+   "bone": "crown",
+   "at": [
+    0.0,
+    0.118,
+    0.0
+   ]
+  },
+  "face": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.04,
+    -0.05
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 6976
+}

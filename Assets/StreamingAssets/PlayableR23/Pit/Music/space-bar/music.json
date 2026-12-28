@@ -1,0 +1,538 @@
+{
+ "bpm": 150,
+ "beatsPerBar": 4,
+ "title": "SPACE BAR",
+ "cues": {
+  "launch": {
+   "file": "launch",
+   "bars": 24,
+   "loop": false,
+   "gain": 1.0,
+   "bpm": 120,
+   "seconds": 48.2,
+   "beatSeconds": 0.5,
+   "at": {
+    "count": [
+     0.0,
+     2.0,
+     4.0,
+     6.0,
+     8.0,
+     10.0,
+     12.0,
+     14.0,
+     16.0,
+     18.0
+    ],
+    "strokes": [
+     10,
+     9,
+     8,
+     7,
+     6,
+     5,
+     4,
+     3,
+     2,
+     1
+    ],
+    "silence": [
+     19.0,
+     20.0
+    ],
+    "liftoff": 20.0,
+    "clouds": 28.0,
+    "black": 36.0,
+    "engineCut": 44.25
+   }
+  },
+  "quiet": {
+   "file": "quiet",
+   "bars": 8,
+   "loop": true,
+   "gain": 1.0,
+   "bpm": 58,
+   "beatSeconds": 1.03448,
+   "at": {
+    "kick": [
+     0.0,
+     4.1379,
+     8.2759,
+     16.5517,
+     20.6897,
+     24.8276
+    ],
+    "breathIn": [
+     [
+      0.3621,
+      1.7586
+     ],
+     [
+      4.5,
+      5.8966
+     ],
+     [
+      8.6379,
+      10.0345
+     ],
+     [
+      16.9138,
+      18.3103
+     ],
+     [
+      21.0517,
+      22.4483
+     ],
+     [
+      25.1897,
+      26.5862
+     ],
+     [
+      29.3276,
+      30.7241
+     ]
+    ],
+    "breathOut": [
+     [
+      2.1724,
+      3.931
+     ],
+     [
+      6.3103,
+      8.069
+     ],
+     [
+      10.4483,
+      12.2069
+     ],
+     [
+      18.7241,
+      20.4828
+     ],
+     [
+      22.8621,
+      24.6207
+     ],
+     [
+      27.0,
+      28.7586
+     ]
+    ]
+   }
+  },
+  "hull": {
+   "file": "hull",
+   "bars": 16,
+   "loop": true,
+   "gain": 1.0,
+   "bpm": 80,
+   "beatSeconds": 0.75,
+   "at": {
+    "gust": [
+     [
+      9.0,
+      11.625
+     ],
+     [
+      21.0,
+      23.625
+     ],
+     [
+      33.0,
+      35.625
+     ],
+     [
+      45.0,
+      47.625
+     ]
+    ],
+    "gustPeak": [
+     10.7325,
+     22.7325,
+     34.7325,
+     46.7325
+    ]
+   }
+  },
+  "bar": {
+   "file": "bar",
+   "bars": 32,
+   "loop": true,
+   "hot": "bar_hot",
+   "gain": 1.0,
+   "bpm": 168,
+   "beatSeconds": 0.35714,
+   "at": {
+    "stopTime": [
+     17.1429,
+     28.5714
+    ],
+    "stopHits": [
+     17.1429,
+     18.5714,
+     20.0,
+     21.4286,
+     21.7857,
+     22.1429,
+     22.5,
+     22.8571,
+     24.2857,
+     25.7143,
+     27.1429
+    ],
+    "silence": [
+     27.3214,
+     28.5714
+    ],
+    "cowbell": 27.8571
+   }
+  },
+  "fight1": {
+   "file": "fight1",
+   "bars": 24,
+   "loop": true,
+   "hot": "fight1_hot",
+   "gain": 1.0,
+   "bpm": 148,
+   "beatSeconds": 0.40541,
+   "at": {
+    "halfSpeed": [
+     12.973,
+     19.4595
+    ],
+    "chorus": [
+     19.4595,
+     32.4324
+    ]
+   }
+  },
+  "fight2": {
+   "file": "fight2",
+   "bars": 16,
+   "loop": true,
+   "hot": "fight2_hot",
+   "gain": 1.0,
+   "bpm": 100,
+   "beatSeconds": 0.6,
+   "at": {
+    "heavy": [
+     19.2,
+     28.8
+    ]
+   }
+  },
+  "updown": {
+   "file": "updown_down",
+   "bars": 16,
+   "loop": true,
+   "hot": "updown_up",
+   "layers": {
+    "down": "updown_down",
+    "up": "updown_up"
+   },
+   "note": "down: gravity is on; up: gravity is off. Same length, each stands alone, both may sound together",
+   "gain": 1.0,
+   "bpm": 108,
+   "beatSeconds": 0.55556,
+   "at": {
+    "cycle": [
+     0.0,
+     8.8889,
+     17.7778,
+     26.6667
+    ],
+    "slam": [
+     6.6667,
+     7.7778,
+     8.3333,
+     15.5556,
+     16.6667,
+     17.2222,
+     24.4444,
+     25.5556,
+     26.1111,
+     33.3333,
+     34.4444,
+     35.0
+    ],
+    "top": [
+     7.7778,
+     16.6667,
+     25.5556,
+     34.4444
+    ]
+   }
+  },
+  "mini": {
+   "file": "mini",
+   "bars": 40,
+   "loop": true,
+   "hot": "mini_hot",
+   "gain": 1.0,
+   "bpm": 132,
+   "beatsPerBar": 2,
+   "beatSeconds": 0.45455,
+   "at": {
+    "rings": [
+     14.5455,
+     15.4545,
+     16.3636,
+     17.2727,
+     18.1818,
+     19.0909
+    ],
+    "drumRoll": [
+     20.0,
+     21.8182
+    ],
+    "allTheAnimals": 21.8182
+   }
+  },
+  "green": {
+   "file": "green",
+   "bars": 12,
+   "loop": true,
+   "gain": 1.0,
+   "bpm": 88,
+   "beatSeconds": 0.68182,
+   "at": {
+    "whisper": [
+     2.7273,
+     8.8636,
+     12.6136,
+     15.0,
+     19.0909,
+     25.9091,
+     30.0
+    ],
+    "silence": [
+     [
+      10.5682,
+      10.9091
+     ],
+     [
+      32.2159,
+      32.7273
+     ]
+    ]
+   }
+  },
+  "chase": {
+   "file": "chase",
+   "bars": 32,
+   "loop": true,
+   "hot": "chase_hot",
+   "gain": 1.0,
+   "bpm": 184,
+   "beatSeconds": 0.32609,
+   "at": {
+    "onlyDrumsAndWub": [
+     0.0,
+     10.4348
+    ],
+    "drop": 20.8696,
+    "full": 26.087
+   }
+  },
+  "dressing": {
+   "file": "dressing",
+   "bars": 24,
+   "loop": true,
+   "gain": 1.0,
+   "bpm": 126,
+   "beatSeconds": 0.47619,
+   "at": {
+    "doorShut": 0.0,
+    "doorOpen": 15.2381
+   }
+  },
+  "boss1": {
+   "file": "boss1",
+   "bars": 24,
+   "loop": true,
+   "hot": "boss1_hot",
+   "gain": 1.0,
+   "bpm": 142,
+   "beatSeconds": 0.42254,
+   "at": {
+    "sings": [
+     13.5211,
+     27.0423
+    ],
+    "adoreHer": [
+     27.0423,
+     28.7324,
+     30.4225,
+     32.1127
+    ]
+   }
+  },
+  "boss2": {
+   "file": "boss2",
+   "bars": 12,
+   "loop": true,
+   "hot": "boss2_hot",
+   "gain": 1.0,
+   "bpm": 66,
+   "beatSeconds": 0.90909,
+   "at": {
+    "pull": [
+     [
+      10.9091,
+      14.0909
+     ],
+     [
+      25.4545,
+      28.6364
+     ],
+     [
+      40.0,
+      43.1818
+     ]
+    ],
+    "pullEvery": 14.5455,
+    "slam": [
+     0.0,
+     14.5455,
+     29.0909
+    ]
+   }
+  },
+  "boss3": {
+   "file": "boss3",
+   "bars": 24,
+   "loop": true,
+   "gain": 1.0,
+   "bpm": 178,
+   "beatSeconds": 0.33708,
+   "at": {
+    "freeze": [
+     [
+      16.3483,
+      16.8539
+     ],
+     [
+      17.5281,
+      17.8652
+     ],
+     [
+      19.0449,
+      19.2135
+     ]
+    ],
+    "tantrum": 20.2247
+   }
+  },
+  "echo": {
+   "file": "echo",
+   "bars": 12,
+   "loop": true,
+   "wet": true,
+   "gain": 1.0,
+   "bpm": 72,
+   "beatSeconds": 0.83333,
+   "at": {
+    "call": [
+     [
+      0.0,
+      6.6667
+     ],
+     [
+      20.0,
+      26.6667
+     ]
+    ],
+    "free": [
+     [
+      6.6667,
+      13.3333
+     ],
+     [
+      26.6667,
+      33.3333
+     ]
+    ],
+    "answer": [
+     [
+      13.3333,
+      20.0
+     ],
+     [
+      33.3333,
+      40.0
+     ]
+    ]
+   }
+  },
+  "ride": {
+   "file": "ride",
+   "bars": 20,
+   "loop": true,
+   "wet": true,
+   "gain": 1.0,
+   "bpm": 116,
+   "beatSeconds": 0.51724,
+   "at": {
+    "band": 8.2759,
+    "theSong": [
+     16.5517,
+     24.8276
+    ],
+    "falling": 24.8276,
+    "rings": [
+     31.0345,
+     33.1034
+    ],
+    "wholeSky": 33.1034
+   }
+  },
+  "clear": {
+   "file": "clear",
+   "bars": 2,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 3.15,
+   "beatSeconds": 0.4
+  },
+  "sting": {
+   "file": "sting",
+   "bars": 1,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 1.75,
+   "beatSeconds": 0.4
+  },
+  "pickup": {
+   "file": "pickup",
+   "bars": 1,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 1.55,
+   "beatSeconds": 0.4
+  },
+  "down": {
+   "file": "down",
+   "bars": 2,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 2.55,
+   "beatSeconds": 0.4
+  },
+  "start": {
+   "file": "start",
+   "bars": 2,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 3.15,
+   "beatSeconds": 0.4
+  },
+  "win": {
+   "file": "win",
+   "bars": 8,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 12.35,
+   "beatSeconds": 0.4
+  }
+ }
+}

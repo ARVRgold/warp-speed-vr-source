@@ -1,0 +1,117 @@
+{
+ "bpm": 160,
+ "beatsPerBar": 4,
+ "title": "TAKE IT BACK",
+ "stems": [
+  "drums",
+  "bass",
+  "guitar",
+  "voice"
+ ],
+ "cues": {
+  "drums": {
+   "file": "drums",
+   "bars": 96,
+   "loop": true,
+   "gain": 1.0
+  },
+  "bass": {
+   "file": "bass",
+   "bars": 96,
+   "loop": true,
+   "gain": 1.0
+  },
+  "guitar": {
+   "file": "guitar",
+   "bars": 96,
+   "loop": true,
+   "gain": 1.0
+  },
+  "voice": {
+   "file": "voice",
+   "bars": 96,
+   "loop": true,
+   "gain": 1.0
+  },
+  "end": {
+   "file": "end",
+   "bars": 4,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 11.5
+  }
+ },
+ "sections": [
+  {
+   "name": "intro",
+   "bar": 0,
+   "bars": 8,
+   "seconds": 0.0
+  },
+  {
+   "name": "verse",
+   "bar": 8,
+   "bars": 16,
+   "seconds": 12.0
+  },
+  {
+   "name": "chorus",
+   "bar": 24,
+   "bars": 16,
+   "seconds": 36.0
+  },
+  {
+   "name": "riff",
+   "bar": 40,
+   "bars": 4,
+   "seconds": 60.0
+  },
+  {
+   "name": "verse2",
+   "bar": 44,
+   "bars": 8,
+   "seconds": 66.0
+  },
+  {
+   "name": "chorus2",
+   "bar": 52,
+   "bars": 8,
+   "seconds": 78.0
+  },
+  {
+   "name": "bridge",
+   "bar": 60,
+   "bars": 8,
+   "seconds": 90.0
+  },
+  {
+   "name": "build",
+   "bar": 68,
+   "bars": 8,
+   "seconds": 102.0
+  },
+  {
+   "name": "last chorus",
+   "bar": 76,
+   "bars": 16,
+   "seconds": 114.0
+  },
+  {
+   "name": "outro",
+   "bar": 92,
+   "bars": 4,
+   "seconds": 138.0
+  }
+ ],
+ "shouts": [
+  5,
+  27,
+  35,
+  55,
+  74,
+  75,
+  79,
+  87,
+  93
+ ]
+}

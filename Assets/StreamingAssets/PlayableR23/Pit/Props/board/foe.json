@@ -1,0 +1,37 @@
+{
+ "id": "board",
+ "title": "BOARD",
+ "card": "",
+ "floor": 8,
+ "size": 0.9,
+ "radius": 0.27,
+ "height": 0.17,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "grip": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.08,
+    0.03
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 560
+}

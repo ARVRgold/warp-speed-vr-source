@@ -1,0 +1,43 @@
+{
+ "id": "bottle",
+ "title": "BOTTLE",
+ "card": "",
+ "floor": 5,
+ "size": 0.62,
+ "radius": 0.186,
+ "height": 0.62,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "all",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.31,
+    0.0
+   ],
+   "size": [
+    0.17,
+    0.62
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {},
+ "kind": "scene",
+ "triangles": 1164
+}

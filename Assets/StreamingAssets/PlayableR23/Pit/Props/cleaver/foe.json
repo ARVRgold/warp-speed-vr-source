@@ -1,0 +1,45 @@
+{
+ "id": "cleaver",
+ "title": "CLEAVER",
+ "card": "Always comes home for dinner.",
+ "floor": 2,
+ "size": 0.42,
+ "radius": 0.1,
+ "height": 0.42,
+ "accent": [
+  0.133,
+  0.827,
+  1.0
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "tip": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.33,
+    0.04
+   ]
+  },
+  "edge": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.21,
+    0.09
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 3154
+}

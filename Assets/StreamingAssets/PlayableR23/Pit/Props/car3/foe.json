@@ -1,0 +1,53 @@
+{
+ "id": "car3",
+ "title": "CAR3",
+ "card": "",
+ "floor": 10,
+ "size": 4.4,
+ "radius": 1.2249999999999999,
+ "height": 2.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "roof": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.82,
+    -0.3
+   ]
+  },
+  "hood": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.45,
+    1.2
+   ]
+  },
+  "back": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.4,
+    -2.12
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 4128
+}

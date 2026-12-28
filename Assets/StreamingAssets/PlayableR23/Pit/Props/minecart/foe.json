@@ -1,0 +1,93 @@
+{
+ "id": "minecart",
+ "title": "MINECART",
+ "card": "",
+ "floor": 9,
+ "size": 2.4,
+ "radius": 1.2,
+ "height": 1.75,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 1.51,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "seat1": {
+   "bone": "root",
+   "at": [
+    -0.4,
+    0.95,
+    -0.8
+   ]
+  },
+  "seat2": {
+   "bone": "root",
+   "at": [
+    0.4,
+    0.95,
+    -0.8
+   ]
+  },
+  "seat3": {
+   "bone": "root",
+   "at": [
+    -0.4,
+    0.95,
+    0.4
+   ]
+  },
+  "seat4": {
+   "bone": "root",
+   "at": [
+    0.4,
+    0.95,
+    0.4
+   ]
+  },
+  "lamp": {
+   "bone": "lamp",
+   "at": [
+    0.0,
+    -0.168,
+    0.0
+   ]
+  },
+  "brake": {
+   "bone": "root",
+   "at": [
+    0.95,
+    1.25,
+    0.4
+   ]
+  },
+  "hook": {
+   "bone": "hook",
+   "at": [
+    0.0,
+    -0.02,
+    -0.1
+   ]
+  },
+  "front": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.455,
+    1.32
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 10578
+}

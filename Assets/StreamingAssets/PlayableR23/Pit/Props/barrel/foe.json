@@ -1,0 +1,37 @@
+{
+ "id": "barrel",
+ "title": "BARREL",
+ "card": "",
+ "floor": 8,
+ "size": 1.1,
+ "radius": 0.33,
+ "height": 1.1,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "top": {
+   "bone": "bung",
+   "at": [
+    0.0,
+    0.15,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 4232
+}

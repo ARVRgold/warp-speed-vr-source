@@ -1,0 +1,37 @@
+{
+ "id": "buttonstand",
+ "title": "BUTTONSTAND",
+ "card": "",
+ "floor": 5,
+ "size": 1.02,
+ "radius": 0.306,
+ "height": 1.02,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "top": {
+   "bone": "top",
+   "at": [
+    0.0,
+    0.18,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 1804
+}
