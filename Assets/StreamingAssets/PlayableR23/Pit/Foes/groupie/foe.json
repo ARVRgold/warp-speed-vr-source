@@ -1,0 +1,160 @@
+{
+ "id": "groupie",
+ "title": "GROUPIE",
+ "card": "It only wants one picture. Then one more.",
+ "floor": 3,
+ "size": 1.8,
+ "radius": 0.32,
+ "height": 1.84,
+ "accent": [
+  0.722,
+  0.961,
+  0.165
+ ],
+ "stride": 1.3,
+ "stats": {
+  "hp": 200,
+  "speed": 4.4
+ },
+ "aim": "head",
+ "aimLimit": [
+  70,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.105,
+    0.0
+   ],
+   "size": [
+    0.155
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.13,
+    0.03
+   ],
+   "size": [
+    0.4,
+    0.36,
+    0.26
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.06,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.34,
+    0.32
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.12,
+    0.0
+   ],
+   "size": [
+    0.16
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.12,
+    0.0
+   ],
+   "size": [
+    0.16
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.13,
+    0.01
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.13,
+    0.01
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "cam",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.02
+   ],
+   "size": [
+    0.1
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.045,
+    0.11
+   ]
+  },
+  "lens": {
+   "bone": "cam",
+   "at": [
+    0.0,
+    0.0,
+    0.1
+   ]
+  },
+  "flash": {
+   "bone": "cam",
+   "at": [
+    0.066,
+    0.04,
+    0.05
+   ]
+  }
+ }
+}

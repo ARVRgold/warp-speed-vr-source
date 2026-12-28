@@ -1,0 +1,324 @@
+{
+ "id": "firehydra",
+ "title": "FIREHYDRA",
+ "card": "Three heads, one opinion about you.",
+ "floor": 10,
+ "size": 2.0,
+ "radius": 0.55,
+ "height": 2.05,
+ "accent": [
+  1.0,
+  0.29,
+  0.118
+ ],
+ "stride": 0.9,
+ "stats": {
+  "hp": 260,
+  "speed": 1.2
+ },
+ "aim": "body",
+ "aimLimit": [
+  40,
+  16
+ ],
+ "hit": [
+  {
+   "bone": "cap",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.06
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "cap"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.22,
+    0.0
+   ],
+   "size": [
+    0.56,
+    0.52,
+    0.56
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.68,
+    0.0
+   ],
+   "size": [
+    0.86,
+    0.52,
+    0.58
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.7,
+    0.12,
+    0.7
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.03,
+    0.0
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "head"
+  },
+  {
+   "bone": "nose1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    0.14
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n1c",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n1e",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head2",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.03,
+    0.0
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "head"
+  },
+  {
+   "bone": "nose2",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    0.14
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n2c",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n2e",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head3",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.03,
+    0.0
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "head"
+  },
+  {
+   "bone": "nose3",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    0.14
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n3c",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n3e",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "night1",
+   "shape": "sphere",
+   "at": [
+    0.04,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    0.16
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tongue1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    0.12
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth1": {
+   "bone": "nose1",
+   "at": [
+    0.0,
+    0.0,
+    0.23
+   ]
+  },
+  "head1": {
+   "bone": "head1",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mouth2": {
+   "bone": "nose2",
+   "at": [
+    0.0,
+    0.0,
+    0.23
+   ]
+  },
+  "head2": {
+   "bone": "head2",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mouth3": {
+   "bone": "nose3",
+   "at": [
+    0.0,
+    0.0,
+    0.23
+   ]
+  },
+  "head3": {
+   "bone": "head3",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "cap": {
+   "bone": "cap",
+   "at": [
+    0.0,
+    0.0,
+    0.11
+   ]
+  }
+ }
+}

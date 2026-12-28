@@ -1,0 +1,148 @@
+{
+ "id": "klepto",
+ "title": "KLEPTO",
+ "card": "Has your time. And your gun.",
+ "floor": 1,
+ "size": 0.7,
+ "radius": 0.26,
+ "height": 0.74,
+ "accent": [
+  1.0,
+  0.824,
+  0.247
+ ],
+ "stride": 1.6,
+ "stats": {
+  "hp": 60,
+  "speed": 5.5
+ },
+ "aim": "body",
+ "aimLimit": [
+  50,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.09,
+    0.02
+   ],
+   "size": [
+    0.165
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "elbowL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.06,
+    0.0
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "elbowR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.06,
+    0.0
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    -0.1,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.14
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.1,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.14
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "claws",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.15,
+    0.02
+   ],
+   "size": [
+    0.12
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.05,
+    -0.05
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "claws": {
+   "bone": "claws",
+   "at": [
+    0.0,
+    -0.228,
+    0.02
+   ]
+  },
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.02,
+    0.235
+   ]
+  }
+ }
+}

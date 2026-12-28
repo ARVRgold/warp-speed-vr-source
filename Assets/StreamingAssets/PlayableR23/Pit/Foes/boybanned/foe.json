@@ -1,0 +1,162 @@
+{
+ "id": "boybanned",
+ "title": "BOY BANNED",
+ "card": "Off the air. Not off the beat.",
+ "floor": 3,
+ "size": 1.8,
+ "radius": 0.42,
+ "height": 1.9,
+ "accent": [
+  1.0,
+  0.247,
+  0.557
+ ],
+ "stride": 1.22,
+ "stats": {
+  "hp": 460,
+  "speed": 2.6
+ },
+ "aim": "head",
+ "aimLimit": [
+  45,
+  22
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.21,
+    0.02
+   ],
+   "size": [
+    0.29
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.18,
+    0.02
+   ],
+   "size": [
+    0.7,
+    0.54,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.04,
+    0.0
+   ],
+   "size": [
+    0.46,
+    0.28,
+    0.36
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "legL",
+   "shape": "capsule",
+   "at": [
+    -0.01,
+    -0.2,
+    0.01
+   ],
+   "size": [
+    0.13,
+    0.44
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "legR",
+   "shape": "capsule",
+   "at": [
+    0.01,
+    -0.2,
+    0.01
+   ],
+   "size": [
+    0.13,
+    0.44
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.03,
+    0.04
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.03,
+    0.04
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "heart",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "size": [
+    0.12
+   ],
+   "kind": "weak"
+  }
+ ],
+ "points": {
+  "hand": {
+   "bone": "idxR",
+   "at": [
+    0.002,
+    -0.11,
+    0.001
+   ]
+  },
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.055,
+    0.2
+   ]
+  },
+  "heart": {
+   "bone": "heart",
+   "at": [
+    0.0,
+    0.0,
+    0.06
+   ]
+  }
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "dustbunny",
+ "title": "DUST BUNNY",
+ "card": "Allergic to himself.",
+ "floor": 11,
+ "size": 0.9,
+ "radius": 0.34,
+ "height": 0.9,
+ "accent": [
+  0.725,
+  0.776,
+  1.0
+ ],
+ "stride": 1.2,
+ "stats": {
+  "hp": 40,
+  "speed": 2.6
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "nose",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.02
+   ],
+   "size": [
+    0.11
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.22,
+    0.0
+   ],
+   "size": [
+    0.33
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "earL",
+   "shape": "capsule",
+   "at": [
+    -0.05,
+    0.17,
+    0.0
+   ],
+   "size": [
+    0.09,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "earR",
+   "shape": "capsule",
+   "at": [
+    0.05,
+    0.17,
+    0.0
+   ],
+   "size": [
+    0.09,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "root",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.08,
+    0.05
+   ],
+   "size": [
+    0.52,
+    0.16,
+    0.52
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.15,
+    0.34
+   ]
+  }
+ }
+}

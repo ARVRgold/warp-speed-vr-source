@@ -1,0 +1,194 @@
+{
+ "id": "knight_d",
+ "title": "THE LATE",
+ "card": "Been dead for ages. Nobody told him in time.",
+ "floor": 9,
+ "size": 1.8,
+ "radius": 0.42,
+ "height": 1.9,
+ "accent": [
+  0.416,
+  1.0,
+  0.69
+ ],
+ "stride": 1.1,
+ "stats": {
+  "hp": 220,
+  "speed": 1.2
+ },
+ "aim": "head",
+ "aimLimit": [
+  45,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "chest",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.08,
+    0.01
+   ],
+   "size": [
+    0.2548,
+    0.558
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.22,
+    0.02
+   ],
+   "size": [
+    0.24
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "crest",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.136,
+    -0.056
+   ],
+   "size": [
+    0.165
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.49,
+    0.3,
+    0.44
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.12,
+    0.02
+   ],
+   "size": [
+    0.14,
+    0.72
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.12,
+    0.02
+   ],
+   "size": [
+    0.14,
+    0.72
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.06,
+    0.09
+   ],
+   "size": [
+    0.18
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.06,
+    0.09
+   ],
+   "size": [
+    0.18
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "clock",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.0
+   ],
+   "size": [
+    0.34
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "sword",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.4,
+    0.0
+   ],
+   "size": [
+    0.12,
+    1.2,
+    0.34
+   ],
+   "kind": "armor"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.01,
+    0.2
+   ]
+  },
+  "trick": {
+   "bone": "sword",
+   "at": [
+    0.0,
+    0.98,
+    0.0
+   ]
+  }
+ }
+}

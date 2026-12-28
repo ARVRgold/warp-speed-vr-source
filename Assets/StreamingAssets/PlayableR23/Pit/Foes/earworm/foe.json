@@ -1,0 +1,329 @@
+{
+ "id": "earworm",
+ "title": "THE EARWORM",
+ "card": "Once in, never out.",
+ "floor": 8,
+ "size": 9.0,
+ "radius": 1.9,
+ "height": 9.4,
+ "accent": [
+  1.0,
+  0.361,
+  0.769
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 7500,
+  "speed": 0.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  30,
+  16
+ ],
+ "hit": [
+  {
+   "bone": "plugL",
+   "shape": "sphere",
+   "at": [
+    -0.1319,
+    0.0088,
+    0.1759
+   ],
+   "size": [
+    0.62
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "plugR",
+   "shape": "sphere",
+   "at": [
+    0.1319,
+    0.0088,
+    0.1759
+   ],
+   "size": [
+    0.62
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    1.15,
+    0.42
+   ],
+   "size": [
+    1.58
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "jaw",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.42,
+    1.05
+   ],
+   "size": [
+    2.5,
+    0.85,
+    2.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    1.25,
+    1.35
+   ],
+   "size": [
+    2.9,
+    1.5,
+    1.7
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hook",
+   "shape": "box",
+   "at": [
+    0.12,
+    -0.5,
+    0.1
+   ],
+   "size": [
+    0.75,
+    1.2,
+    0.5
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "cord",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -1.4,
+    0.0
+   ],
+   "size": [
+    0.16,
+    2.6
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    2.75,
+    -0.25
+   ],
+   "size": [
+    3.6,
+    0.5,
+    0.5
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "n0",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.5,
+    0.05
+   ],
+   "size": [
+    1.28,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n1",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.5,
+    0.05
+   ],
+   "size": [
+    1.28,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n2",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.5,
+    0.05
+   ],
+   "size": [
+    1.28,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n3",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.5,
+    0.05
+   ],
+   "size": [
+    1.28,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n4",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.5,
+    0.05
+   ],
+   "size": [
+    1.28,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n5",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.5,
+    0.05
+   ],
+   "size": [
+    1.28,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n6",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.5,
+    0.05
+   ],
+   "size": [
+    1.28,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n7",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.5,
+    0.05
+   ],
+   "size": [
+    1.28,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n8",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.5,
+    0.05
+   ],
+   "size": [
+    1.28,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n9",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.5,
+    0.05
+   ],
+   "size": [
+    1.28,
+    2.5
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "plugL": {
+   "bone": "plugL",
+   "at": [
+    -0.4197,
+    0.028,
+    0.5596
+   ]
+  },
+  "plugR": {
+   "bone": "plugR",
+   "at": [
+    0.4197,
+    0.028,
+    0.5596
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.11,
+    2.1
+   ]
+  },
+  "hook": {
+   "bone": "hook",
+   "at": [
+    0.2,
+    -0.75,
+    0.1
+   ]
+  },
+  "crown": {
+   "bone": "head",
+   "at": [
+    0.0,
+    3.1,
+    -0.1
+   ]
+  },
+  "throat": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.4,
+    0.7
+   ]
+  }
+ }
+}

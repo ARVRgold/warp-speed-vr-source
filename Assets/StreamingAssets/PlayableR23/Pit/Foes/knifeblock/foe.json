@@ -1,0 +1,171 @@
+{
+ "id": "knifeblock",
+ "title": "KNIFE BLOCK",
+ "card": "Five knives. One idea. Then no knives.",
+ "floor": 2,
+ "size": 1.05,
+ "radius": 0.42,
+ "height": 1.0,
+ "accent": [
+  1.0,
+  0.416,
+  0.165
+ ],
+ "stride": 0.95,
+ "stats": {
+  "hp": 170,
+  "speed": 2.6
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.165,
+    -0.005
+   ],
+   "size": [
+    0.6,
+    0.46,
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.38,
+    -0.055
+   ],
+   "size": [
+    0.52,
+    0.2,
+    0.26
+   ],
+   "kind": "weak",
+   "when": "empty"
+  },
+  {
+   "bone": "stalkL",
+   "shape": "capsule",
+   "at": [
+    -0.012,
+    0.125,
+    0.03
+   ],
+   "size": [
+    0.075,
+    0.32
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "stalkR",
+   "shape": "capsule",
+   "at": [
+    0.012,
+    0.125,
+    0.03
+   ],
+   "size": [
+    0.075,
+    0.32
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "size": [
+    0.2,
+    0.1,
+    0.46
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "handR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.13
+   ],
+   "size": [
+    0.18,
+    0.1,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.03,
+    0.0
+   ],
+   "size": [
+    1.02,
+    0.28,
+    0.62
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "k2",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.09,
+    0.0
+   ],
+   "size": [
+    0.6,
+    0.2,
+    0.1
+   ],
+   "kind": "armor"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.12,
+    0.06
+   ]
+  },
+  "slots": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.32,
+    -0.04
+   ]
+  },
+  "claw": {
+   "bone": "snipL",
+   "at": [
+    0.0,
+    0.0,
+    0.32
+   ]
+  }
+ }
+}

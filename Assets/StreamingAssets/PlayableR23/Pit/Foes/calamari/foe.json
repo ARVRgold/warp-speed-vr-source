@@ -1,0 +1,155 @@
+{
+ "id": "calamari",
+ "title": "CALAMARI DAMAGE",
+ "card": "He was here before the plumbing.",
+ "floor": 2,
+ "size": 2.0,
+ "radius": 0.5,
+ "height": 2.0,
+ "accent": [
+  1.0,
+  0.353,
+  0.165
+ ],
+ "stride": 0,
+ "stats": {
+  "hp": 300,
+  "speed": 1.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  38,
+  22
+ ],
+ "hit": [
+  {
+   "bone": "eye",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.02
+   ],
+   "size": [
+    0.285
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "m0",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.14,
+    -0.02
+   ],
+   "size": [
+    0.41,
+    0.98
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "m2",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "m2",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.08,
+    -0.02
+   ],
+   "size": [
+    1.4,
+    0.56,
+    0.24
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "cup",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.04
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.04,
+    0.0
+   ],
+   "size": [
+    1.4,
+    0.42,
+    1.36
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "c1L",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.28,
+    0.1
+   ],
+   "size": [
+    0.13,
+    0.75
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "c1R",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.28,
+    0.1
+   ],
+   "size": [
+    0.13,
+    0.75
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "siph1",
+   "at": [
+    0.0,
+    0.005,
+    0.14
+   ]
+  },
+  "eye": {
+   "bone": "eye",
+   "at": [
+    0.0,
+    0.0,
+    0.255
+   ]
+  }
+ }
+}

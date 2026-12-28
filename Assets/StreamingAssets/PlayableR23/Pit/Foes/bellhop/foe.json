@@ -1,0 +1,195 @@
+{
+ "id": "bellhop",
+ "title": "DEAD RINGER",
+ "card": "One ring and the whole hotel is up.",
+ "floor": 8,
+ "size": 1.9,
+ "radius": 0.42,
+ "height": 1.95,
+ "accent": [
+  1.0,
+  0.184,
+  0.557
+ ],
+ "stride": 0.9,
+ "stats": {
+  "hp": 170,
+  "speed": 1.1
+ },
+ "aim": "head",
+ "aimLimit": [
+  45,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "lid",
+   "shape": "box",
+   "at": [
+    -0.3087,
+    0.23,
+    0.064
+   ],
+   "size": [
+    0.34,
+    0.32,
+    0.1
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "seat",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    -0.02
+   ],
+   "size": [
+    0.16
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "coffin",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.68,
+    0.0
+   ],
+   "size": [
+    0.62,
+    1.36,
+    0.3
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "head",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.17,
+    0.01
+   ],
+   "size": [
+    0.24,
+    0.44
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.12,
+    0.02
+   ],
+   "size": [
+    0.44,
+    0.44,
+    0.34
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.04,
+    0.02
+   ],
+   "size": [
+    0.4,
+    0.32,
+    0.36
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.03,
+    0.03
+   ],
+   "size": [
+    0.11,
+    0.62
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.03,
+    0.03
+   ],
+   "size": [
+    0.11,
+    0.62
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "capsule",
+   "at": [
+    -0.03,
+    -0.1,
+    0.02
+   ],
+   "size": [
+    0.1,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "capsule",
+   "at": [
+    0.03,
+    -0.1,
+    0.02
+   ],
+   "size": [
+    0.1,
+    0.46
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "lid": {
+   "bone": "lid",
+   "at": [
+    -0.3087,
+    0.23,
+    0.094
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.005,
+    0.32
+   ]
+  },
+  "knob": {
+   "bone": "knob",
+   "at": [
+    0.0,
+    0.07,
+    0.0
+   ]
+  }
+ }
+}

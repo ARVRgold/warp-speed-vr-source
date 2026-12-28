@@ -1,0 +1,145 @@
+{
+ "id": "jackrat",
+ "title": "JACK RATS",
+ "card": "Two rats, one cable. Do not trip.",
+ "floor": 1,
+ "size": 0.6,
+ "radius": 0.24,
+ "height": 0.6,
+ "accent": [
+  1.0,
+  0.247,
+  0.557
+ ],
+ "stride": 1.2,
+ "stats": {
+  "hp": 80,
+  "speed": 6.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  45,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.0,
+    -0.02
+   ],
+   "size": [
+    0.13,
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    -0.05
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "chest",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.04,
+    0.03
+   ],
+   "size": [
+    0.14
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.055,
+    0.07
+   ],
+   "size": [
+    0.165
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "jaw",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.01,
+    0.12
+   ],
+   "size": [
+    0.09
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail3",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.02,
+    0.04
+   ],
+   "size": [
+    0.09,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "plug",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.01,
+    0.1
+   ],
+   "size": [
+    0.12
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "tail": {
+   "bone": "plug",
+   "at": [
+    0.0,
+    0.0244,
+    0.2438
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.01,
+    0.16
+   ]
+  },
+  "knot": {
+   "bone": "tail0",
+   "at": [
+    0.0,
+    -0.009,
+    -0.011
+   ]
+  }
+ }
+}

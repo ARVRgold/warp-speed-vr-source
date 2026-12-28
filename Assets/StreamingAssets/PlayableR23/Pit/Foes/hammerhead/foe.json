@@ -1,0 +1,162 @@
+{
+ "id": "hammerhead",
+ "title": "HAMMERHEAD",
+ "card": "Everything looks like a nail.",
+ "floor": 6,
+ "size": 3.4,
+ "radius": 0.62,
+ "height": 1.5,
+ "accent": [
+  1.0,
+  0.29,
+  0.165
+ ],
+ "stride": 3.0,
+ "stats": {
+  "hp": 260,
+  "speed": 4.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  30,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.1,
+    0.05,
+    0.1
+   ],
+   "size": [
+    1.15,
+    0.36,
+    0.32
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "neck",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.06
+   ],
+   "size": [
+    0.32
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -0.05
+   ],
+   "size": [
+    0.68,
+    0.66,
+    1.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "b1",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "size": [
+    0.52,
+    0.52,
+    0.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "b2",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -0.18
+   ],
+   "size": [
+    0.32,
+    0.32,
+    0.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "fluke",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.08,
+    -0.1
+   ],
+   "size": [
+    0.18,
+    1.1,
+    0.55
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "finL",
+   "shape": "box",
+   "at": [
+    -0.24,
+    -0.06,
+    -0.06
+   ],
+   "size": [
+    0.62,
+    0.3,
+    0.55
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "finR",
+   "shape": "box",
+   "at": [
+    0.24,
+    -0.06,
+    -0.06
+   ],
+   "size": [
+    0.62,
+    0.3,
+    0.55
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "neck",
+   "at": [
+    0.0,
+    -0.16,
+    0.46
+   ]
+  },
+  "head": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.04,
+    0.22
+   ]
+  }
+ }
+}

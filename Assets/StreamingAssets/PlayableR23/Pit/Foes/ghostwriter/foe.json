@@ -1,0 +1,160 @@
+{
+ "id": "ghostwriter",
+ "title": "GHOST WRITER",
+ "card": "Wrote every hit you know. Ask him about it.",
+ "floor": 3,
+ "size": 1.9,
+ "radius": 0.45,
+ "height": 2.1,
+ "accent": [
+  0.722,
+  1.0,
+  0.18
+ ],
+ "stride": 0,
+ "stats": {
+  "hp": 410,
+  "speed": 3
+ },
+ "aim": "head",
+ "aimLimit": [
+  45,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.17,
+    0.04
+   ],
+   "size": [
+    0.34
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    0.33,
+    0.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.22,
+    0.02
+   ],
+   "size": [
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail1",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.12,
+    0.02
+   ],
+   "size": [
+    0.13,
+    0.45
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "nib",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.2,
+    0.03
+   ],
+   "size": [
+    0.12,
+    0.42
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "cap",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.26,
+    0.0
+   ],
+   "size": [
+    0.26,
+    0.62
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.04,
+    0.08
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.04,
+    0.08
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "nib": {
+   "bone": "nib",
+   "at": [
+    0.0,
+    -0.4,
+    0.065
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.04,
+    0.22
+   ]
+  },
+  "hand": {
+   "bone": "handR",
+   "at": [
+    0.0,
+    0.0,
+    0.12
+   ]
+  }
+ }
+}

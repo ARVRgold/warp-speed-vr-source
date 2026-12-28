@@ -1,0 +1,192 @@
+{
+ "id": "knight_b",
+ "title": "THE GLAD",
+ "card": "Laughs at everything. Including the ending.",
+ "floor": 9,
+ "size": 1.8,
+ "radius": 0.42,
+ "height": 1.9,
+ "accent": [
+  1.0,
+  0.604,
+  0.165
+ ],
+ "stride": 1.1,
+ "stats": {
+  "hp": 220,
+  "speed": 1.6
+ },
+ "aim": "head",
+ "aimLimit": [
+  45,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "chest",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.08,
+    0.01
+   ],
+   "size": [
+    0.3172,
+    0.582
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.25,
+    0.02
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "crest",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.11,
+    -0.02
+   ],
+   "size": [
+    0.165
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.61,
+    0.3,
+    0.44
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.12,
+    0.02
+   ],
+   "size": [
+    0.14,
+    0.72
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.12,
+    0.02
+   ],
+   "size": [
+    0.14,
+    0.72
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.06,
+    0.09
+   ],
+   "size": [
+    0.18
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.06,
+    0.09
+   ],
+   "size": [
+    0.18
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "puff",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.24
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.16
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.16
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.02,
+    0.34
+   ]
+  },
+  "trick": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.02,
+    0.34
+   ]
+  }
+ }
+}

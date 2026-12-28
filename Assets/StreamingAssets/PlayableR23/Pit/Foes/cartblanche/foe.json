@@ -1,0 +1,148 @@
+{
+ "id": "cartblanche",
+ "title": "CART BLANCHE",
+ "card": "No brakes. No list. No mercy.",
+ "floor": 1,
+ "size": 1.5,
+ "radius": 0.55,
+ "height": 1.45,
+ "accent": [
+  1.0,
+  0.247,
+  0.557
+ ],
+ "stride": 1.32,
+ "stats": {
+  "hp": 180,
+  "speed": 1.65
+ },
+ "aim": "head",
+ "aimLimit": [
+  45,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.18,
+    -0.04
+   ],
+   "size": [
+    0.66,
+    0.72,
+    1.24
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "belly",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    0.5,
+    0.34,
+    0.86
+   ],
+   "kind": "weak",
+   "when": "down"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.06,
+    0.19
+   ],
+   "size": [
+    0.31
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.26,
+    0.13
+   ],
+   "size": [
+    1.04,
+    0.46,
+    0.36
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handle",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.04,
+    -0.2
+   ],
+   "size": [
+    0.76,
+    0.62,
+    0.34
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.44,
+    -0.54
+   ],
+   "size": [
+    0.72,
+    0.62,
+    0.4
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.44,
+    0.36
+   ],
+   "size": [
+    0.72,
+    0.62,
+    0.4
+   ],
+   "kind": "armor"
+  }
+ ],
+ "points": {
+  "wheel": {
+   "bone": "wheelFR",
+   "at": [
+    0.0,
+    -0.085,
+    -0.055
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.04,
+    0.32
+   ]
+  }
+ }
+}

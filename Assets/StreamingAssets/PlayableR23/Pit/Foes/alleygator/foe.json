@@ -1,0 +1,309 @@
+{
+ "id": "alleygator",
+ "title": "ALLEYGATOR",
+ "card": "Collection is on Tuesdays. He collects.",
+ "floor": 10,
+ "size": 2.1,
+ "radius": 0.55,
+ "height": 2.2,
+ "accent": [
+  0.227,
+  0.878,
+  0.416
+ ],
+ "stride": 0.8,
+ "stats": {
+  "hp": 280,
+  "speed": 1.1
+ },
+ "aim": "body",
+ "aimLimit": [
+  34,
+  14
+ ],
+ "hit": [
+  {
+   "bone": "belly",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.36
+   ],
+   "kind": "full",
+   "when": "full"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.06,
+    0.0
+   ],
+   "size": [
+    0.88,
+    0.92,
+    0.88
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.12,
+    0.1
+   ],
+   "size": [
+    0.42,
+    0.34,
+    0.4
+   ],
+   "kind": "head"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.08,
+    0.56
+   ],
+   "size": [
+    0.32,
+    0.2,
+    0.62
+   ],
+   "kind": "head"
+  },
+  {
+   "bone": "jaw",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.05,
+    0.42
+   ],
+   "size": [
+    0.32,
+    0.14,
+    0.74
+   ],
+   "kind": "head"
+  },
+  {
+   "bone": "lid",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.03,
+    -0.02
+   ],
+   "size": [
+    0.92,
+    0.24,
+    0.92
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "neck1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.22
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "neck2",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.22
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.14
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.04,
+    0.05
+   ],
+   "size": [
+    0.26,
+    0.32,
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.14
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.04,
+    0.05
+   ],
+   "size": [
+    0.26,
+    0.32,
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.04,
+    -0.1
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail2",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.04,
+    -0.12
+   ],
+   "size": [
+    0.18
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail3",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    -0.1
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.02,
+    0.43
+   ]
+  },
+  "belly": {
+   "bone": "belly",
+   "at": [
+    0.0,
+    0.02,
+    0.28
+   ]
+  },
+  "lid": {
+   "bone": "lid",
+   "at": [
+    0.0,
+    0.11,
+    -0.02
+   ]
+  },
+  "tail": {
+   "bone": "tail3",
+   "at": [
+    0.0,
+    0.18,
+    -0.2
+   ]
+  }
+ }
+}

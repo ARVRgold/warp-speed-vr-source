@@ -1,0 +1,187 @@
+{
+ "id": "fan",
+ "title": "FAN CLUB",
+ "card": "They have been in the queue since they died.",
+ "floor": 8,
+ "size": 1.7,
+ "radius": 0.34,
+ "height": 1.72,
+ "accent": [
+  0.643,
+  1.0,
+  0.118
+ ],
+ "stride": 0.9,
+ "stats": {
+  "hp": 45,
+  "speed": 0.9
+ },
+ "aim": "head",
+ "aimLimit": [
+  50,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "plugL",
+   "shape": "sphere",
+   "at": [
+    -0.03,
+    0.01,
+    0.01
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "plugR",
+   "shape": "sphere",
+   "at": [
+    0.03,
+    0.01,
+    0.01
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "head",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.24,
+    0.01
+   ],
+   "size": [
+    0.2,
+    0.62
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "chest",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.02,
+    0.01
+   ],
+   "size": [
+    0.25,
+    0.62
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.3,
+    0.02
+   ],
+   "size": [
+    0.36,
+    0.72,
+    0.28
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foam",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.13
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "capsule",
+   "at": [
+    -0.05,
+    -0.11,
+    0.03
+   ],
+   "size": [
+    0.09,
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "box",
+   "at": [
+    0.13,
+    0.02,
+    0.05
+   ],
+   "size": [
+    0.6,
+    0.3,
+    0.36
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "earL": {
+   "bone": "head",
+   "at": [
+    -0.225,
+    0.215,
+    -0.01
+   ]
+  },
+  "earR": {
+   "bone": "head",
+   "at": [
+    0.225,
+    0.215,
+    -0.01
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.0,
+    0.15
+   ]
+  },
+  "handL": {
+   "bone": "handL",
+   "at": [
+    -0.02,
+    -0.08,
+    0.02
+   ]
+  },
+  "handR": {
+   "bone": "handR",
+   "at": [
+    0.02,
+    -0.08,
+    0.02
+   ]
+  },
+  "neck": {
+   "bone": "chest",
+   "at": [
+    0.0,
+    0.28,
+    0.0
+   ]
+  }
+ }
+}

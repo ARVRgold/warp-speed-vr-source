@@ -1,0 +1,221 @@
+{
+ "id": "mamahoard",
+ "title": "MAMA HOARD",
+ "card": "She kept your drums. She kept everybody's everything.",
+ "floor": 1,
+ "size": 7.0,
+ "radius": 1.4,
+ "height": 4.6,
+ "accent": [
+  1.0,
+  0.247,
+  0.557
+ ],
+ "stride": 2.2,
+ "stats": {
+  "hp": 6800,
+  "speed": 2.2
+ },
+ "aim": "head",
+ "aimLimit": [
+  25,
+  12
+ ],
+ "hit": [
+  {
+   "bone": "shell",
+   "shape": "box",
+   "at": [
+    0.0,
+    1.48,
+    -0.05
+   ],
+   "size": [
+    2.2,
+    3.0,
+    4.2
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.6
+   ],
+   "size": [
+    2.1,
+    1.35,
+    1.75
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    1.62,
+    1.05
+   ],
+   "size": [
+    2.05,
+    0.85,
+    0.95
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "shell",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.88,
+    0.67
+   ],
+   "size": [
+    2.8,
+    0.85,
+    0.62
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "belly1",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -0.35
+   ],
+   "size": [
+    1.65,
+    1.5,
+    1.7
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "clawL",
+   "shape": "box",
+   "at": [
+    -0.28,
+    0.85,
+    0.04
+   ],
+   "size": [
+    1.95,
+    2.45,
+    0.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "clawR",
+   "shape": "box",
+   "at": [
+    0.18,
+    0.85,
+    -0.04
+   ],
+   "size": [
+    1.65,
+    2.45,
+    1.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.22,
+    -0.1
+   ],
+   "size": [
+    4.0,
+    1.15,
+    2.5
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -0.15,
+    1.45
+   ]
+  },
+  "clawL": {
+   "bone": "clawL",
+   "at": [
+    -0.3,
+    1.2,
+    0.0
+   ]
+  },
+  "clawR": {
+   "bone": "clawR",
+   "at": [
+    0.1,
+    1.2,
+    0.0
+   ]
+  },
+  "shell": {
+   "bone": "shell",
+   "at": [
+    0.0,
+    0.95,
+    0.0
+   ]
+  },
+  "belly": {
+   "bone": "belly1",
+   "at": [
+    0.0,
+    0.0,
+    -0.3
+   ]
+  },
+  "roof": {
+   "bone": "rack",
+   "at": [
+    0.0,
+    0.6,
+    -0.05
+   ]
+  },
+  "lock0": {
+   "bone": "lock0",
+   "at": [
+    0.0,
+    -0.24,
+    0.26
+   ]
+  },
+  "lock1": {
+   "bone": "lock1",
+   "at": [
+    -0.26,
+    -0.24,
+    0.0
+   ]
+  },
+  "lock2": {
+   "bone": "lock2",
+   "at": [
+    0.26,
+    -0.24,
+    0.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "dish",
+ "title": "DISH BEST SERVED COLD",
+ "card": "Revenge, with a view.",
+ "floor": 5,
+ "size": 2.2,
+ "radius": 0.8,
+ "height": 2.2,
+ "accent": [
+  0.435,
+  0.941,
+  1.0
+ ],
+ "stride": 1.0,
+ "stats": {
+  "hp": 220,
+  "speed": 1.1
+ },
+ "aim": "neck",
+ "aimLimit": [
+  25,
+  20
+ ],
+ "hit": [
+  {
+   "bone": "box",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.06,
+    -0.06
+   ],
+   "size": [
+    0.56,
+    0.56,
+    0.4
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "plate",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.02,
+    0.14
+   ],
+   "size": [
+    1.5,
+    1.46,
+    0.3
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "eye",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.02
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.04,
+    -0.06
+   ],
+   "size": [
+    0.72,
+    0.54,
+    0.74
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "box",
+   "at": [
+    0.02,
+    0.18,
+    0.04
+   ],
+   "size": [
+    0.36,
+    0.56,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "box",
+   "at": [
+    -0.02,
+    0.18,
+    0.04
+   ],
+   "size": [
+    0.36,
+    0.56,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footB",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.18,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.56,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "neck",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.12,
+    -0.08
+   ],
+   "size": [
+    0.16,
+    0.6
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "eye",
+   "at": [
+    0.0,
+    0.02,
+    0.18
+   ]
+  },
+  "eye": {
+   "bone": "eye",
+   "at": [
+    0.0,
+    0.02,
+    0.15
+   ]
+  },
+  "weak": {
+   "bone": "box",
+   "at": [
+    0.0,
+    0.06,
+    -0.2
+   ]
+  }
+ }
+}

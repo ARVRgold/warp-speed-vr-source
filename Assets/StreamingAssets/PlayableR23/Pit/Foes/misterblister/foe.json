@@ -1,0 +1,320 @@
+{
+ "id": "misterblister",
+ "title": "MISTER BLISTER",
+ "card": "He is on a roll. Mind the toes.",
+ "floor": 8,
+ "size": 4.5,
+ "radius": 1.35,
+ "height": 4.75,
+ "accent": [
+  1.0,
+  0.416,
+  0.588
+ ],
+ "stride": 1.8,
+ "stats": {
+  "hp": 3000,
+  "speed": 3.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  30,
+  12
+ ],
+ "hit": [
+  {
+   "bone": "valve",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.04,
+    0.12
+   ],
+   "size": [
+    0.46
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "blister",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.36
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "chest",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.2,
+    0.05
+   ],
+   "size": [
+    0.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.75,
+    0.0
+   ],
+   "size": [
+    1.45,
+    0.7,
+    1.05
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.02,
+    0.22,
+    0.56
+   ],
+   "size": [
+    2.1,
+    0.8,
+    1.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "toe0",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.26,
+    0.02
+   ],
+   "size": [
+    0.33,
+    0.784
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "toe1",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.24,
+    0.02
+   ],
+   "size": [
+    0.205,
+    0.644
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "toe2",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.22,
+    0.02
+   ],
+   "size": [
+    0.19,
+    0.592
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "toe3",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.2,
+    0.02
+   ],
+   "size": [
+    0.178,
+    0.5424
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "toe4",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.18,
+    0.02
+   ],
+   "size": [
+    0.165,
+    0.492
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "capsule",
+   "at": [
+    -0.06,
+    -0.26,
+    0.04
+   ],
+   "size": [
+    0.17,
+    0.75
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    -0.04,
+    -0.24,
+    0.05
+   ],
+   "size": [
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "thighL",
+   "shape": "capsule",
+   "at": [
+    -0.03,
+    -0.28,
+    0.02
+   ],
+   "size": [
+    0.22,
+    0.7
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.16,
+    0.1
+   ],
+   "size": [
+    0.44,
+    0.56,
+    0.95
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "foreR",
+   "shape": "capsule",
+   "at": [
+    0.06,
+    -0.26,
+    0.04
+   ],
+   "size": [
+    0.17,
+    0.75
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.04,
+    -0.24,
+    0.05
+   ],
+   "size": [
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "thighR",
+   "shape": "capsule",
+   "at": [
+    0.03,
+    -0.28,
+    0.02
+   ],
+   "size": [
+    0.22,
+    0.7
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.16,
+    0.1
+   ],
+   "size": [
+    0.44,
+    0.56,
+    0.95
+   ],
+   "kind": "armor"
+  }
+ ],
+ "points": {
+  "zip": {
+   "bone": "valve",
+   "at": [
+    0.0,
+    0.0,
+    0.2
+   ]
+  },
+  "blister": {
+   "bone": "blister",
+   "at": [
+    0.0,
+    0.0,
+    0.1
+   ]
+  },
+  "mouth": {
+   "bone": "tong",
+   "at": [
+    0.0,
+    0.18,
+    0.8
+   ]
+  },
+  "handL": {
+   "bone": "handL",
+   "at": [
+    0.0,
+    -0.22,
+    0.04
+   ]
+  },
+  "handR": {
+   "bone": "handR",
+   "at": [
+    0.0,
+    -0.22,
+    0.04
+   ]
+  }
+ }
+}

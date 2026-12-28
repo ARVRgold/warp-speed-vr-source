@@ -1,0 +1,163 @@
+{
+ "id": "elfesteem",
+ "title": "ELF ESTEEM",
+ "card": "Never misses. A mirror, that is.",
+ "floor": 9,
+ "size": 1.9,
+ "radius": 0.32,
+ "height": 2.0,
+ "accent": [
+  1.0,
+  0.373,
+  0.659
+ ],
+ "stride": 1.25,
+ "stats": {
+  "hp": 95,
+  "speed": 2.2
+ },
+ "aim": "head",
+ "aimLimit": [
+  50,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "chest",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.13,
+    0.0
+   ],
+   "size": [
+    0.2,
+    0.52
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.16,
+    0.02
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "quiff",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.09,
+    0.03
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.08,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.34,
+    0.32
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.12,
+    0.0
+   ],
+   "size": [
+    0.1,
+    0.74
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.12,
+    0.0
+   ],
+   "size": [
+    0.1,
+    0.74
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "mirror",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.05,
+    0.02
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "bow",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -0.04
+   ],
+   "size": [
+    0.1,
+    1.1,
+    0.16
+   ],
+   "kind": "soft"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.005,
+    0.075
+   ]
+  },
+  "arrow": {
+   "bone": "bow",
+   "at": [
+    0.0,
+    0.03,
+    0.1
+   ]
+  },
+  "mirror": {
+   "bone": "mirror",
+   "at": [
+    0.0,
+    0.045,
+    0.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "id": "bottombouncer",
+ "title": "BOTTOM BOUNCER",
+ "card": "You are not getting in. You are not getting up either.",
+ "floor": 6,
+ "size": 2.3,
+ "radius": 0.72,
+ "height": 2.3,
+ "accent": [
+  1.0,
+  0.227,
+  0.141
+ ],
+ "stride": 1.0,
+ "stats": {
+  "hp": 360,
+  "speed": 1.1
+ },
+ "aim": "head",
+ "aimLimit": [
+  40,
+  18
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.42,
+    0.08
+   ],
+   "size": [
+    1.24,
+    0.96,
+    0.8
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.37,
+    0.03
+   ],
+   "size": [
+    0.36
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "hose0",
+   "shape": "sphere",
+   "at": [
+    0.05,
+    0.12,
+    -0.02
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "tank",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.02,
+    -0.14
+   ],
+   "size": [
+    0.25,
+    0.9
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "armL",
+   "shape": "capsule",
+   "at": [
+    -0.24,
+    -0.3,
+    0.16
+   ],
+   "size": [
+    0.26,
+    1.1
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armR",
+   "shape": "capsule",
+   "at": [
+    0.24,
+    -0.3,
+    0.3
+   ],
+   "size": [
+    0.26,
+    1.1
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.06,
+    0.02
+   ],
+   "size": [
+    0.95,
+    0.42,
+    0.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "root",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.26,
+    0.1
+   ],
+   "size": [
+    0.95,
+    0.52,
+    0.72
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.37,
+    0.34
+   ]
+  },
+  "grille": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.37,
+    0.34
+   ]
+  },
+  "hose": {
+   "bone": "hose0",
+   "at": [
+    0.03,
+    0.24,
+    -0.04
+   ]
+  },
+  "muzzle": {
+   "bone": "gun",
+   "at": [
+    0.0,
+    0.06,
+    0.7
+   ]
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "brollybat",
+ "title": "BROLLY BAT",
+ "card": "Brings its own bad weather.",
+ "floor": 1,
+ "size": 1.0,
+ "radius": 0.35,
+ "height": 1.0,
+ "accent": [
+  1.0,
+  0.29,
+  0.11
+ ],
+ "stride": 1.8,
+ "stats": {
+  "hp": 40,
+  "speed": 3.2
+ },
+ "aim": "head",
+ "aimLimit": [
+  70,
+  50
+ ],
+ "hit": [
+  {
+   "bone": "crown",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    1.36,
+    0.36,
+    1.36
+   ],
+   "kind": "armor",
+   "when": "open"
+  },
+  {
+   "bone": "shaft",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.13,
+    0.82
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.01
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hook",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.05,
+    0.05
+   ],
+   "size": [
+    0.14
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "crown",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.34,
+    0.0
+   ],
+   "size": [
+    0.42
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.008,
+    0.1
+   ]
+  },
+  "hook": {
+   "bone": "hook",
+   "at": [
+    0.0,
+    -0.09,
+    0.06
+   ]
+  }
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "id": "colonelkernel",
+ "title": "COLONEL KERNEL",
+ "card": "Never popped under pressure. Has others for that.",
+ "floor": 2,
+ "size": 1.7,
+ "radius": 0.42,
+ "height": 1.85,
+ "accent": [
+  1.0,
+  0.353,
+  0.165
+ ],
+ "stride": 1.16,
+ "stats": {
+  "hp": 600,
+  "speed": 2.1
+ },
+ "aim": "head",
+ "aimLimit": [
+  45,
+  22
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.13,
+    0.02
+   ],
+   "size": [
+    0.33,
+    0.76
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.2,
+    0.05
+   ],
+   "size": [
+    0.29
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "cap",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.13,
+    0.0
+   ],
+   "size": [
+    0.25
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "hips",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.12,
+    0.0
+   ],
+   "size": [
+    0.33
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.05
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.05
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.1,
+    0.05
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.1,
+    0.05
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.02,
+    0.15
+   ]
+  },
+  "crop": {
+   "bone": "crop1",
+   "at": [
+    0.0,
+    0.06,
+    0.3
+   ]
+  },
+  "hat": {
+   "bone": "cap",
+   "at": [
+    0.0,
+    0.24,
+    0.02
+   ]
+  }
+ }
+}

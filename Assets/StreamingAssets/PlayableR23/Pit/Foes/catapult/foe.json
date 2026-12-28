@@ -1,0 +1,164 @@
+{
+ "id": "catapult",
+ "title": "CATAPULT",
+ "card": "Always lands on somebody else's feet.",
+ "floor": 9,
+ "size": 2.4,
+ "radius": 0.85,
+ "height": 1.75,
+ "accent": [
+  1.0,
+  0.373,
+  0.722
+ ],
+ "stride": 1.885,
+ "stats": {
+  "hp": 260,
+  "speed": 0.8
+ },
+ "aim": "chead",
+ "aimLimit": [
+  50,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "cat",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.14,
+    0.02
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "chead",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.13,
+    0.02
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "frame",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    1.2,
+    0.34,
+    1.95
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "frame",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.6,
+    -0.16
+   ],
+   "size": [
+    1.0,
+    1.15,
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "rope",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.24,
+    0.34,
+    0.34
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "arm",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -0.68
+   ],
+   "size": [
+    0.3,
+    0.3,
+    1.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "spoon",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail1",
+   "shape": "sphere",
+   "at": [
+    0.1,
+    0.22,
+    0.0
+   ],
+   "size": [
+    0.24
+   ],
+   "kind": "soft"
+  }
+ ],
+ "points": {
+  "spoon": {
+   "bone": "spoon",
+   "at": [
+    0.0,
+    0.15,
+    0.0
+   ]
+  },
+  "rope": {
+   "bone": "rope",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mouth": {
+   "bone": "cjaw",
+   "at": [
+    0.0,
+    0.02,
+    0.08
+   ]
+  }
+ }
+}

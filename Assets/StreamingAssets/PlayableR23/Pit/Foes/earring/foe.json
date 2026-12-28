@@ -1,0 +1,298 @@
+{
+ "id": "earring",
+ "title": "EARRING",
+ "card": "One loop of the song. It has more.",
+ "floor": 8,
+ "size": 5.0,
+ "radius": 3.6,
+ "height": 5.2,
+ "accent": [
+  1.0,
+  0.361,
+  0.769
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 700,
+  "speed": 0.0
+ },
+ "aim": "ear",
+ "aimLimit": [
+  14,
+  8
+ ],
+ "hit": [
+  {
+   "bone": "stumpL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.4,
+    0.0
+   ],
+   "size": [
+    0.86,
+    1.8
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "stumpR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.4,
+    0.0
+   ],
+   "size": [
+    0.86,
+    1.8
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "plug",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.0448,
+    0.4478
+   ],
+   "size": [
+    0.72
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "ear",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.45,
+    0.28
+   ],
+   "size": [
+    2.3,
+    3.1,
+    0.9
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n0",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.02
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.38
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n2",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.38
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n3",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.02
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n4",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.02
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n5",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.02
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n6",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.02
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n7",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.02
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n8",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.02
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n9",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.02
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n10",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.38
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n11",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.38
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n12",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    1.02
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hoop",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.46,
+    0.0
+   ],
+   "size": [
+    0.55
+   ],
+   "kind": "armor"
+  }
+ ],
+ "points": {
+  "plug": {
+   "bone": "plug",
+   "at": [
+    0.0,
+    -0.1045,
+    1.0448
+   ]
+  },
+  "saw": {
+   "bone": "n3",
+   "at": [
+    -0.0428,
+    -0.0966,
+    0.0
+   ]
+  },
+  "ear": {
+   "bone": "ear",
+   "at": [
+    0.0,
+    0.51,
+    0.75
+   ]
+  },
+  "top": {
+   "bone": "n6",
+   "at": [
+    0.0,
+    0.81,
+    0.0
+   ]
+  }
+ }
+}

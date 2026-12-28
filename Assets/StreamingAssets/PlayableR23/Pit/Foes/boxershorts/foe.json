@@ -1,0 +1,117 @@
+{
+ "id": "boxershorts",
+ "title": "BOXER SHORTS",
+ "card": "Undefeated. Unwashed.",
+ "floor": 1,
+ "size": 1.8,
+ "radius": 0.5,
+ "height": 1.75,
+ "accent": [
+  1.0,
+  0.247,
+  0.431
+ ],
+ "stride": 1.1,
+ "stats": {
+  "hp": 240,
+  "speed": 1.9
+ },
+ "aim": "chest",
+ "aimLimit": [
+  25,
+  14
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.08,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.76
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.05,
+    0.0
+   ],
+   "size": [
+    0.76,
+    0.21,
+    0.66
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "fistL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.05
+   ],
+   "size": [
+    0.21
+   ],
+   "kind": "armor",
+   "when": "guard"
+  },
+  {
+   "bone": "fistR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.05
+   ],
+   "size": [
+    0.21
+   ],
+   "kind": "armor",
+   "when": "guard"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.08,
+    0.0
+   ]
+  },
+  "band": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.05,
+    0.16
+   ]
+  },
+  "gloveL": {
+   "bone": "fistL",
+   "at": [
+    0.0,
+    0.0,
+    0.2
+   ]
+  },
+  "gloveR": {
+   "bone": "fistR",
+   "at": [
+    0.0,
+    0.0,
+    0.2
+   ]
+  }
+ }
+}

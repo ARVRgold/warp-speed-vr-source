@@ -1,0 +1,122 @@
+{
+ "id": "masshysteria",
+ "title": "MASS HYSTERIA",
+ "card": "Five voices, one nerve.",
+ "floor": 7,
+ "size": 2.2,
+ "radius": 1.0,
+ "height": 2.1,
+ "accent": [
+  0.847,
+  0.353,
+  1.0
+ ],
+ "stride": 1.2,
+ "stats": {
+  "hp": 260,
+  "speed": 1.2
+ },
+ "aim": "middle",
+ "aimLimit": [
+  20,
+  10
+ ],
+ "hit": [
+  {
+   "bone": "middle",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "planet1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "size": [
+    0.3528
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "planet2",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "size": [
+    0.308
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "planet3",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "size": [
+    0.2856
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "planet4",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "size": [
+    0.2744
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "planet5",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "size": [
+    0.224
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "middle",
+   "at": [
+    0.0,
+    0.0,
+    0.25
+   ]
+  },
+  "middle": {
+   "bone": "middle",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

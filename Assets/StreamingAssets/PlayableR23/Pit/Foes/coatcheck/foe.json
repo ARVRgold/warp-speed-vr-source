@@ -1,0 +1,182 @@
+{
+ "id": "coatcheck",
+ "title": "COAT CHECK",
+ "card": "May I take your coat? And your arms?",
+ "floor": 1,
+ "size": 2.4,
+ "radius": 0.62,
+ "height": 2.4,
+ "accent": [
+  1.0,
+  0.247,
+  0.557
+ ],
+ "stride": 0.9,
+ "stats": {
+  "hp": 460,
+  "speed": 1.8
+ },
+ "aim": "head",
+ "aimLimit": [
+  60,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "hat",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "size": [
+    0.34
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.2,
+    0.06
+   ],
+   "size": [
+    0.33
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "size": [
+    1.08,
+    0.72,
+    0.86
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.24,
+    0.0
+   ],
+   "size": [
+    1.02,
+    0.8,
+    0.92
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "spin",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.28,
+    0.0
+   ],
+   "size": [
+    0.86,
+    0.6,
+    0.96
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "arm2L",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.1,
+    0.04
+   ],
+   "size": [
+    0.15,
+    0.7
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "arm2R",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.1,
+    0.04
+   ],
+   "size": [
+    0.15,
+    0.7
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.3,
+    0.0
+   ],
+   "size": [
+    1.66,
+    1.0,
+    0.9
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.03,
+    0.1
+   ]
+  },
+  "hat": {
+   "bone": "hat",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "grab": {
+   "bone": "root",
+   "at": [
+    0.0,
+    1.08,
+    1.75
+   ]
+  },
+  "cuffL": {
+   "bone": "arm3L",
+   "at": [
+    0.06,
+    -0.18,
+    0.12
+   ]
+  },
+  "cuffR": {
+   "bone": "arm3R",
+   "at": [
+    -0.06,
+    -0.18,
+    0.12
+   ]
+  }
+ }
+}

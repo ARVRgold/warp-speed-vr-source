@@ -1,0 +1,70 @@
+{
+ "id": "kernel",
+ "title": "KERNEL",
+ "card": "Drafted yesterday. Popping today.",
+ "floor": 2,
+ "size": 0.45,
+ "radius": 0.17,
+ "height": 0.46,
+ "accent": [
+  1.0,
+  0.353,
+  0.165
+ ],
+ "stride": 0.46,
+ "stats": {
+  "hp": 10,
+  "speed": 4.3
+ },
+ "aim": "body",
+ "aimLimit": [
+  30,
+  20
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.0
+   ],
+   "size": [
+    0.16
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "top",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.06,
+    0.0
+   ],
+   "size": [
+    0.1
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.035,
+    0.13
+   ]
+  },
+  "top": {
+   "bone": "cap",
+   "at": [
+    0.0,
+    0.055,
+    0.0
+   ]
+  }
+ }
+}

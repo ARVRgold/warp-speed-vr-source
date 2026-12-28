@@ -1,0 +1,41 @@
+{
+  "routing": "quest-r24\\source\\assets\\audio\\reference0992\\manifest.json",
+  "variant_index": 0,
+  "source_gain_db": -8,
+  "bus": "SFX",
+  "cues": [
+    {
+      "cue": "menu_hover",
+      "source": "tools/speed-audio/polish_speed_sfx.py (punk rim click, wave 2D)",
+      "file": "isolated_menu_hover_00.wav",
+      "bytes": 7244,
+      "sha256": "d5868d672ed57b431cbfa0ca6ca55a1dde8dac9e9b17f287cf06c9eeec8f59e1",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 3600,
+      "seconds": 0.075
+    },
+    {
+      "cue": "menu_click",
+      "source": "tools/speed-audio/polish_speed_sfx.py (punk rim click, wave 2D)",
+      "file": "isolated_menu_click_00.wav",
+      "bytes": 13484,
+      "sha256": "092ec7e0a764b7d6fa1f2e19a179c7ac8edfe8ef8bcd593d5722956df38e372f",
+      "sample_rate": 48000,
+      "channels": 1,
+      "frames": 6720,
+      "seconds": 0.14
+    },
+    {
+      "cue": "vr_initialize",
+      "source": "quest-r24\\source\\assets\\audio\\reference099\\isolated_vr_initialize_00.wav",
+      "file": "isolated_vr_initialize_00.wav",
+      "bytes": 518444,
+      "sha256": "cb6742bd259eb4e0da9980c59f272682ae1344842c4e070787aabb43646262b5",
+      "sample_rate": 48000,
+      "channels": 2,
+      "frames": 129600,
+      "seconds": 2.7
+    }
+  ]
+}

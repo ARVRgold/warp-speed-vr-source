@@ -1,0 +1,172 @@
+{
+ "id": "deadhead",
+ "title": "DEADHEAD",
+ "card": "Loses his head at every show.",
+ "floor": 8,
+ "size": 1.8,
+ "radius": 0.42,
+ "height": 1.92,
+ "accent": [
+  1.0,
+  0.447,
+  0.071
+ ],
+ "stride": 0.9,
+ "stats": {
+  "hp": 110,
+  "speed": 1.3
+ },
+ "aim": "head",
+ "aimLimit": [
+  55,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.165,
+    0.0
+   ],
+   "size": [
+    0.22
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "ball",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.015,
+    0.0
+   ],
+   "size": [
+    0.1
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.12,
+    0.02
+   ],
+   "size": [
+    0.42,
+    0.4,
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.04,
+    0.02
+   ],
+   "size": [
+    0.38,
+    0.3,
+    0.34
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "capsule",
+   "at": [
+    -0.02,
+    -0.13,
+    0.03
+   ],
+   "size": [
+    0.075,
+    0.52
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "capsule",
+   "at": [
+    0.02,
+    -0.13,
+    0.03
+   ],
+   "size": [
+    0.075,
+    0.52
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.02,
+    0.02
+   ],
+   "size": [
+    0.11,
+    0.62
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.02,
+    0.02
+   ],
+   "size": [
+    0.11,
+    0.62
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "neck": {
+   "bone": "ball",
+   "at": [
+    0.0,
+    0.015,
+    0.0
+   ]
+  },
+  "head": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.165,
+    0.02
+   ]
+  },
+  "handR": {
+   "bone": "handR",
+   "at": [
+    0.01,
+    -0.1,
+    0.03
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.005,
+    0.14
+   ]
+  }
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "cableguy",
+ "title": "CABLE GUY",
+ "card": "Somewhere between eight and never.",
+ "floor": 5,
+ "size": 1.9,
+ "radius": 0.42,
+ "height": 1.92,
+ "accent": [
+  1.0,
+  0.31,
+  0.816
+ ],
+ "stride": 1.1,
+ "stats": {
+  "hp": 160,
+  "speed": 1.8
+ },
+ "aim": "head",
+ "aimLimit": [
+  55,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "chest",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.06,
+    -0.02
+   ],
+   "size": [
+    0.27,
+    0.78
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.19,
+    0.02
+   ],
+   "size": [
+    0.23
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    0.52,
+    0.3,
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.12,
+    0.03
+   ],
+   "size": [
+    0.21
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.12,
+    0.03
+   ],
+   "size": [
+    0.18
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "capsule",
+   "at": [
+    0.03,
+    -0.16,
+    0.04
+   ],
+   "size": [
+    0.1,
+    0.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.2,
+    0.02
+   ],
+   "size": [
+    0.24,
+    0.62,
+    0.36
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.2,
+    0.02
+   ],
+   "size": [
+    0.24,
+    0.62,
+    0.36
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.02,
+    0.14
+   ]
+  },
+  "plug": {
+   "bone": "handR",
+   "at": [
+    -0.01,
+    -0.32,
+    0.08
+   ]
+  },
+  "handL": {
+   "bone": "handL",
+   "at": [
+    0.01,
+    -0.32,
+    0.08
+   ]
+  },
+  "handR": {
+   "bone": "handR",
+   "at": [
+    -0.01,
+    -0.32,
+    0.08
+   ]
+  },
+  "weak": {
+   "bone": "handR",
+   "at": [
+    -0.01,
+    -0.18,
+    0.06
+   ]
+  }
+ }
+}

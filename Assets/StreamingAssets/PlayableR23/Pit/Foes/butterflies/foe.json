@@ -1,0 +1,148 @@
+{
+ "id": "butterflies",
+ "title": "BUTTERFLIES",
+ "card": "You always get them when you are nervous.",
+ "floor": 6,
+ "size": 1.25,
+ "radius": 0.55,
+ "height": 1.25,
+ "accent": [
+  0.353,
+  1.0,
+  0.784
+ ],
+ "stride": 1.2,
+ "stats": {
+  "hp": 190,
+  "speed": 3.2
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "b0",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.01,
+    0.0
+   ],
+   "size": [
+    0.235
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "b1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.01,
+    0.0
+   ],
+   "size": [
+    0.235
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "b2",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.01,
+    0.0
+   ],
+   "size": [
+    0.235
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "b3",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.01,
+    0.0
+   ],
+   "size": [
+    0.235
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "b4",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.01,
+    0.0
+   ],
+   "size": [
+    0.235
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "b5",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.01,
+    0.0
+   ],
+   "size": [
+    0.235
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "b6",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.01,
+    0.0
+   ],
+   "size": [
+    0.235
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "maw",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    -0.05
+   ],
+   "size": [
+    0.3
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "maw",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mid": {
+   "bone": "flock",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

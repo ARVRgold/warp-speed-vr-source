@@ -1,0 +1,316 @@
+{
+ "id": "angler",
+ "title": "THE ANGLER",
+ "card": "Kid, he can make you HUGE. He is speaking of himself.",
+ "floor": 6,
+ "size": 14.0,
+ "radius": 3.2,
+ "height": 7.0,
+ "accent": [
+  1.0,
+  0.784,
+  0.227
+ ],
+ "stride": 6.0,
+ "stats": {
+  "hp": 6800,
+  "speed": 3.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  22,
+  18
+ ],
+ "hit": [
+  {
+   "bone": "mic",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -1.72,
+    0.0
+   ],
+   "size": [
+    0.95
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    1.3,
+    2.6
+   ],
+   "size": [
+    4.6,
+    3.0,
+    4.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "jaw",
+   "shape": "box",
+   "at": [
+    0.0,
+    -1.45,
+    2.0
+   ],
+   "size": [
+    4.5,
+    1.7,
+    4.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    -0.3
+   ],
+   "size": [
+    2.72
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wig0",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.3,
+    -0.5
+   ],
+   "size": [
+    3.6,
+    1.1,
+    4.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "rod0",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.8,
+    0.1
+   ],
+   "size": [
+    0.42,
+    2.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "rod2",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    1.0
+   ],
+   "size": [
+    0.5,
+    0.7,
+    2.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "size": [
+    1.75
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail2",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.05,
+    -0.2
+   ],
+   "size": [
+    1.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail3",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "size": [
+    0.75
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "fluke",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "size": [
+    0.7,
+    4.8,
+    2.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "dors",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.75,
+    -1.6
+   ],
+   "size": [
+    0.6,
+    1.7,
+    3.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tie1",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.55,
+    -0.25
+   ],
+   "size": [
+    1.2,
+    3.2,
+    1.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "finL",
+   "shape": "sphere",
+   "at": [
+    -0.3,
+    -0.1,
+    0.0
+   ],
+   "size": [
+    0.95
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "box",
+   "at": [
+    -1.15,
+    -0.45,
+    -0.4
+   ],
+   "size": [
+    2.4,
+    1.6,
+    4.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "finR",
+   "shape": "sphere",
+   "at": [
+    0.3,
+    -0.1,
+    0.0
+   ],
+   "size": [
+    0.95
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "box",
+   "at": [
+    1.15,
+    -0.45,
+    -0.4
+   ],
+   "size": [
+    2.4,
+    1.6,
+    4.0
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "lure": {
+   "bone": "mic",
+   "at": [
+    0.0,
+    -1.79,
+    0.0
+   ]
+  },
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -0.65,
+    5.0
+   ]
+  },
+  "eye1": {
+   "bone": "eyeL",
+   "at": [
+    0.0,
+    0.0,
+    0.8
+   ]
+  },
+  "eye2": {
+   "bone": "eyeR",
+   "at": [
+    0.0,
+    0.0,
+    0.8
+   ]
+  },
+  "throat": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -0.5,
+    1.4
+   ]
+  },
+  "cigar": {
+   "bone": "cigar",
+   "at": [
+    0.93,
+    0.32,
+    1.9
+   ]
+  }
+ }
+}

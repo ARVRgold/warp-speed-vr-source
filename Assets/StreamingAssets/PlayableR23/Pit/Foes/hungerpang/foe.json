@@ -1,0 +1,161 @@
+{
+ "id": "hungerpang",
+ "title": "HUNGER PANG",
+ "card": "It rings for dinner. You are dinner.",
+ "floor": 6,
+ "size": 1.7,
+ "radius": 0.52,
+ "height": 1.72,
+ "accent": [
+  1.0,
+  0.71,
+  0.18
+ ],
+ "stride": 0.72,
+ "stats": {
+  "hp": 460,
+  "speed": 1.5
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "gong",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.02
+   ],
+   "size": [
+    1.02,
+    1.02,
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "boss",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.01,
+    0.07
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "root",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.3,
+    0.06
+   ],
+   "size": [
+    0.66,
+    0.6,
+    0.44
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "mallet1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.18
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "mallet",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.0,
+    0.15
+   ],
+   "size": [
+    0.09,
+    0.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.03,
+    0.03
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.01,
+    0.16
+   ]
+  },
+  "boss": {
+   "bone": "boss",
+   "at": [
+    0.0,
+    0.015,
+    0.16
+   ]
+  },
+  "mallet": {
+   "bone": "mallet1",
+   "at": [
+    0.0,
+    0.01,
+    0.3
+   ]
+  }
+ }
+}

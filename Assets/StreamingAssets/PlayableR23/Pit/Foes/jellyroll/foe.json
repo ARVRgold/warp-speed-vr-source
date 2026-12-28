@@ -1,0 +1,120 @@
+{
+ "id": "jellyroll",
+ "title": "JELLY ROLL",
+ "card": "Shocking on the dance floor.",
+ "floor": 6,
+ "size": 1.4,
+ "radius": 0.62,
+ "height": 1.4,
+ "accent": [
+  1.0,
+  0.353,
+  0.816
+ ],
+ "stride": 0.8,
+ "stats": {
+  "hp": 70,
+  "speed": 0.8
+ },
+ "aim": "body",
+ "aimLimit": [
+  50,
+  15
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.06,
+    0.0
+   ],
+   "size": [
+    0.37
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "skirt",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.14,
+    0.0
+   ],
+   "size": [
+    1.16,
+    0.4,
+    1.16
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "leg0",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.42,
+    0.0
+   ],
+   "size": [
+    0.15,
+    0.9
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "leg1",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.42,
+    0.0
+   ],
+   "size": [
+    0.15,
+    0.9
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "leg2",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.42,
+    0.0
+   ],
+   "size": [
+    0.15,
+    0.9
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "leg3",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.42,
+    0.0
+   ],
+   "size": [
+    0.15,
+    0.9
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "lips",
+   "at": [
+    0.0,
+    0.0,
+    0.035
+   ]
+  }
+ }
+}

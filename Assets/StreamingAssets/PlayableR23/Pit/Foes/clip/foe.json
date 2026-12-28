@@ -1,0 +1,306 @@
+{
+ "id": "clip",
+ "title": "PAPER CLIPPER",
+ "card": "He bends into anything. He never helps.",
+ "floor": 11,
+ "size": 2.2,
+ "radius": 0.85,
+ "height": 2.2,
+ "accent": [
+  1.0,
+  0.541,
+  0.227
+ ],
+ "stride": 1.2,
+ "stats": {
+  "hp": 190,
+  "speed": 3.2
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "pin",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.36,
+    -0.1
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.28,
+    0.08
+   ],
+   "size": [
+    1.1,
+    1.16,
+    0.84
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "w1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w3",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w5",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w7",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w9",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w11",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w13",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w15",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w17",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w19",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w21",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w23",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w25",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w27",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w29",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w31",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w33",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "w35",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.0,
+    0.52
+   ]
+  },
+  "pin": {
+   "bone": "pin",
+   "at": [
+    0.0,
+    0.42,
+    -0.12
+   ]
+  }
+ }
+}

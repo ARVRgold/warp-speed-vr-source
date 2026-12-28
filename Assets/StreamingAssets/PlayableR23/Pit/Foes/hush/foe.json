@@ -1,0 +1,174 @@
+{
+ "id": "hush",
+ "title": "MISTER HUSH",
+ "card": "Good evening. Please do not make a sound.",
+ "floor": 3,
+ "size": 3.2,
+ "radius": 0.6,
+ "height": 3.2,
+ "accent": [
+  0.722,
+  1.0,
+  0.18
+ ],
+ "stride": 1.5,
+ "stats": {
+  "hp": 2700,
+  "speed": 3.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  45,
+  22
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.36,
+    0.03
+   ],
+   "size": [
+    0.36
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.12,
+    0.03
+   ],
+   "size": [
+    0.74,
+    0.62,
+    0.36
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.14,
+    -0.02
+   ],
+   "size": [
+    0.56,
+    0.72,
+    0.44
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "legL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.36,
+    0.0
+   ],
+   "size": [
+    0.14,
+    0.85
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "legR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.36,
+    0.0
+   ],
+   "size": [
+    0.14,
+    0.85
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.4,
+    0.02
+   ],
+   "size": [
+    0.14,
+    0.85
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.4,
+    0.02
+   ],
+   "size": [
+    0.14,
+    0.85
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "coatL",
+   "shape": "capsule",
+   "at": [
+    -0.04,
+    -0.4,
+    -0.06
+   ],
+   "size": [
+    0.16,
+    0.8
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "mic",
+   "at": [
+    0.0,
+    0.101,
+    0.1788
+   ]
+  },
+  "hand": {
+   "bone": "jdxR",
+   "at": [
+    0.0,
+    -0.1667,
+    0.0058
+   ]
+  },
+  "head": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.36,
+    0.035
+   ]
+  },
+  "weak": {
+   "bone": "head",
+   "at": [
+    0,
+    0.36,
+    0.035
+   ]
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "levels",
+ "title": "LEVELS",
+ "card": "It goes up. It goes down. It takes you with it.",
+ "floor": 3,
+ "size": 2.5,
+ "radius": 0.46,
+ "height": 2.35,
+ "accent": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "stride": 0,
+ "stats": {
+  "hp": 120,
+  "speed": 1
+ },
+ "aim": "head",
+ "aimLimit": [
+  35,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "b1",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.116,
+    0.0
+   ],
+   "size": [
+    0.68,
+    0.46,
+    0.5
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "b3",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.116,
+    0.0
+   ],
+   "size": [
+    0.64,
+    0.46,
+    0.5
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "b0",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.116,
+    0.0
+   ],
+   "size": [
+    0.7,
+    0.2,
+    0.5
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.31,
+    0.0
+   ],
+   "size": [
+    0.86,
+    0.6,
+    0.54
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "port",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.06
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "browL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "size": [
+    0.38,
+    0.14,
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "browR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "size": [
+    0.38,
+    0.14,
+    0.3
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "port": {
+   "bone": "port",
+   "at": [
+    0.0,
+    0.0,
+    0.14
+   ]
+  },
+  "mouth": {
+   "bone": "port",
+   "at": [
+    0.0,
+    0.0,
+    0.14
+   ]
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "chain_draw",
+ "title": "CHAIN DRAW",
+ "card": "",
+ "floor": 9,
+ "size": 1.6,
+ "radius": 0.32,
+ "height": 0.2,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "lock",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.35,
+    0.0
+   ],
+   "size": [
+    0.66,
+    0.6,
+    0.32
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "up",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.22,
+    0.0
+   ],
+   "size": [
+    0.09,
+    0.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "low",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.22,
+    0.0
+   ],
+   "size": [
+    0.09,
+    0.5
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "lock": {
+   "bone": "lock",
+   "at": [
+    0.0,
+    -0.34,
+    0.12
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 3588
+}
