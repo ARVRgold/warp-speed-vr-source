@@ -1,0 +1,328 @@
+{
+ "exposure": 1.0,
+ "sky": {
+  "mode": "panorama",
+  "zenith": [
+   0.12,
+   0.07,
+   0.28
+  ],
+  "horizon": [
+   0.64,
+   0.36,
+   0.48
+  ],
+  "nadir": [
+   0.2,
+   0.1,
+   0.3
+  ],
+  "sunGlow": 0.0,
+  "sunRadius": 0.9,
+  "clouds": 0.35,
+  "horizonHaze": 1.0,
+  "hazeColor": [
+   0.95,
+   0.7,
+   0.52
+  ],
+  "panorama": "sky_screamline.jpg",
+  "energy": 1.0,
+  "yaw": 0.0
+ },
+ "sun": {
+  "azimuth": 263.0,
+  "elevation": 17.0,
+  "color": [
+   1.0,
+   0.698,
+   0.4157
+  ],
+  "intensity": 1.95,
+  "shadows": true,
+  "shadowStrength": 0.72
+ },
+ "ambient": {
+  "mode": "trilight",
+  "sky": [
+   0.6549,
+   0.5608,
+   0.8941
+  ],
+  "equator": [
+   0.7608,
+   0.5176,
+   0.6745
+  ],
+  "ground": [
+   0.3608,
+   0.2039,
+   0.3451
+  ],
+  "intensity": 1.2
+ },
+ "fog": {
+  "enabled": true,
+  "color": [
+   0.64,
+   0.36,
+   0.48
+  ],
+  "density": 0.0017
+ },
+ "reflections": {
+  "intensity": 1.0,
+  "probe": [
+   0.0,
+   175.0,
+   -60.0
+  ]
+ },
+ "lights": [
+  {
+   "type": "point",
+   "position": [
+    -5.8,
+    2.7,
+    86.5
+   ],
+   "color": [
+    0.4902,
+    1.0,
+    0.8157
+   ],
+   "intensity": 9.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -106.0,
+    7.2,
+    25.5
+   ],
+   "color": [
+    1.0,
+    0.7529,
+    0.4392
+   ],
+   "intensity": 9.0,
+   "range": 17.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -76.0,
+    7.200000012652589,
+    -5.5
+   ],
+   "color": [
+    1.0,
+    0.7529,
+    0.4392
+   ],
+   "intensity": 9.0,
+   "range": 17.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -16.0,
+    7.2,
+    25.5
+   ],
+   "color": [
+    1.0,
+    0.7529,
+    0.4392
+   ],
+   "intensity": 9.0,
+   "range": 17.0
+  },
+  {
+   "type": "point",
+   "position": [
+    14.0,
+    7.2,
+    -5.5
+   ],
+   "color": [
+    1.0,
+    0.7529,
+    0.4392
+   ],
+   "intensity": 9.0,
+   "range": 17.0
+  },
+  {
+   "type": "point",
+   "position": [
+    74.0,
+    7.2,
+    25.5
+   ],
+   "color": [
+    1.0,
+    0.7529,
+    0.4392
+   ],
+   "intensity": 9.0,
+   "range": 17.0
+  },
+  {
+   "type": "point",
+   "position": [
+    164.0,
+    7.2,
+    25.5
+   ],
+   "color": [
+    1.0,
+    0.7529,
+    0.4392
+   ],
+   "intensity": 9.0,
+   "range": 17.0
+  },
+  {
+   "type": "point",
+   "position": [
+    194.0,
+    7.2,
+    -5.5
+   ],
+   "color": [
+    1.0,
+    0.7529,
+    0.4392
+   ],
+   "intensity": 9.0,
+   "range": 17.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -76.0,
+    1.6863236351511053,
+    -77.0
+   ],
+   "color": [
+    1.0,
+    0.5412,
+    0.2275
+   ],
+   "intensity": 8.0,
+   "range": 13.0
+  },
+  {
+   "type": "point",
+   "position": [
+    130.0,
+    1.4027782091875949,
+    108.0
+   ],
+   "color": [
+    1.0,
+    0.5412,
+    0.2275
+   ],
+   "intensity": 8.0,
+   "range": 13.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -31.0,
+    1.607768766461709,
+    41.0
+   ],
+   "color": [
+    1.0,
+    0.5412,
+    0.2275
+   ],
+   "intensity": 8.0,
+   "range": 13.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -140.0,
+    2.8,
+    -22.0
+   ],
+   "color": [
+    1.0,
+    0.5412,
+    0.2275
+   ],
+   "intensity": 8.0,
+   "range": 13.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -20.0,
+    1.6059902437995917,
+    -122.0
+   ],
+   "color": [
+    1.0,
+    0.5412,
+    0.2275
+   ],
+   "intensity": 8.0,
+   "range": 13.0
+  },
+  {
+   "type": "point",
+   "position": [
+    219.0,
+    1.6,
+    20.5
+   ],
+   "color": [
+    1.0,
+    0.5412,
+    0.2275
+   ],
+   "intensity": 8.0,
+   "range": 13.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -52.0,
+    1.5116689434541586,
+    166.0
+   ],
+   "color": [
+    1.0,
+    0.5412,
+    0.2275
+   ],
+   "intensity": 8.0,
+   "range": 13.0
+  },
+  {
+   "type": "point",
+   "position": [
+    100.0,
+    1.68506911961103,
+    -134.0
+   ],
+   "color": [
+    1.0,
+    0.5412,
+    0.2275
+   ],
+   "intensity": 8.0,
+   "range": 13.0
+  }
+ ],
+ "lightPool": {
+  "max": 6,
+  "distance": 60.0
+ },
+ "version": 1
+}

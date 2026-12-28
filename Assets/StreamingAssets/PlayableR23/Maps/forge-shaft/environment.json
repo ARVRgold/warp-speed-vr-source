@@ -1,0 +1,117 @@
+{
+ "exposure": 1.0,
+ "sky": {
+  "mode": "panorama",
+  "zenith": [
+   0.075,
+   0.11,
+   0.235
+  ],
+  "horizon": [
+   0.86,
+   0.66,
+   0.46
+  ],
+  "nadir": [
+   0.08,
+   0.12,
+   0.22
+  ],
+  "sunGlow": 0.0,
+  "sunRadius": 0.7,
+  "clouds": 0.1,
+  "horizonHaze": 0.9,
+  "hazeColor": [
+   0.6,
+   0.58,
+   0.6
+  ],
+  "panorama": "sky/shaft-leaf.jpg",
+  "energy": 1.0
+ },
+ "sun": {
+  "azimuth": 312.0,
+  "elevation": 33.0,
+  "color": [
+   1.0,
+   0.9412,
+   0.7843
+  ],
+  "intensity": 1.12,
+  "shadows": true,
+  "shadowStrength": 0.72
+ },
+ "ambient": {
+  "mode": "trilight",
+  "sky": [
+   0.8471,
+   0.7686,
+   0.5569
+  ],
+  "equator": [
+   0.6627,
+   0.6275,
+   0.4863
+  ],
+  "ground": [
+   0.4784,
+   0.3529,
+   0.1882
+  ],
+  "intensity": 1.0
+ },
+ "fog": {
+  "enabled": true,
+  "color": [
+   0.8902,
+   0.6275,
+   0.2353
+  ],
+  "density": 0.0016
+ },
+ "reflections": {
+  "intensity": 1.0,
+  "probe": [
+   0,
+   60,
+   -10
+  ]
+ },
+ "lights": [
+  {
+   "type": "point",
+   "position": [
+    -16.254847296641714,
+    28.720238499389374,
+    -81.50006028042567
+   ],
+   "color": [
+    0.098,
+    0.7882,
+    0.5412
+   ],
+   "intensity": 24.0,
+   "range": 28.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -3.9020330403040697,
+    27.647562895874774,
+    -81.63176828339446
+   ],
+   "color": [
+    0.098,
+    0.7882,
+    0.5412
+   ],
+   "intensity": 24.0,
+   "range": 28.0
+  }
+ ],
+ "lightPool": {
+  "max": 6,
+  "distance": 70.0
+ },
+ "version": 1
+}
