@@ -1,0 +1,202 @@
+{
+ "bpm": 128,
+ "beatsPerBar": 4,
+ "title": "THE AFTERPARTY",
+ "cues": {
+  "lobby": {
+   "file": "dead-air/crawl",
+   "bars": 16,
+   "loop": true,
+   "gain": 1.0,
+   "bpm": 128
+  },
+  "calm1": {
+   "file": "dead-air/showroom",
+   "bars": 8,
+   "loop": true,
+   "gain": 1.0,
+   "bpm": 128
+  },
+  "calm2": {
+   "file": "death-by-catering/lift",
+   "bars": 8,
+   "loop": true,
+   "gain": 1.0,
+   "bpm": 172
+  },
+  "mosh": {
+   "file": "lost-and-found/mosh",
+   "bars": 32,
+   "loop": true,
+   "gain": 1.0,
+   "bpm": 150
+  },
+  "f1": {
+   "file": "lost-and-found/fight1",
+   "bars": 16,
+   "loop": true,
+   "hot": "lost-and-found/fight1_hot",
+   "gain": 1.0,
+   "bpm": 150
+  },
+  "f2": {
+   "file": "dead-air/fight1",
+   "bars": 16,
+   "loop": true,
+   "hot": "dead-air/fight1_hot",
+   "gain": 1.0,
+   "bpm": 128
+  },
+  "f3": {
+   "file": "dead-air/dance",
+   "bars": 16,
+   "loop": true,
+   "gain": 1.0,
+   "bpm": 128
+  },
+  "f4": {
+   "file": "death-by-catering/fight1",
+   "bars": 16,
+   "loop": true,
+   "hot": "death-by-catering/fight1_hot",
+   "gain": 1.0,
+   "bpm": 172
+  },
+  "f5": {
+   "file": "death-by-catering/fight2",
+   "bars": 16,
+   "loop": true,
+   "hot": "death-by-catering/fight2_hot",
+   "gain": 1.0,
+   "bpm": 172
+  },
+  "f6": {
+   "file": "lost-and-found/fight2",
+   "bars": 16,
+   "loop": true,
+   "hot": "lost-and-found/fight2_hot",
+   "gain": 1.0,
+   "bpm": 150
+  },
+  "f7": {
+   "file": "dead-air/fight2",
+   "bars": 16,
+   "loop": true,
+   "hot": "dead-air/fight2_hot",
+   "gain": 1.0,
+   "bpm": 128
+  },
+  "f8": {
+   "file": "lost-and-found/arena",
+   "bars": 32,
+   "loop": true,
+   "hot": "lost-and-found/arena_hot",
+   "gain": 1.0,
+   "bpm": 150
+  },
+  "f9": {
+   "file": "dead-air/arena",
+   "bars": 32,
+   "loop": true,
+   "hot": "dead-air/arena_hot",
+   "gain": 1.0,
+   "bpm": 128
+  },
+  "f10": {
+   "file": "death-by-catering/arena",
+   "bars": 32,
+   "loop": true,
+   "hot": "death-by-catering/arena_hot",
+   "gain": 1.0,
+   "bpm": 172
+  },
+  "f11": {
+   "file": "lost-and-found/mini",
+   "bars": 16,
+   "loop": true,
+   "hot": "lost-and-found/mini_hot",
+   "gain": 1.0,
+   "bpm": 150
+  },
+  "f12": {
+   "file": "death-by-catering/mini",
+   "bars": 16,
+   "loop": true,
+   "hot": "death-by-catering/mini_hot",
+   "gain": 1.0,
+   "bpm": 172
+  },
+  "big1": {
+   "file": "lost-and-found/boss2",
+   "bars": 16,
+   "loop": true,
+   "hot": "lost-and-found/boss2_hot",
+   "gain": 1.0,
+   "bpm": 150
+  },
+  "big2": {
+   "file": "death-by-catering/boss3",
+   "bars": 16,
+   "loop": true,
+   "hot": "death-by-catering/boss3_hot",
+   "gain": 1.0,
+   "bpm": 172
+  },
+  "big3": {
+   "file": "dead-air/boss2",
+   "bars": 16,
+   "loop": true,
+   "hot": "dead-air/boss2_hot",
+   "gain": 1.0,
+   "bpm": 128
+  },
+  "clear": {
+   "file": "dead-air/clear",
+   "bars": 2,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 5.75,
+   "bpm": 128
+  },
+  "sting": {
+   "file": "dead-air/sting",
+   "bars": 1,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 3.375,
+   "bpm": 128
+  },
+  "pickup": {
+   "file": "dead-air/pickup",
+   "bars": 1,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 3.575,
+   "bpm": 128
+  },
+  "down": {
+   "file": "dead-air/down",
+   "bars": 1,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 3.675,
+   "bpm": 128
+  },
+  "win": {
+   "file": "lost-and-found/win",
+   "bars": 8,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 16.2,
+   "bpm": 150
+  },
+  "start": {
+   "file": "dead-air/start",
+   "bars": 2,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 4.25,
+   "bpm": 128
+  }
+ }
+}

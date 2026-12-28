@@ -1,0 +1,169 @@
+{
+ "id": "subwoofer",
+ "title": "SUB WOOFER",
+ "card": "His bark is worse than your bite.",
+ "floor": 3,
+ "size": 1.6,
+ "radius": 0.72,
+ "height": 1.6,
+ "accent": [
+  0.722,
+  1.0,
+  0.18
+ ],
+ "stride": 1.35,
+ "stats": {
+  "hp": 520,
+  "speed": 3.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  40,
+  18
+ ],
+ "hit": [
+  {
+   "bone": "cone",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    -0.08
+   ],
+   "size": [
+    0.44
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.02,
+    0.14
+   ],
+   "size": [
+    1.06,
+    1.02,
+    1.12
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.17,
+    0.2
+   ],
+   "size": [
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.04,
+    0.02
+   ],
+   "size": [
+    0.98,
+    0.86,
+    0.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footFL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footFR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footBL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.0
+   ],
+   "size": [
+    0.23
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footBR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.0
+   ],
+   "size": [
+    0.23
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.03,
+    0.32
+   ]
+  },
+  "cone": {
+   "bone": "cone",
+   "at": [
+    0.0,
+    0.0,
+    0.05
+   ]
+  },
+  "tail": {
+   "bone": "tail1",
+   "at": [
+    0.0,
+    0.18,
+    -0.15
+   ]
+  },
+  "weak": {
+   "bone": "cone",
+   "at": [
+    0,
+    0,
+    0.05
+   ]
+  }
+ }
+}

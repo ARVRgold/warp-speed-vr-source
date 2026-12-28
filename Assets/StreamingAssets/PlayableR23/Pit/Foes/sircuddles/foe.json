@@ -1,0 +1,163 @@
+{
+ "id": "sircuddles",
+ "title": "SIR CUDDLES",
+ "card": "He only wants a hug. A long one.",
+ "floor": 1,
+ "size": 3.0,
+ "radius": 0.85,
+ "height": 2.95,
+ "accent": [
+  1.0,
+  0.71,
+  0.165
+ ],
+ "stride": 1.65,
+ "stats": {
+  "hp": 260,
+  "speed": 1.6
+ },
+ "aim": "head",
+ "aimLimit": [
+  50,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.14,
+    0.02
+   ],
+   "size": [
+    0.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "chest",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.16,
+    -0.03
+   ],
+   "size": [
+    0.64
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.36,
+    0.06
+   ],
+   "size": [
+    0.62
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shield",
+   "shape": "box",
+   "at": [
+    -0.02,
+    0.02,
+    0.18
+   ],
+   "size": [
+    1.24,
+    1.24,
+    0.42
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "body",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.3,
+    0.56
+   ],
+   "size": [
+    0.17,
+    1.3
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "foreL",
+   "shape": "capsule",
+   "at": [
+    0.08,
+    -0.1,
+    0.05
+   ],
+   "size": [
+    0.42,
+    1.36
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "capsule",
+   "at": [
+    -0.08,
+    -0.1,
+    0.05
+   ],
+   "size": [
+    0.42,
+    1.36
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "spin",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.58,
+    0.08
+   ],
+   "size": [
+    1.45,
+    0.75,
+    1.05
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "grab": {
+   "bone": "chest",
+   "at": [
+    0.0,
+    -0.03,
+    1.02
+   ]
+  },
+  "seam": {
+   "bone": "chest",
+   "at": [
+    0.0,
+    0.05,
+    0.55
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.0,
+    0.35
+   ]
+  }
+ }
+}

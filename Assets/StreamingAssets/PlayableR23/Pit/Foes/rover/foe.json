@@ -1,0 +1,160 @@
+{
+ "id": "rover",
+ "title": "ROVER",
+ "card": "Good boy. Drop it. DROP IT.",
+ "floor": 7,
+ "size": 1.2,
+ "radius": 0.5,
+ "height": 1.28,
+ "accent": [
+  1.0,
+  0.776,
+  0.165
+ ],
+ "stride": 1.2,
+ "stats": {
+  "hp": 180,
+  "speed": 3.2
+ },
+ "aim": "head",
+ "aimLimit": [
+  50,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.02,
+    0.02
+   ],
+   "size": [
+    0.52,
+    0.34,
+    0.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.08,
+    0.16
+   ],
+   "size": [
+    0.34,
+    0.32,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "neck",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.05
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "battery",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    -0.01
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "fwheelL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.04,
+    0.0
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "fwheelR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.04,
+    0.0
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "bwheelL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.04,
+    0.0
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "bwheelR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.04,
+    0.0
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.005,
+    0.2
+   ]
+  },
+  "eye": {
+   "bone": "iris",
+   "at": [
+    0.0,
+    0.003,
+    0.08
+   ]
+  },
+  "battery": {
+   "bone": "battery",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ]
+  }
+ }
+}

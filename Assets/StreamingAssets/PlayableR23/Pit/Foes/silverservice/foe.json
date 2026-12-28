@@ -1,0 +1,160 @@
+{
+ "id": "silverservice",
+ "title": "SILVER SERVICE",
+ "card": "Would sir care for a bomb?",
+ "floor": 2,
+ "size": 1.5,
+ "radius": 0.48,
+ "height": 1.55,
+ "accent": [
+  1.0,
+  0.353,
+  0.165
+ ],
+ "stride": 0.7,
+ "stats": {
+  "hp": 360,
+  "speed": 2.1
+ },
+ "aim": "head",
+ "aimLimit": [
+  55,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "hips",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.13,
+    0.1
+   ],
+   "size": [
+    0.27
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "tray",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.18,
+    0.0
+   ],
+   "size": [
+    0.84,
+    0.44,
+    0.84
+   ],
+   "kind": "armor",
+   "when": "guard"
+  },
+  {
+   "bone": "bomb",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "size": [
+    0.25
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "footL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.08
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.08
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tray",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.12,
+    0.0
+   ],
+   "size": [
+    0.36
+   ],
+   "kind": "armor"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.025,
+    0.32
+   ]
+  },
+  "dome": {
+   "bone": "lid",
+   "at": [
+    0.0,
+    0.2,
+    0.0
+   ]
+  },
+  "bomb": {
+   "bone": "bomb",
+   "at": [
+    0.0,
+    0.12,
+    0.0
+   ]
+  }
+ }
+}

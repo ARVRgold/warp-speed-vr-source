@@ -1,0 +1,137 @@
+{
+ "id": "moray",
+ "title": "MORAY MI",
+ "card": "When it hums, it is your turn.",
+ "floor": 6,
+ "size": 2.6,
+ "radius": 0.38,
+ "height": 0.8,
+ "accent": [
+  1.0,
+  0.878,
+  0.165
+ ],
+ "stride": 0,
+ "stats": {
+  "hp": 130,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.03,
+    0.1
+   ],
+   "size": [
+    0.22
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.01,
+    0.4
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "n0",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.36,
+    0.56
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n2",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.36,
+    0.56
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n4",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.36,
+    0.56
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n6",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.36,
+    0.56
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "n8",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.36,
+    0.56
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -0.04,
+    0.55
+   ]
+  }
+ }
+}

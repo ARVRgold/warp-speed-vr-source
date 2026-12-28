@@ -1,0 +1,117 @@
+{
+ "id": "popstar",
+ "title": "POP STAR",
+ "card": "Full of itself. Handle with tacks.",
+ "floor": 1,
+ "size": 1.0,
+ "radius": 0.42,
+ "height": 1.0,
+ "accent": [
+  1.0,
+  0.761,
+  0.122
+ ],
+ "stride": 0.9,
+ "stats": {
+  "hp": 1,
+  "speed": 1.3
+ },
+ "aim": "body",
+ "aimLimit": [
+  60,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.34
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.06,
+    0.0
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "bag",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.08,
+    0.0
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "tipL",
+   "shape": "sphere",
+   "at": [
+    -0.1,
+    0.03,
+    0.0
+   ],
+   "size": [
+    0.14
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "tipR",
+   "shape": "sphere",
+   "at": [
+    0.1,
+    0.03,
+    0.0
+   ],
+   "size": [
+    0.14
+   ],
+   "kind": "weak"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "body",
+   "at": [
+    0.0,
+    -0.07,
+    0.16
+   ]
+  },
+  "bag": {
+   "bone": "bag",
+   "at": [
+    0.0,
+    -0.105,
+    0.0
+   ]
+  },
+  "knot": {
+   "bone": "knot",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

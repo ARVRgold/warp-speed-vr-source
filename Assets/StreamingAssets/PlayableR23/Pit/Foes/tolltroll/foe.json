@@ -1,0 +1,253 @@
+{
+ "id": "tolltroll",
+ "title": "TOLL TROLL",
+ "card": "Crossing is free. Everything on you is not.",
+ "floor": 9,
+ "size": 3.2,
+ "radius": 1.0,
+ "height": 3.0,
+ "accent": [
+  0.227,
+  0.878,
+  0.753
+ ],
+ "stride": 1.32,
+ "stats": {
+  "hp": 600,
+  "speed": 1.1
+ },
+ "aim": "chest",
+ "aimLimit": [
+  26,
+  12
+ ],
+ "hit": [
+  {
+   "bone": "chest",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.24,
+    -0.03
+   ],
+   "size": [
+    0.76
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.14,
+    0.2
+   ],
+   "size": [
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "nose",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.12,
+    0.24
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.08
+   ],
+   "size": [
+    1.2,
+    1.0,
+    0.9
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armL",
+   "shape": "capsule",
+   "at": [
+    -0.1,
+    -0.2,
+    0.0
+   ],
+   "size": [
+    0.34,
+    0.9
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armR",
+   "shape": "capsule",
+   "at": [
+    0.1,
+    -0.2,
+    0.0
+   ],
+   "size": [
+    0.34,
+    0.9
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.2,
+    0.0
+   ],
+   "size": [
+    0.34
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.2,
+    0.0
+   ],
+   "size": [
+    0.34
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.3,
+    0.1
+   ],
+   "size": [
+    0.24,
+    0.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.3,
+    0.1
+   ],
+   "size": [
+    0.24,
+    0.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "boom",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.8
+   ],
+   "size": [
+    0.2,
+    0.2,
+    3.3
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "footL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.12
+   ],
+   "size": [
+    0.34
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.12
+   ],
+   "size": [
+    0.34
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "drawer",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.06
+   ],
+   "size": [
+    0.92,
+    0.34,
+    0.56
+   ],
+   "kind": "weak",
+   "when": "open"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.02,
+    0.44
+   ]
+  },
+  "hand": {
+   "bone": "handL",
+   "at": [
+    0.132,
+    -0.372,
+    0.0
+   ]
+  },
+  "drawer": {
+   "bone": "drawer",
+   "at": [
+    0.0,
+    0.02,
+    0.1
+   ]
+  },
+  "boom": {
+   "bone": "boom",
+   "at": [
+    0.0,
+    0.0,
+    2.4
+   ]
+  }
+ }
+}

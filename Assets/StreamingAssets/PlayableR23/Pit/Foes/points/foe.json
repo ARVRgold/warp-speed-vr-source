@@ -1,0 +1,81 @@
+{
+ "id": "points",
+ "title": "POINTS",
+ "card": "",
+ "floor": 9,
+ "size": 1.6,
+ "radius": 0.45,
+ "height": 0.2,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "disk",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -0.05
+   ],
+   "size": [
+    0.72,
+    0.72,
+    0.3
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "mole",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.22,
+    0.06
+   ],
+   "size": [
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "root",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.86,
+    0.86,
+    0.4
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "target": {
+   "bone": "disk",
+   "at": [
+    0.0,
+    0.0,
+    0.06
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 5276
+}

@@ -1,0 +1,186 @@
+{
+ "id": "yesman",
+ "title": "YES MAN",
+ "card": "Great point. Great point. Great point.",
+ "floor": 3,
+ "size": 1.8,
+ "radius": 0.4,
+ "height": 1.95,
+ "accent": [
+  0.722,
+  0.961,
+  0.165
+ ],
+ "stride": 1.08,
+ "stats": {
+  "hp": 165,
+  "speed": 2.2
+ },
+ "aim": "head",
+ "aimLimit": [
+  50,
+  22
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.24,
+    0.02
+   ],
+   "size": [
+    0.25
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "thumb",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.13,
+    0.0
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.16,
+    0.03
+   ],
+   "size": [
+    0.66,
+    0.5,
+    0.32
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.02,
+    0.02
+   ],
+   "size": [
+    0.44,
+    0.32,
+    0.34
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.05
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.05
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "case",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.16,
+    0.0
+   ],
+   "size": [
+    0.46,
+    0.36,
+    0.16
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.08,
+    0.02
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.015,
+    0.22
+   ]
+  },
+  "hand": {
+   "bone": "paper",
+   "at": [
+    0.0,
+    0.03,
+    0.18
+   ]
+  },
+  "case": {
+   "bone": "case",
+   "at": [
+    0.0,
+    -0.18,
+    0.0
+   ]
+  },
+  "neck0": {
+   "bone": "neck0",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "neck2": {
+   "bone": "neck2",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "head": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "id": "termite",
+ "title": "TERM MITE",
+ "card": "Eats the contract, then your cover.",
+ "floor": 11,
+ "size": 1.1,
+ "radius": 0.44,
+ "height": 1.15,
+ "accent": [
+  1.0,
+  0.478,
+  0.329
+ ],
+ "stride": 0.9,
+ "stats": {
+  "hp": 70,
+  "speed": 3.0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "tip",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.2419,
+    -0.0199
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "tie",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.15,
+    0.06
+   ],
+   "size": [
+    0.15,
+    0.34,
+    0.12
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.13,
+    0.06
+   ],
+   "size": [
+    0.235
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "tip",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.03,
+    -0.05
+   ],
+   "size": [
+    0.25
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.08,
+    0.11
+   ],
+   "size": [
+    0.78,
+    0.44,
+    0.34
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.17,
+    -0.02
+   ],
+   "size": [
+    0.98,
+    0.5,
+    0.92
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.02,
+    0.48
+   ],
+   "size": [
+    0.46,
+    0.16,
+    0.52
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.36,
+    0.2
+   ],
+   "size": [
+    0.68,
+    0.22,
+    0.26
+   ],
+   "kind": "soft"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.02,
+    0.33
+   ]
+  },
+  "paper": {
+   "bone": "paper",
+   "at": [
+    0.0,
+    -0.06,
+    0.06
+   ]
+  },
+  "seal": {
+   "bone": "tip",
+   "at": [
+    0.0,
+    0.2419,
+    -0.0199
+   ]
+  }
+ }
+}

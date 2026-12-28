@@ -1,0 +1,154 @@
+{
+ "id": "shortfuse",
+ "title": "SHORT FUSE",
+ "card": "Grew the beard for years. It takes four seconds to burn.",
+ "floor": 9,
+ "size": 1.2,
+ "radius": 0.38,
+ "height": 1.26,
+ "accent": [
+  1.0,
+  0.416,
+  0.122
+ ],
+ "stride": 0.8,
+ "stats": {
+  "hp": 120,
+  "speed": 3.2
+ },
+ "aim": "head",
+ "aimLimit": [
+  55,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "hips",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.315,
+    0.66
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.12,
+    0.03
+   ],
+   "size": [
+    0.235
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "helm",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.06,
+    0.0
+   ],
+   "size": [
+    0.215
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "fuse3",
+   "shape": "sphere",
+   "at": [
+    0.12,
+    0.195,
+    -0.03
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "weak",
+   "when": "lit"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.08,
+    0.02
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.08,
+    0.02
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.05
+   ],
+   "size": [
+    0.2,
+    0.24,
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.05
+   ],
+   "size": [
+    0.2,
+    0.24,
+    0.3
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.01,
+    0.11
+   ]
+  },
+  "fuse": {
+   "bone": "flame",
+   "at": [
+    0.0,
+    0.05,
+    0.0
+   ]
+  }
+ }
+}

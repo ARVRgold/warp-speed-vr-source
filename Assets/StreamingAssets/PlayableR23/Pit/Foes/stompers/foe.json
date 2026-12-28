@@ -1,0 +1,164 @@
+{
+ "id": "stompers",
+ "title": "STOMPERS",
+ "card": "Left and wrong.",
+ "floor": 1,
+ "size": 1.4,
+ "radius": 0.56,
+ "height": 1.45,
+ "accent": [
+  1.0,
+  0.353,
+  0.165
+ ],
+ "stride": 1.1,
+ "stats": {
+  "hp": 300,
+  "speed": 2.3
+ },
+ "aim": "shaftL",
+ "aimLimit": [
+  35,
+  20
+ ],
+ "hit": [
+  {
+   "bone": "vampL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.06,
+    0.32
+   ],
+   "size": [
+    0.48,
+    0.46,
+    0.94
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shaftL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.12,
+    0.02
+   ],
+   "size": [
+    0.25
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.15,
+    0.02
+   ],
+   "size": [
+    0.25
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "vampR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.06,
+    0.24
+   ],
+   "size": [
+    0.39,
+    0.38,
+    0.76
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shaftR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "size": [
+    0.18,
+    0.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shaftR1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.24,
+    0.06
+   ],
+   "size": [
+    0.24
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "topR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.23,
+    0.0
+   ],
+   "size": [
+    0.24
+   ],
+   "kind": "weak"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "vampL",
+   "at": [
+    0.0,
+    0.01,
+    0.7
+   ]
+  },
+  "bootL": {
+   "bone": "bootL",
+   "at": [
+    0.0,
+    -0.06,
+    0.3
+   ]
+  },
+  "bootR": {
+   "bone": "bootR",
+   "at": [
+    0.0,
+    -0.04,
+    0.26
+   ]
+  },
+  "topL": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.18,
+    -0.01
+   ]
+  },
+  "topR": {
+   "bone": "topR",
+   "at": [
+    0.0,
+    0.28,
+    0.0
+   ]
+  }
+ }
+}

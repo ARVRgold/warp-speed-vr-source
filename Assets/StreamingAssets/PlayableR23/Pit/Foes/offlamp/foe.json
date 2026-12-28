@@ -1,0 +1,90 @@
+{
+ "id": "offlamp",
+ "title": "THE OFF SWITCH",
+ "card": "It only wanted to hear one more song.",
+ "floor": 11,
+ "size": 0.5,
+ "radius": 0.15,
+ "height": 0.5,
+ "accent": [
+  1.0,
+  0.29,
+  0.29
+ ],
+ "stride": 0.3,
+ "stats": {
+  "hp": 40,
+  "speed": 0.6
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "dome",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.01,
+    0.0
+   ],
+   "size": [
+    0.3,
+    0.07,
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.05
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.05
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "lamp": {
+   "bone": "dome",
+   "at": [
+    0.0,
+    0.25,
+    0.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "moptop",
+ "title": "MOP TOP",
+ "card": "Wipes the floor with you.",
+ "floor": 1,
+ "size": 1.7,
+ "radius": 0.46,
+ "height": 1.7,
+ "accent": [
+  0.31,
+  0.784,
+  1.0
+ ],
+ "stride": 1.0,
+ "stats": {
+  "hp": 180,
+  "speed": 1.9
+ },
+ "aim": "head",
+ "aimLimit": [
+  45,
+  20
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.44
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "mop",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.12,
+    0.0
+   ],
+   "size": [
+    2.2,
+    0.3,
+    2.2
+   ],
+   "kind": "armor",
+   "when": "whirl"
+  },
+  {
+   "bone": "stick",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.22,
+    0.0
+   ],
+   "size": [
+    0.06,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.21
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.05,
+    0.0
+   ],
+   "size": [
+    0.21
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -0.09,
+    0.32
+   ]
+  },
+  "mop": {
+   "bone": "mop",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

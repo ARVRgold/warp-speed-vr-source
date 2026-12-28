@@ -1,0 +1,158 @@
+{
+ "id": "spindoctor",
+ "title": "SPIN DOCTOR",
+ "card": "Nobody died. They took a creative pause.",
+ "floor": 3,
+ "size": 0.8,
+ "radius": 0.38,
+ "height": 0.94,
+ "accent": [
+  0.722,
+  0.961,
+  0.165
+ ],
+ "stride": 0.5,
+ "stats": {
+  "hp": 130,
+  "speed": 3.2
+ },
+ "aim": "head",
+ "aimLimit": [
+  50,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.09,
+    0.03
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hem",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.03,
+    0.0
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "disc",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.6,
+    0.07,
+    0.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "cap",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.05,
+    0.0
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "nose1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "size": [
+    0.09
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    0.085
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    0.085
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "bell",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    0.08
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "nose1",
+   "at": [
+    0.0,
+    -0.053,
+    0.12
+   ]
+  },
+  "disc": {
+   "bone": "disc",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "bell": {
+   "bone": "bell",
+   "at": [
+    0.0,
+    -0.05,
+    0.0
+   ]
+  }
+ }
+}

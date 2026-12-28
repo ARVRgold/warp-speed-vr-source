@@ -1,0 +1,141 @@
+{
+ "id": "whitedwarf",
+ "title": "SUPER NOVA",
+ "card": "Sixty centimeters. Do not mention it.",
+ "floor": 7,
+ "size": 0.62,
+ "radius": 0.22,
+ "height": 0.62,
+ "accent": [
+  0.541,
+  0.91,
+  1.0
+ ],
+ "stride": 0.5,
+ "stats": {
+  "hp": 60,
+  "speed": 7.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  50,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1025,
+    0.0164
+   ],
+   "size": [
+    0.123
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hair0",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0779,
+    0.0
+   ],
+   "size": [
+    0.0861
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hairaL",
+   "shape": "sphere",
+   "at": [
+    -0.0984,
+    0.0287,
+    0.0
+   ],
+   "size": [
+    0.0861
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hairaR",
+   "shape": "sphere",
+   "at": [
+    0.0984,
+    0.0287,
+    0.0
+   ],
+   "size": [
+    0.0861
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.01,
+    0.0
+   ],
+   "size": [
+    0.21,
+    0.13,
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "size": [
+    0.26,
+    0.1,
+    0.16
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.09,
+    0.01
+   ],
+   "size": [
+    0.1,
+    0.13,
+    0.1
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.0533,
+    0.1353
+   ]
+  },
+  "echo": {
+   "bone": "echo",
+   "at": [
+    0.0,
+    0.004,
+    0.025
+   ]
+  }
+ }
+}

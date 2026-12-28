@@ -1,0 +1,150 @@
+{
+ "id": "mrtick",
+ "title": "MISTER TICK",
+ "card": "You are late. He is not.",
+ "floor": 3,
+ "size": 2.2,
+ "radius": 0.55,
+ "height": 2.25,
+ "accent": [
+  0.722,
+  1.0,
+  0.18
+ ],
+ "stride": 1.04,
+ "stats": {
+  "hp": 570,
+  "speed": 2.2
+ },
+ "aim": "head",
+ "aimLimit": [
+  40,
+  18
+ ],
+ "hit": [
+  {
+   "bone": "bob",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.02
+   ],
+   "size": [
+    0.24
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.24,
+    0.0
+   ],
+   "size": [
+    0.78,
+    0.92,
+    0.66
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.235,
+    0.05
+   ],
+   "size": [
+    0.36
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "capsule",
+   "at": [
+    0.06,
+    -0.45,
+    0.02
+   ],
+   "size": [
+    0.13,
+    0.95
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "footL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.05
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.05
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "hand": {
+   "bone": "blade",
+   "at": [
+    0.04,
+    -0.25,
+    0.02
+   ]
+  },
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.07,
+    0.29
+   ]
+  },
+  "blade": {
+   "bone": "blade",
+   "at": [
+    0.04,
+    -0.25,
+    0.02
+   ]
+  },
+  "heart": {
+   "bone": "bob",
+   "at": [
+    0.0,
+    0.0,
+    0.08
+   ]
+  },
+  "weak": {
+   "bone": "bob",
+   "at": [
+    0,
+    0,
+    0.08
+   ]
+  }
+ }
+}

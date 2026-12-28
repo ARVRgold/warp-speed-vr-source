@@ -1,0 +1,98 @@
+{
+ "id": "wobble",
+ "title": "WOBBLE",
+ "card": "Dessert. Yours or his.",
+ "floor": 2,
+ "size": 2.0,
+ "radius": 0.9,
+ "height": 2.0,
+ "accent": [
+  1.0,
+  0.353,
+  0.165
+ ],
+ "stride": 1.2,
+ "stats": {
+  "hp": 315,
+  "speed": 1.6
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "bBM",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    1.72,
+    1.66,
+    1.56
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "arm2L",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "arm2R",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "cream",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    0.3
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jawM",
+   "at": [
+    0.0,
+    0.11,
+    0.1
+   ]
+  },
+  "belly": {
+   "bone": "bBM",
+   "at": [
+    0.0,
+    -0.11,
+    0.0
+   ]
+  }
+ }
+}

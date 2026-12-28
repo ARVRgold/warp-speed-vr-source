@@ -1,0 +1,349 @@
+{
+ "id": "trafficjam",
+ "title": "TRAFFIC JAM",
+ "card": "Preserved since rush hour.",
+ "floor": 10,
+ "size": 7.0,
+ "radius": 2.8,
+ "height": 7.0,
+ "accent": [
+  1.0,
+  0.184,
+  0.271
+ ],
+ "stride": 6.0,
+ "stats": {
+  "hp": 3200,
+  "speed": 1.6
+ },
+ "aim": "jar",
+ "aimLimit": [
+  24,
+  10
+ ],
+ "hit": [
+  {
+   "bone": "heart",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    1.05
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "jar",
+   "shape": "box",
+   "at": [
+    0.0,
+    1.75,
+    0.0
+   ],
+   "size": [
+    3.9,
+    3.6,
+    3.9
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "jar",
+   "shape": "box",
+   "at": [
+    0.0,
+    3.75,
+    0.0
+   ],
+   "size": [
+    3.0,
+    0.9,
+    3.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "lid",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.4,
+    0.0
+   ],
+   "size": [
+    3.0,
+    0.95,
+    3.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "car",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "size": [
+    4.4,
+    0.85,
+    6.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "eyeL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.05,
+    0.1
+   ],
+   "size": [
+    0.84
+   ],
+   "kind": "head"
+  },
+  {
+   "bone": "hornL",
+   "shape": "box",
+   "at": [
+    -0.4,
+    0.45,
+    0.25
+   ],
+   "size": [
+    1.1,
+    1.6,
+    1.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "car",
+   "shape": "box",
+   "at": [
+    -2.36,
+    0.02,
+    0.0
+   ],
+   "size": [
+    1.05,
+    2.3,
+    6.1
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "eyeR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.05,
+    0.1
+   ],
+   "size": [
+    0.84
+   ],
+   "kind": "head"
+  },
+  {
+   "bone": "hornR",
+   "shape": "box",
+   "at": [
+    0.4,
+    0.45,
+    0.25
+   ],
+   "size": [
+    1.1,
+    1.6,
+    1.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "car",
+   "shape": "box",
+   "at": [
+    2.36,
+    0.02,
+    0.0
+   ],
+   "size": [
+    1.05,
+    2.3,
+    6.1
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "jaw",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.75
+   ],
+   "size": [
+    3.1,
+    0.9,
+    1.5
+   ],
+   "kind": "head"
+  },
+  {
+   "bone": "c1",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.12,
+    0.1
+   ],
+   "size": [
+    1.15,
+    0.95,
+    1.35
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "c2",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.12,
+    0.1
+   ],
+   "size": [
+    1.15,
+    0.95,
+    1.35
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "c3",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.05,
+    0.0
+   ],
+   "size": [
+    1.15,
+    0.95,
+    1.35
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "c4",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.05,
+    0.0
+   ],
+   "size": [
+    1.15,
+    0.95,
+    1.35
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "c5",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.05,
+    0.0
+   ],
+   "size": [
+    1.15,
+    0.95,
+    1.35
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "c7",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.05,
+    0.0
+   ],
+   "size": [
+    1.15,
+    0.95,
+    1.35
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jar",
+   "at": [
+    0.0,
+    1.15,
+    2.6
+   ]
+  },
+  "lid": {
+   "bone": "lid",
+   "at": [
+    0.0,
+    0.4,
+    0.0
+   ]
+  },
+  "grip1": {
+   "bone": "lid",
+   "at": [
+    -0.66,
+    1.02,
+    0.0
+   ]
+  },
+  "grip2": {
+   "bone": "lid",
+   "at": [
+    0.66,
+    1.02,
+    0.0
+   ]
+  },
+  "heart": {
+   "bone": "heart",
+   "at": [
+    0.0,
+    0.15,
+    0.0
+   ]
+  },
+  "car1": {
+   "bone": "c1",
+   "at": [
+    -0.13,
+    0.57,
+    -0.12
+   ]
+  },
+  "car2": {
+   "bone": "c2",
+   "at": [
+    0.1,
+    0.58,
+    -0.1
+   ]
+  }
+ }
+}

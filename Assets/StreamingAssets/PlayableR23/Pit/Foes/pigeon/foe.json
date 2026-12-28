@@ -1,0 +1,109 @@
+{
+ "id": "pigeon",
+ "title": "CARRIER PIGEON",
+ "card": "Neither snow nor rain nor manners.",
+ "floor": 5,
+ "size": 0.5,
+ "radius": 0.24,
+ "height": 0.52,
+ "accent": [
+  1.0,
+  0.541,
+  0.165
+ ],
+ "stride": 1.6,
+ "stats": {
+  "hp": 14,
+  "speed": 4.5
+ },
+ "aim": "body",
+ "aimLimit": [
+  50,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.065,
+    0.01
+   ],
+   "size": [
+    0.125
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "bag",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.04,
+    0.01
+   ],
+   "size": [
+    0.11
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wingL",
+   "shape": "sphere",
+   "at": [
+    -0.13,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wingR",
+   "shape": "sphere",
+   "at": [
+    0.13,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.015,
+    0.055
+   ]
+  },
+  "bag": {
+   "bone": "bag",
+   "at": [
+    0.0,
+    -0.105,
+    0.02
+   ]
+  }
+ }
+}

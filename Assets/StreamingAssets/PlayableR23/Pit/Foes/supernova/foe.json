@@ -1,0 +1,274 @@
+{
+ "id": "supernova",
+ "title": "SUPER NOVA",
+ "card": "The biggest star there is. Ask her.",
+ "floor": 7,
+ "size": 6.0,
+ "radius": 1.5,
+ "height": 6.0,
+ "accent": [
+  1.0,
+  0.541,
+  0.102
+ ],
+ "stride": 3.0,
+ "stats": {
+  "hp": 7000,
+  "speed": 1.5
+ },
+ "aim": "head",
+ "aimLimit": [
+  35,
+  18
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.5616,
+    0.06
+   ],
+   "size": [
+    0.6696
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "crown",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.2592,
+    0.04
+   ],
+   "size": [
+    0.54
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.16,
+    0.04
+   ],
+   "size": [
+    0.92,
+    0.8,
+    0.62
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.1,
+    0.0
+   ],
+   "size": [
+    1.02,
+    1.5,
+    0.92
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "train1",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.32,
+    0.0
+   ],
+   "size": [
+    2.3,
+    0.95,
+    2.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hair0",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.55,
+    0.0
+   ],
+   "size": [
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hairaL",
+   "shape": "sphere",
+   "at": [
+    -0.58,
+    0.28,
+    0.0
+   ],
+   "size": [
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hairaR",
+   "shape": "sphere",
+   "at": [
+    0.58,
+    0.28,
+    0.0
+   ],
+   "size": [
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hairbL",
+   "shape": "sphere",
+   "at": [
+    -0.45,
+    -0.38,
+    0.0
+   ],
+   "size": [
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hairbR",
+   "shape": "sphere",
+   "at": [
+    0.45,
+    -0.38,
+    0.0
+   ],
+   "size": [
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armL",
+   "shape": "sphere",
+   "at": [
+    -0.26,
+    -0.24,
+    0.0
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.05,
+    0.35
+   ],
+   "size": [
+    0.24
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.28
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armR",
+   "shape": "sphere",
+   "at": [
+    0.26,
+    -0.24,
+    0.0
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.05,
+    0.35
+   ],
+   "size": [
+    0.24
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.28
+   ],
+   "size": [
+    0.26
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.2808,
+    0.7344
+   ]
+  },
+  "crown": {
+   "bone": "crown",
+   "at": [
+    0.0,
+    0.1994,
+    0.1574
+   ]
+  },
+  "handL": {
+   "bone": "handL",
+   "at": [
+    0.0,
+    0.0,
+    0.36
+   ]
+  },
+  "handR": {
+   "bone": "handR",
+   "at": [
+    0.0,
+    0.0,
+    0.36
+   ]
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "strawman",
+ "title": "STRAWMAN",
+ "card": "",
+ "floor": 9,
+ "size": 1.8,
+ "radius": 0.54,
+ "height": 1.8,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.18,
+    0.0
+   ],
+   "size": [
+    0.27,
+    0.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.16,
+    0.01
+   ],
+   "size": [
+    0.21
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hat",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.11,
+    0.0
+   ],
+   "size": [
+    0.56,
+    0.26,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armL",
+   "shape": "box",
+   "at": [
+    -0.22,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.6,
+    0.24,
+    0.24
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armR",
+   "shape": "box",
+   "at": [
+    0.22,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.6,
+    0.24,
+    0.24
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1491,
+    0.204
+   ],
+   "size": [
+    0.13
+   ],
+   "kind": "weak"
+  }
+ ],
+ "points": {
+  "target": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.1491,
+    0.234
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 4354
+}

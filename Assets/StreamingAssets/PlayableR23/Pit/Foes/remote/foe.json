@@ -1,0 +1,352 @@
+{
+ "id": "remote",
+ "title": "REMOTE CONTROLLER",
+ "card": "Hit the button that lights up.",
+ "floor": 11,
+ "size": 3.2,
+ "radius": 1.15,
+ "height": 2.5,
+ "accent": [
+  1.0,
+  0.541,
+  0.227
+ ],
+ "stride": 1.6,
+ "stats": {
+  "hp": 340,
+  "speed": 2.6
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "button1",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.5,
+    0.34,
+    0.43
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "button2",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.5,
+    0.34,
+    0.43
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "button3",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.5,
+    0.34,
+    0.43
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "button4",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.5,
+    0.34,
+    0.43
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "button5",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.5,
+    0.34,
+    0.43
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "button6",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.5,
+    0.34,
+    0.43
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "battery",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.12,
+    0.0
+   ],
+   "size": [
+    0.8,
+    0.42,
+    1.0
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "nose",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.06
+   ],
+   "size": [
+    0.21
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.38
+   ],
+   "size": [
+    1.34,
+    0.66,
+    0.82
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "jaw",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.16,
+    0.28
+   ],
+   "size": [
+    1.06,
+    0.34,
+    0.78
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.02,
+    -0.34
+   ],
+   "size": [
+    1.3,
+    0.5,
+    2.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.12,
+    0.75
+   ],
+   "size": [
+    2.1,
+    0.6,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.05,
+    -1.34
+   ],
+   "size": [
+    1.9,
+    0.62,
+    1.1
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinFL",
+   "shape": "box",
+   "at": [
+    0.06,
+    -0.345,
+    0.17
+   ],
+   "size": [
+    0.5,
+    1.05,
+    0.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinFR",
+   "shape": "box",
+   "at": [
+    -0.06,
+    -0.345,
+    0.17
+   ],
+   "size": [
+    0.5,
+    1.05,
+    0.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinBL",
+   "shape": "box",
+   "at": [
+    0.09,
+    -0.455,
+    0.32
+   ],
+   "size": [
+    0.5,
+    1.35,
+    1.1
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinBR",
+   "shape": "box",
+   "at": [
+    -0.09,
+    -0.455,
+    0.32
+   ],
+   "size": [
+    0.5,
+    1.35,
+    1.1
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "nose",
+   "at": [
+    0.0,
+    0.005,
+    0.24
+   ]
+  },
+  "battery": {
+   "bone": "battery",
+   "at": [
+    0.0,
+    -0.18,
+    0.0
+   ]
+  },
+  "button1": {
+   "bone": "button1",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ]
+  },
+  "button2": {
+   "bone": "button2",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ]
+  },
+  "button3": {
+   "bone": "button3",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ]
+  },
+  "button4": {
+   "bone": "button4",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ]
+  },
+  "button5": {
+   "bone": "button5",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ]
+  },
+  "button6": {
+   "bone": "button6",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ]
+  }
+ }
+}

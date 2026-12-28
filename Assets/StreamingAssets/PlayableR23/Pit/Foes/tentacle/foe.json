@@ -1,0 +1,157 @@
+{
+ "id": "tentacle",
+ "title": "TENTACLE",
+ "card": "He washes. You get dried.",
+ "floor": 2,
+ "size": 3.0,
+ "radius": 0.35,
+ "height": 3.0,
+ "accent": [
+  1.0,
+  0.353,
+  0.165
+ ],
+ "stride": 0,
+ "stats": {
+  "hp": 220,
+  "speed": 1.0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "t0",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.26,
+    0.0
+   ],
+   "size": [
+    0.24,
+    0.62
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "t2",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.26,
+    0.0
+   ],
+   "size": [
+    0.2,
+    0.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "t4",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.26,
+    0.0
+   ],
+   "size": [
+    0.17,
+    0.58
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "t6",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.26,
+    0.0
+   ],
+   "size": [
+    0.145,
+    0.54
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "t8",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.13,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "t9",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.19,
+    0.0
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "t9",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.52,
+    0.02
+   ],
+   "size": [
+    0.38,
+    0.3,
+    0.22
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "root",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.04,
+    0.0
+   ],
+   "size": [
+    0.9,
+    0.16,
+    0.9
+   ],
+   "kind": "soft"
+  }
+ ],
+ "points": {
+  "t9": {
+   "bone": "t9",
+   "at": [
+    0.0,
+    0.2,
+    0.1
+   ]
+  },
+  "mouth": {
+   "bone": "t9",
+   "at": [
+    0.0,
+    0.28,
+    0.1
+   ]
+  }
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "id": "sparkplug",
+ "title": "SPARK PLUG",
+ "card": "Has not been himself since the car.",
+ "floor": 11,
+ "size": 1.6,
+ "radius": 0.42,
+ "height": 1.9,
+ "accent": [
+  0.416,
+  0.941,
+  1.0
+ ],
+ "stride": 1.0,
+ "stats": {
+  "hp": 140,
+  "speed": 2.4
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "cap",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    0.6,
+    0.4,
+    0.6
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "neck",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.06,
+    0.0
+   ],
+   "size": [
+    0.22
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "belly",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.05,
+    0.0
+   ],
+   "size": [
+    0.64,
+    0.27,
+    0.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.04,
+    -0.1
+   ],
+   "size": [
+    0.36,
+    0.3,
+    0.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "root",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.22,
+    0.04
+   ],
+   "size": [
+    0.56,
+    0.44,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.08
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.08
+   ],
+   "size": [
+    0.17
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.065,
+    0.33
+   ]
+  },
+  "handL": {
+   "bone": "handL",
+   "at": [
+    0.0,
+    0.0,
+    0.2
+   ]
+  },
+  "handR": {
+   "bone": "handR",
+   "at": [
+    0.0,
+    0.0,
+    0.2
+   ]
+  },
+  "hand": {
+   "bone": "arc",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "cap": {
+   "bone": "cap",
+   "at": [
+    0.0,
+    0.19,
+    0.0
+   ]
+  }
+ }
+}

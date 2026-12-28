@@ -1,0 +1,165 @@
+{
+ "id": "nigiri",
+ "title": "NIGIRI",
+ "card": "Small rice. Big sword. Bigger ego.",
+ "floor": 2,
+ "size": 1.1,
+ "radius": 0.3,
+ "height": 1.12,
+ "accent": [
+  1.0,
+  0.416,
+  0.165
+ ],
+ "stride": 1.05,
+ "stats": {
+  "hp": 64,
+  "speed": 3.4
+ },
+ "aim": "body",
+ "aimLimit": [
+  50,
+  20
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.25,
+    0.64
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "knot",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.05,
+    -0.01
+   ],
+   "size": [
+    0.12
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.17,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.4,
+    0.36
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "cape1",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.05,
+    -0.03
+   ],
+   "size": [
+    0.4,
+    0.36,
+    0.16
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "swordL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.28
+   ],
+   "size": [
+    0.1,
+    0.1,
+    0.86
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "swordR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.28
+   ],
+   "size": [
+    0.1,
+    0.1,
+    0.86
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "foreL",
+   "shape": "sphere",
+   "at": [
+    -0.03,
+    -0.05,
+    0.02
+   ],
+   "size": [
+    0.12
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "sphere",
+   "at": [
+    0.03,
+    -0.05,
+    0.02
+   ],
+   "size": [
+    0.12
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "swordL": {
+   "bone": "swordL",
+   "at": [
+    0.0,
+    0.0,
+    0.7
+   ]
+  },
+  "swordR": {
+   "bone": "swordR",
+   "at": [
+    0.0,
+    0.0,
+    0.7
+   ]
+  },
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -0.02,
+    0.18
+   ]
+  }
+ }
+}

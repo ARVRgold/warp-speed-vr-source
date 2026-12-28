@@ -1,0 +1,351 @@
+{
+ "id": "skyscraper",
+ "title": "SKYSCRAPER",
+ "card": "He scrapes. He soaps. He judges your curtains.",
+ "floor": 10,
+ "size": 2.0,
+ "radius": 0.55,
+ "height": 2.3,
+ "accent": [
+  1.0,
+  0.353,
+  0.227
+ ],
+ "stride": 0.9,
+ "stats": {
+  "hp": 210,
+  "speed": 1.5
+ },
+ "aim": "head",
+ "aimLimit": [
+  30,
+  16
+ ],
+ "hit": [
+  {
+   "bone": "knot",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "rope"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.24,
+    0.0
+   ],
+   "size": [
+    0.56,
+    0.56,
+    0.48
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hat",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.2,
+    0.0
+   ],
+   "size": [
+    0.42,
+    0.46,
+    0.42
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.16,
+    0.0
+   ],
+   "size": [
+    0.58,
+    0.34,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.14,
+    0.0
+   ],
+   "size": [
+    0.6,
+    0.42,
+    0.44
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.04,
+    0.02
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.15,
+    0.08
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foxL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    0.06
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "haxL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.08
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.2,
+    0.34,
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.02,
+    0.05
+   ],
+   "size": [
+    0.2,
+    0.24,
+    0.32
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.04,
+    0.02
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.15,
+    0.08
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foxR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.02,
+    0.06
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "haxR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.08
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "shinR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.2,
+    0.34,
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.02,
+    0.05
+   ],
+   "size": [
+    0.2,
+    0.24,
+    0.32
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "pail",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.16,
+    0.055
+   ],
+   "size": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "knot",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.26,
+    0.0
+   ],
+   "size": [
+    0.34,
+    0.46,
+    0.16
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "rope": {
+   "bone": "rope",
+   "at": [
+    0.0,
+    0.32,
+    0.0
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.055,
+    0.26
+   ]
+  },
+  "hand1": {
+   "bone": "handL",
+   "at": [
+    -0.012,
+    0.34,
+    0.095
+   ]
+  },
+  "hand2": {
+   "bone": "handR",
+   "at": [
+    0.012,
+    0.115,
+    0.17
+   ]
+  },
+  "hand3": {
+   "bone": "haxR",
+   "at": [
+    0.0,
+    -0.06,
+    0.07
+   ]
+  },
+  "hand4": {
+   "bone": "haxL",
+   "at": [
+    0.0,
+    0.075,
+    0.21
+   ]
+  },
+  "bucket": {
+   "bone": "pail",
+   "at": [
+    0.0,
+    -0.05,
+    0.055
+   ]
+  }
+ }
+}

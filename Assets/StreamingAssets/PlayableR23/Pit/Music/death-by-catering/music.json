@@ -1,0 +1,128 @@
+{
+ "bpm": 172,
+ "beatsPerBar": 4,
+ "title": "DEATH BY CATERING",
+ "cues": {
+  "quiet": {
+   "file": "quiet",
+   "bars": 8,
+   "loop": true,
+   "gain": 1.0
+  },
+  "crawl": {
+   "file": "crawl",
+   "bars": 16,
+   "loop": true,
+   "gain": 1.0
+  },
+  "crawl2": {
+   "file": "crawl2",
+   "bars": 16,
+   "loop": true,
+   "gain": 1.0
+  },
+  "fight1": {
+   "file": "fight1",
+   "bars": 16,
+   "loop": true,
+   "hot": "fight1_hot",
+   "gain": 1.0
+  },
+  "fight2": {
+   "file": "fight2",
+   "bars": 16,
+   "loop": true,
+   "hot": "fight2_hot",
+   "gain": 1.0
+  },
+  "arena": {
+   "file": "arena",
+   "bars": 32,
+   "loop": true,
+   "hot": "arena_hot",
+   "gain": 1.0
+  },
+  "mini": {
+   "file": "mini",
+   "bars": 16,
+   "loop": true,
+   "hot": "mini_hot",
+   "gain": 1.0
+  },
+  "boss1": {
+   "file": "boss1",
+   "bars": 16,
+   "loop": true,
+   "hot": "boss1_hot",
+   "gain": 1.0
+  },
+  "boss2": {
+   "file": "boss2",
+   "bars": 16,
+   "loop": true,
+   "hot": "boss2_hot",
+   "gain": 1.0
+  },
+  "boss3": {
+   "file": "boss3",
+   "bars": 16,
+   "loop": true,
+   "hot": "boss3_hot",
+   "gain": 1.0
+  },
+  "sushi": {
+   "file": "sushi",
+   "bars": 32,
+   "loop": true,
+   "gain": 1.0
+  },
+  "lift": {
+   "file": "lift",
+   "bars": 8,
+   "loop": true,
+   "gain": 1.0
+  },
+  "clear": {
+   "file": "clear",
+   "bars": 2,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 5.191
+  },
+  "sting": {
+   "file": "sting",
+   "bars": 1,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 2.995
+  },
+  "pickup": {
+   "file": "pickup",
+   "bars": 1,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 3.195
+  },
+  "down": {
+   "file": "down",
+   "bars": 1,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 3.195
+  },
+  "win": {
+   "file": "win",
+   "bars": 8,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 14.563
+  },
+  "start": {
+   "file": "start",
+   "bars": 2,
+   "loop": false,
+   "gain": 1.0,
+   "seconds": 3.291
+  }
+ }
+}

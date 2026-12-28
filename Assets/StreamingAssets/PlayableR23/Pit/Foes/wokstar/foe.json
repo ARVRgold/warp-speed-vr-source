@@ -1,0 +1,175 @@
+{
+ "id": "wokstar",
+ "title": "WOK STAR",
+ "card": "Patience. Then the wok.",
+ "floor": 2,
+ "size": 2.6,
+ "radius": 0.75,
+ "height": 2.6,
+ "accent": [
+  1.0,
+  0.353,
+  0.122
+ ],
+ "stride": 1.6,
+ "stats": {
+  "hp": 950,
+  "speed": 2.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  34,
+  16
+ ],
+ "hit": [
+  {
+   "bone": "wok",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -0.17
+   ],
+   "size": [
+    1.94,
+    1.94,
+    0.5
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.16
+   ],
+   "size": [
+    1.7,
+    1.36,
+    1.1
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.06,
+    0.12
+   ],
+   "size": [
+    0.86,
+    1.1,
+    0.84
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "legL",
+   "shape": "capsule",
+   "at": [
+    -0.09,
+    -0.32,
+    0.06
+   ],
+   "size": [
+    0.26,
+    0.86
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "legR",
+   "shape": "capsule",
+   "at": [
+    0.09,
+    -0.32,
+    0.06
+   ],
+   "size": [
+    0.26,
+    0.86
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.1,
+    0.16
+   ],
+   "size": [
+    0.22,
+    0.84
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.1,
+    0.16
+   ],
+   "size": [
+    0.22,
+    0.84
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "ladle",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "size": [
+    0.09,
+    1.9
+   ],
+   "kind": "armor"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -0.04,
+    0.48
+   ]
+  },
+  "wok": {
+   "bone": "wok",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "blade": {
+   "bone": "cleaver",
+   "at": [
+    0.0,
+    0.52,
+    0.2
+   ]
+  },
+  "scoop": {
+   "bone": "ladle",
+   "at": [
+    0.0,
+    0.87,
+    0.05
+   ]
+  }
+ }
+}

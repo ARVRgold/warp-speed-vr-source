@@ -1,0 +1,158 @@
+{
+ "id": "moth",
+ "title": "MOTH BALL",
+ "card": "Your sweater was delicious.",
+ "floor": 11,
+ "size": 0.8,
+ "radius": 0.42,
+ "height": 0.95,
+ "accent": [
+  1.0,
+  0.353,
+  0.227
+ ],
+ "stride": 1.4,
+ "stats": {
+  "hp": 60,
+  "speed": 3.2
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "lamp",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "size": [
+    0.135
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.05,
+    0.0
+   ],
+   "size": [
+    0.22
+   ],
+   "kind": "soft"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.3,
+    0.03
+   ],
+   "size": [
+    0.52,
+    0.24,
+    0.14
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.08,
+    0.0
+   ],
+   "size": [
+    0.28
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wingL",
+   "shape": "box",
+   "at": [
+    -0.4,
+    0.2,
+    -0.03
+   ],
+   "size": [
+    0.74,
+    0.5,
+    0.14
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wingR",
+   "shape": "box",
+   "at": [
+    0.4,
+    0.2,
+    -0.03
+   ],
+   "size": [
+    0.74,
+    0.5,
+    0.14
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hindL",
+   "shape": "box",
+   "at": [
+    -0.3,
+    -0.14,
+    -0.03
+   ],
+   "size": [
+    0.48,
+    0.3,
+    0.12
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hindR",
+   "shape": "box",
+   "at": [
+    0.3,
+    -0.14,
+    -0.03
+   ],
+   "size": [
+    0.48,
+    0.3,
+    0.12
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -0.055,
+    0.22
+   ]
+  },
+  "belly": {
+   "bone": "lamp",
+   "at": [
+    0.0,
+    0.0,
+    0.1
+   ]
+  }
+ }
+}

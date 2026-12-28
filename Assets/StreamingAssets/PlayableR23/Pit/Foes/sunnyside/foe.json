@@ -1,0 +1,72 @@
+{
+ "id": "sunnyside",
+ "title": "SUNNY SIDE",
+ "card": "Best served on your face.",
+ "floor": 2,
+ "size": 0.6,
+ "radius": 0.27,
+ "height": 0.32,
+ "accent": [
+  1.0,
+  0.353,
+  0.122
+ ],
+ "stride": 0.8,
+ "stats": {
+  "hp": 15,
+  "speed": 3.4
+ },
+ "aim": "head",
+ "aimLimit": [
+  60,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.06,
+    0.01
+   ],
+   "size": [
+    0.19
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "white",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.02,
+    0.0
+   ],
+   "size": [
+    0.64,
+    0.14,
+    0.64
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.0,
+    0.11
+   ]
+  },
+  "belly": {
+   "bone": "white",
+   "at": [
+    0.0,
+    -0.01,
+    0.0
+   ]
+  }
+ }
+}

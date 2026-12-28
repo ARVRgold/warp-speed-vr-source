@@ -1,0 +1,300 @@
+{
+ "id": "redgiant",
+ "title": "SUPER NOVA",
+ "card": "She wants everything. Start with a moon.",
+ "floor": 7,
+ "size": 26.0,
+ "radius": 8.0,
+ "height": 26.0,
+ "accent": [
+  1.0,
+  0.29,
+  0.102
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 7000,
+  "speed": 0.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  22,
+  12
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.24,
+    0.24
+   ],
+   "size": [
+    7.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "jaw",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -2.4,
+    1.2
+   ],
+   "size": [
+    3.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "crown",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    1.4,
+    0.0
+   ],
+   "size": [
+    2.6
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "hair0",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    5.04,
+    0.0
+   ],
+   "size": [
+    4.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hairaL",
+   "shape": "sphere",
+   "at": [
+    -4.08,
+    1.44,
+    0.0
+   ],
+   "size": [
+    4.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hairaR",
+   "shape": "sphere",
+   "at": [
+    4.08,
+    1.44,
+    0.0
+   ],
+   "size": [
+    4.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hairbL",
+   "shape": "sphere",
+   "at": [
+    -3.12,
+    -3.36,
+    0.0
+   ],
+   "size": [
+    4.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hairbR",
+   "shape": "sphere",
+   "at": [
+    3.12,
+    -3.36,
+    0.0
+   ],
+   "size": [
+    4.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    1.968
+   ],
+   "size": [
+    3.772,
+    2.132,
+    9.184
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "finL",
+   "shape": "box",
+   "at": [
+    -0.082,
+    0.0,
+    2.296
+   ],
+   "size": [
+    3.28,
+    1.64,
+    5.084
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "idxL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    2.46
+   ],
+   "size": [
+    1.476,
+    1.64,
+    5.412
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "thbL",
+   "shape": "box",
+   "at": [
+    0.656,
+    0.0,
+    1.804
+   ],
+   "size": [
+    2.132,
+    1.64,
+    4.264
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    1.968
+   ],
+   "size": [
+    3.772,
+    2.132,
+    9.184
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "finR",
+   "shape": "box",
+   "at": [
+    0.082,
+    0.0,
+    2.296
+   ],
+   "size": [
+    3.28,
+    1.64,
+    5.084
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "idxR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    2.46
+   ],
+   "size": [
+    1.476,
+    1.64,
+    5.412
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "thbR",
+   "shape": "box",
+   "at": [
+    -0.656,
+    0.0,
+    1.804
+   ],
+   "size": [
+    2.132,
+    1.64,
+    4.264
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -3.24,
+    5.52
+   ]
+  },
+  "crown": {
+   "bone": "crown",
+   "at": [
+    -0.3644,
+    1.5316,
+    0.3819
+   ]
+  },
+  "eye1": {
+   "bone": "head",
+   "at": [
+    -2.784,
+    1.26,
+    7.2
+   ]
+  },
+  "eye2": {
+   "bone": "head",
+   "at": [
+    2.784,
+    1.26,
+    7.2
+   ]
+  },
+  "handL": {
+   "bone": "handL",
+   "at": [
+    0.0,
+    -0.6,
+    2.87
+   ]
+  },
+  "handR": {
+   "bone": "handR",
+   "at": [
+    0.0,
+    -0.6,
+    2.87
+   ]
+  }
+ }
+}

@@ -1,0 +1,443 @@
+{
+ "id": "vacuumtube",
+ "title": "VACUUM TUBE",
+ "card": "Cleans up. Starts with you.",
+ "floor": 11,
+ "size": 5.4,
+ "radius": 6.5,
+ "height": 5.4,
+ "accent": [
+  1.0,
+  0.541,
+  0.227
+ ],
+ "stride": 6.0,
+ "stats": {
+  "hp": 3400,
+  "speed": 5.0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "valve1",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.22,
+    0.0
+   ],
+   "size": [
+    0.56,
+    2.5
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "valve2",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.22,
+    0.0
+   ],
+   "size": [
+    0.56,
+    2.5
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "valve3",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.22,
+    0.0
+   ],
+   "size": [
+    0.56,
+    2.5
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "valve4",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.22,
+    0.0
+   ],
+   "size": [
+    0.56,
+    2.5
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "valve5",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.22,
+    0.0
+   ],
+   "size": [
+    0.56,
+    2.5
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "cap1",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.24,
+    0.0
+   ],
+   "size": [
+    0.62,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "cap2",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.24,
+    0.0
+   ],
+   "size": [
+    0.62,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "cap3",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.24,
+    0.0
+   ],
+   "size": [
+    0.62,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "cap4",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.24,
+    0.0
+   ],
+   "size": [
+    0.62,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "cap5",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.24,
+    0.0
+   ],
+   "size": [
+    0.62,
+    2.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.28,
+    0.0
+   ],
+   "size": [
+    13.8,
+    2.45,
+    4.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.505,
+    0.0
+   ],
+   "size": [
+    4.6,
+    2.9,
+    12.9
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.28,
+    0.0
+   ],
+   "size": [
+    11.5,
+    2.45,
+    7.8
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.28,
+    0.0
+   ],
+   "size": [
+    7.8,
+    2.45,
+    11.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail2",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -0.5
+   ],
+   "size": [
+    1.1,
+    0.9,
+    1.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "crown",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.38,
+    0.0
+   ],
+   "size": [
+    6.5,
+    1.1,
+    6.5
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    2.1,
+    4.1
+   ],
+   "size": [
+    4.9,
+    2.5,
+    2.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.4,
+    5.9
+   ],
+   "size": [
+    10.2,
+    3.1,
+    2.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "brushL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    3.6,
+    0.9,
+    3.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "brushR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    3.6,
+    0.9,
+    3.6
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "body",
+   "at": [
+    0.0,
+    -0.4,
+    6.5
+   ]
+  },
+  "crown": {
+   "bone": "crown",
+   "at": [
+    0.0,
+    2.3,
+    0.0
+   ]
+  },
+  "gripL": {
+   "bone": "crown",
+   "at": [
+    -0.55,
+    0.98,
+    1.09
+   ]
+  },
+  "gripR": {
+   "bone": "crown",
+   "at": [
+    0.55,
+    0.98,
+    1.09
+   ]
+  },
+  "valve1": {
+   "bone": "valve1",
+   "at": [
+    0.0,
+    1.35,
+    0.0
+   ]
+  },
+  "valve2": {
+   "bone": "valve2",
+   "at": [
+    0.0,
+    1.35,
+    0.0
+   ]
+  },
+  "valve3": {
+   "bone": "valve3",
+   "at": [
+    0.0,
+    1.35,
+    0.0
+   ]
+  },
+  "valve4": {
+   "bone": "valve4",
+   "at": [
+    0.0,
+    1.35,
+    0.0
+   ]
+  },
+  "valve5": {
+   "bone": "valve5",
+   "at": [
+    0.0,
+    1.35,
+    0.0
+   ]
+  },
+  "seat1": {
+   "bone": "crown",
+   "at": [
+    -0.52,
+    0.08,
+    0.42
+   ]
+  },
+  "seat2": {
+   "bone": "crown",
+   "at": [
+    0.52,
+    0.08,
+    0.42
+   ]
+  },
+  "seat3": {
+   "bone": "crown",
+   "at": [
+    -0.48,
+    0.08,
+    -0.56
+   ]
+  },
+  "seat4": {
+   "bone": "crown",
+   "at": [
+    0.48,
+    0.08,
+    -0.56
+   ]
+  },
+  "brushL": {
+   "bone": "slideL",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "brushR": {
+   "bone": "slideR",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

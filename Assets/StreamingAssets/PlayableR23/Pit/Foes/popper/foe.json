@@ -1,0 +1,172 @@
+{
+ "id": "popper",
+ "title": "POPPER",
+ "card": "Medium rare, fully loaded.",
+ "floor": 2,
+ "size": 0.8,
+ "radius": 0.32,
+ "height": 0.86,
+ "accent": [
+  1.0,
+  0.353,
+  0.122
+ ],
+ "stride": 0.52,
+ "stats": {
+  "hp": 118,
+  "speed": 2.2
+ },
+ "aim": "body",
+ "aimLimit": [
+  40,
+  18
+ ],
+ "hit": [
+  {
+   "bone": "body",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.17,
+    0.01
+   ],
+   "size": [
+    0.62,
+    0.44,
+    0.38
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "jaw",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.02,
+    0.06
+   ],
+   "size": [
+    0.32,
+    0.1,
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "coil",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.13,
+    0.0
+   ],
+   "size": [
+    0.44,
+    0.3,
+    0.16
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "legL",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.13,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "legR",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.13,
+    0.0
+   ],
+   "size": [
+    0.08,
+    0.3
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "tail1",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    -0.05
+   ],
+   "size": [
+    0.15
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.05
+   ],
+   "size": [
+    0.1
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.05
+   ],
+   "size": [
+    0.1
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "slots": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.36,
+    0.0
+   ]
+  },
+  "slotL": {
+   "bone": "body",
+   "at": [
+    -0.112,
+    0.36,
+    0.0
+   ]
+  },
+  "slotR": {
+   "bone": "body",
+   "at": [
+    0.112,
+    0.36,
+    0.0
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.018,
+    0.09
+   ]
+  }
+ }
+}

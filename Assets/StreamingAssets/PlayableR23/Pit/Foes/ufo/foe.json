@@ -1,0 +1,109 @@
+{
+ "id": "ufo",
+ "title": "UNIDENTIFIED FRYING OBJECT",
+ "card": "It comes for your breakfast.",
+ "floor": 7,
+ "size": 0.9,
+ "radius": 0.45,
+ "height": 0.72,
+ "accent": [
+  1.0,
+  0.604,
+  0.165
+ ],
+ "stride": 1.4,
+ "stats": {
+  "hp": 60,
+  "speed": 3.0
+ },
+ "aim": "egg",
+ "aimLimit": [
+  50,
+  25
+ ],
+ "hit": [
+  {
+   "bone": "pan",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.01,
+    0.0
+   ],
+   "size": [
+    0.86,
+    0.26,
+    0.86
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "yolk",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.0
+   ],
+   "size": [
+    0.22
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handle",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.05,
+    -0.2
+   ],
+   "size": [
+    0.12,
+    0.12,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "plate",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    -0.01,
+    0.0
+   ],
+   "size": [
+    0.2,
+    0.1
+   ],
+   "kind": "weak"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "pan",
+   "at": [
+    0.0,
+    0.09,
+    0.46
+   ]
+  },
+  "grab": {
+   "bone": "root",
+   "at": [
+    0.0,
+    -0.95,
+    0.0
+   ]
+  },
+  "plate": {
+   "bone": "plate",
+   "at": [
+    0.0,
+    -0.04,
+    0.0
+   ]
+  }
+ }
+}

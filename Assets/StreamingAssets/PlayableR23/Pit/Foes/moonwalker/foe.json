@@ -1,0 +1,164 @@
+{
+ "id": "moonwalker",
+ "title": "MOONWALKER",
+ "card": "One small step. Backwards.",
+ "floor": 7,
+ "size": 2.0,
+ "radius": 0.6,
+ "height": 2.0,
+ "accent": [
+  1.0,
+  0.91,
+  0.416
+ ],
+ "stride": 1.04,
+ "stats": {
+  "hp": 220,
+  "speed": 1.8
+ },
+ "aim": "moon",
+ "aimLimit": [
+  40,
+  20
+ ],
+ "hit": [
+  {
+   "bone": "moon",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "size": [
+    1.16,
+    1.06,
+    0.72
+   ],
+   "kind": "armor"
+  },
+  {
+   "bone": "moon",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.05,
+    0.26
+   ],
+   "size": [
+    0.4
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.02,
+    0.0
+   ],
+   "size": [
+    0.92,
+    0.44,
+    0.76
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.07
+   ],
+   "size": [
+    0.24,
+    0.44,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.1,
+    0.07
+   ],
+   "size": [
+    0.24,
+    0.44,
+    0.46
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.06
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.02,
+    0.06
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "quiff",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.08,
+    0.14
+   ],
+   "size": [
+    0.2
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    0.03,
+    0.3
+   ]
+  },
+  "face": {
+   "bone": "moon",
+   "at": [
+    0.0,
+    0.1,
+    0.62
+   ]
+  },
+  "foot": {
+   "bone": "footR",
+   "at": [
+    0.0,
+    -0.05,
+    0.2
+   ]
+  }
+ }
+}

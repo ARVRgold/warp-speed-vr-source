@@ -1,0 +1,118 @@
+{
+ "id": "school",
+ "title": "SCHOOL OF ROCK",
+ "card": "Forty fish, one opinion: yours is wrong.",
+ "floor": 6,
+ "size": 3.0,
+ "radius": 1.1,
+ "height": 2.2,
+ "accent": [
+  1.0,
+  0.29,
+  0.604
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 420,
+  "speed": 2.8,
+  "dps": 22
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "f0",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.32
+   ],
+   "kind": "weak"
+  },
+  {
+   "bone": "all",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.86,
+    0.0
+   ],
+   "size": [
+    1.7,
+    0.74,
+    1.75
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "all",
+   "shape": "box",
+   "at": [
+    0.89,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.74,
+    2.0,
+    1.75
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "all",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.86,
+    0.0
+   ],
+   "size": [
+    1.7,
+    0.74,
+    1.75
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "all",
+   "shape": "box",
+   "at": [
+    -0.89,
+    0.0,
+    0.0
+   ],
+   "size": [
+    0.74,
+    2.0,
+    1.75
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "gold": {
+   "bone": "f0",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mouth": {
+   "bone": "all",
+   "at": [
+    0.0,
+    -0.2,
+    0.5
+   ]
+  }
+ }
+}

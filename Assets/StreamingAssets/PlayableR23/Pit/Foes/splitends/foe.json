@@ -1,0 +1,165 @@
+{
+ "id": "splitends",
+ "title": "SPLIT ENDS",
+ "card": "Braided together till death. Then some.",
+ "floor": 8,
+ "size": 1.8,
+ "radius": 0.42,
+ "height": 1.98,
+ "accent": [
+  1.0,
+  0.29,
+  0.659
+ ],
+ "stride": 0.8,
+ "stats": {
+  "hp": 130,
+  "speed": 1.2
+ },
+ "aim": "head",
+ "aimLimit": [
+  50,
+  30
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    0.26,
+    -0.01
+   ],
+   "size": [
+    0.18,
+    0.72
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "chest",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.08,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.34,
+    0.28
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hips",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.08,
+    0.0
+   ],
+   "size": [
+    0.36,
+    0.34,
+    0.34
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "hem",
+   "shape": "box",
+   "at": [
+    0.0,
+    -0.22,
+    0.0
+   ],
+   "size": [
+    0.72,
+    0.46,
+    0.72
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreL",
+   "shape": "capsule",
+   "at": [
+    -0.02,
+    -0.1,
+    0.02
+   ],
+   "size": [
+    0.08,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "foreR",
+   "shape": "capsule",
+   "at": [
+    0.02,
+    -0.1,
+    0.02
+   ],
+   "size": [
+    0.08,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footL",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.04,
+    0.05
+   ],
+   "size": [
+    0.11
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "footR",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    -0.04,
+    0.05
+   ],
+   "size": [
+    0.11
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "hair": {
+   "bone": "stub",
+   "at": [
+    0.0,
+    -0.01,
+    -0.115
+   ]
+  },
+  "mouth": {
+   "bone": "jaw",
+   "at": [
+    0.0,
+    -0.02,
+    0.105
+   ]
+  },
+  "hold": {
+   "bone": "chest",
+   "at": [
+    0.0,
+    0.08,
+    0.3
+   ]
+  }
+ }
+}

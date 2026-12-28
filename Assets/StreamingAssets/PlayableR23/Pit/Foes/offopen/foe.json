@@ -1,0 +1,381 @@
+{
+ "id": "offopen",
+ "title": "THE OFF SWITCH",
+ "card": "Are you sure? Are you sure?",
+ "floor": 11,
+ "size": 20.0,
+ "radius": 13.0,
+ "height": 20.0,
+ "accent": [
+  0.49,
+  1.0,
+  0.812
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 9000,
+  "speed": 0.0
+ },
+ "aim": "head",
+ "aimLimit": [
+  22,
+  14
+ ],
+ "hit": [
+  {
+   "bone": "head",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.0,
+    -1.46
+   ],
+   "size": [
+    3.2
+   ],
+   "kind": "weak",
+   "when": "open"
+  },
+  {
+   "bone": "head",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    8.1,
+    8.1,
+    2.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "ring",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "size": [
+    9.6,
+    9.6,
+    0.7
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "root",
+   "shape": "box",
+   "at": [
+    0.0,
+    2.45,
+    1.8
+   ],
+   "size": [
+    22.2,
+    4.9,
+    3.6
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "t1",
+   "shape": "box",
+   "at": [
+    0.0,
+    1.4,
+    0.0
+   ],
+   "size": [
+    14.2,
+    2.9,
+    3.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "t2",
+   "shape": "box",
+   "at": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "size": [
+    10.0,
+    2.1,
+    3.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handL",
+   "shape": "box",
+   "at": [
+    0.0,
+    2.6,
+    0.0
+   ],
+   "size": [
+    4.2,
+    5.6,
+    1.1
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armL1",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "size": [
+    0.6,
+    3.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armL2",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "size": [
+    0.6,
+    3.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wingL0",
+   "shape": "box",
+   "at": [
+    0.0,
+    5.3,
+    0.0
+   ],
+   "size": [
+    3.4,
+    8.2,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wingL1",
+   "shape": "box",
+   "at": [
+    0.0,
+    5.3,
+    0.0
+   ],
+   "size": [
+    3.4,
+    8.2,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wingL2",
+   "shape": "box",
+   "at": [
+    0.0,
+    5.3,
+    0.0
+   ],
+   "size": [
+    3.4,
+    8.2,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "handR",
+   "shape": "box",
+   "at": [
+    0.0,
+    2.6,
+    0.0
+   ],
+   "size": [
+    4.2,
+    5.6,
+    1.1
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armR1",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "size": [
+    0.6,
+    3.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "armR2",
+   "shape": "capsule",
+   "at": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "size": [
+    0.6,
+    3.0
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wingR0",
+   "shape": "box",
+   "at": [
+    0.0,
+    5.3,
+    0.0
+   ],
+   "size": [
+    3.4,
+    8.2,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wingR1",
+   "shape": "box",
+   "at": [
+    0.0,
+    5.3,
+    0.0
+   ],
+   "size": [
+    3.4,
+    8.2,
+    0.4
+   ],
+   "kind": "body"
+  },
+  {
+   "bone": "wingR2",
+   "shape": "box",
+   "at": [
+    0.0,
+    5.3,
+    0.0
+   ],
+   "size": [
+    3.4,
+    8.2,
+    0.4
+   ],
+   "kind": "body"
+  }
+ ],
+ "points": {
+  "mouth": {
+   "bone": "head",
+   "at": [
+    0.0,
+    -1.3067,
+    2.3634
+   ]
+  },
+  "face": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.0,
+    1.89
+   ]
+  },
+  "lamp": {
+   "bone": "lamp",
+   "at": [
+    0.0,
+    0.7,
+    0.5
+   ]
+  },
+  "ring": {
+   "bone": "ring",
+   "at": [
+    0.0,
+    0.0,
+    0.4
+   ]
+  },
+  "handL": {
+   "bone": "handL",
+   "at": [
+    0.0,
+    5.2,
+    0.0
+   ]
+  },
+  "handR": {
+   "bone": "handR",
+   "at": [
+    0.0,
+    5.2,
+    0.0
+   ]
+  },
+  "socket1": {
+   "bone": "root",
+   "at": [
+    8.0,
+    2.2,
+    3.85
+   ]
+  },
+  "socket2": {
+   "bone": "root",
+   "at": [
+    4.0,
+    2.2,
+    3.85
+   ]
+  },
+  "socket3": {
+   "bone": "root",
+   "at": [
+    0.0,
+    2.2,
+    3.85
+   ]
+  },
+  "socket4": {
+   "bone": "root",
+   "at": [
+    -4.0,
+    2.2,
+    3.85
+   ]
+  },
+  "socket5": {
+   "bone": "root",
+   "at": [
+    -8.0,
+    2.2,
+    3.85
+   ]
+  }
+ }
+}
