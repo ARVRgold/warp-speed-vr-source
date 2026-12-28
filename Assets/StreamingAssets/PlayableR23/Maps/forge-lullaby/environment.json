@@ -1,0 +1,349 @@
+{
+ "exposure": 1.0,
+ "sky": {
+  "mode": "panorama",
+  "zenith": [
+   0.2275,
+   0.1333,
+   0.4392
+  ],
+  "horizon": [
+   0.7059,
+   0.549,
+   0.9412
+  ],
+  "nadir": [
+   0.2275,
+   0.102,
+   0.3608
+  ],
+  "sunGlow": 0.0,
+  "sunRadius": 0.0,
+  "clouds": 0.0,
+  "horizonHaze": 0.0,
+  "hazeColor": [
+   0.95,
+   0.7,
+   0.52
+  ],
+  "panorama": "panorama.jpg",
+  "energy": 1.0,
+  "yaw": 0.0
+ },
+ "sun": {
+  "azimuth": 208.0,
+  "elevation": 31,
+  "color": [
+   1.0,
+   0.851,
+   0.7059
+  ],
+  "intensity": 0.58,
+  "shadows": true,
+  "shadowStrength": 0.58
+ },
+ "ambient": {
+  "mode": "trilight",
+  "sky": [
+   0.7255,
+   0.651,
+   0.9569
+  ],
+  "equator": [
+   0.6902,
+   0.5922,
+   0.9176
+  ],
+  "ground": [
+   0.6157,
+   0.4824,
+   0.8235
+  ],
+  "intensity": 1.0
+ },
+ "fog": {
+  "enabled": true,
+  "color": [
+   0.498,
+   0.3608,
+   0.7843
+  ],
+  "density": 0.0009
+ },
+ "reflections": {
+  "intensity": 0.55
+ },
+ "lights": [
+  {
+   "type": "point",
+   "position": [
+    -73.0,
+    21.8,
+    28.4
+   ],
+   "color": [
+    1.0,
+    0.47843137254901963,
+    0.5647058823529412
+   ],
+   "intensity": 8.0,
+   "range": 22.0
+  },
+  {
+   "type": "point",
+   "position": [
+    73.0,
+    21.8,
+    -28.399999999999988
+   ],
+   "color": [
+    0.6627450980392157,
+    0.6078431372549019,
+    1.0
+   ],
+   "intensity": 8.0,
+   "range": 22.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -88.0,
+    9.0,
+    60.0
+   ],
+   "color": [
+    1.0,
+    0.702,
+    0.7686
+   ],
+   "intensity": 9.0,
+   "range": 24.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -88.0,
+    9.0,
+    38.0
+   ],
+   "color": [
+    0.6706,
+    0.549,
+    0.949
+   ],
+   "intensity": 9.0,
+   "range": 24.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -46.0,
+    7.5,
+    30.0
+   ],
+   "color": [
+    1.0,
+    0.8471,
+    0.451
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    0.0,
+    6.5,
+    26.5
+   ],
+   "color": [
+    1.0,
+    0.702,
+    0.7686
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    46.0,
+    7.5,
+    33.0
+   ],
+   "color": [
+    0.6706,
+    0.549,
+    0.949
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -20.0,
+    7.0,
+    66.0
+   ],
+   "color": [
+    1.0,
+    0.8471,
+    0.451
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    22.0,
+    7.0,
+    66.0
+   ],
+   "color": [
+    1.0,
+    0.702,
+    0.7686
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -88.0,
+    8.0,
+    -38.0
+   ],
+   "color": [
+    1.0,
+    0.8471,
+    0.451
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    88.0,
+    9.0,
+    -60.0
+   ],
+   "color": [
+    1.0,
+    0.702,
+    0.7686
+   ],
+   "intensity": 9.0,
+   "range": 24.0
+  },
+  {
+   "type": "point",
+   "position": [
+    88.0,
+    9.0,
+    -38.0
+   ],
+   "color": [
+    0.6706,
+    0.549,
+    0.949
+   ],
+   "intensity": 9.0,
+   "range": 24.0
+  },
+  {
+   "type": "point",
+   "position": [
+    46.0,
+    7.5,
+    -30.0
+   ],
+   "color": [
+    1.0,
+    0.8471,
+    0.451
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    0.0,
+    6.5,
+    -26.5
+   ],
+   "color": [
+    1.0,
+    0.702,
+    0.7686
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -46.0,
+    7.5,
+    -33.0
+   ],
+   "color": [
+    0.6706,
+    0.549,
+    0.949
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    20.0,
+    7.0,
+    -66.0
+   ],
+   "color": [
+    1.0,
+    0.8471,
+    0.451
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -22.0,
+    7.0,
+    -66.0
+   ],
+   "color": [
+    1.0,
+    0.702,
+    0.7686
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  },
+  {
+   "type": "point",
+   "position": [
+    88.0,
+    8.0,
+    38.0
+   ],
+   "color": [
+    1.0,
+    0.8471,
+    0.451
+   ],
+   "intensity": 6.0,
+   "range": 18.0
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,146 @@
+{
+ "version": 1,
+ "maps": [
+  {
+   "id": "forge:amp-sky",
+   "title": "AMP SKY",
+   "creator": "SPEED",
+   "folder": "Maps/forge-amp-sky",
+   "manifestSha256": "5945505bc13ec01a0966cdd127a79488fa7b4b7a58ac5fb3c1e8fa860e2da838"
+  },
+  {
+   "id": "forge:hull",
+   "title": "THE HULL",
+   "creator": "SPEED",
+   "folder": "Maps/forge-hull",
+   "manifestSha256": "686002eabde529932b8954205f3c44d889956cc4d4f9c8cea5a967c5dfd19161"
+  },
+  {
+   "id": "forge:relay",
+   "title": "RELAY",
+   "creator": "SPEED",
+   "folder": "Maps/forge-relay",
+   "manifestSha256": "2d9bedaebd1e9825273d3bc9b7367bf7d956c5b28f01faa818a7bc011ebfcf3f"
+  },
+  {
+   "id": "forge:grave-shift",
+   "title": "GRAVE SHIFT",
+   "creator": "SPEED",
+   "folder": "Maps/forge-grave-shift",
+   "manifestSha256": "1407c7382638cdd73dd94e0c7ac8e5d628ce138727583680a578800de99e99b6"
+  },
+  {
+   "id": "forge:multistorey",
+   "title": "MULTISTOREY",
+   "creator": "SPEED",
+   "folder": "Maps/forge-multistorey",
+   "manifestSha256": "3b65d7324b35d24fa7911d478596b6102019fb4fefa4055c55d4f89b6b954bde"
+  },
+  {
+   "id": "forge:hot-wax",
+   "title": "HOT WAX",
+   "creator": "SPEED",
+   "folder": "Maps/forge-hot-wax",
+   "manifestSha256": "5dc63bf7aec7620e265f5d7c5598fa892c58864be87d2f5f46d6a01671f19443"
+  },
+  {
+   "id": "forge:backstage",
+   "title": "BACKSTAGE",
+   "creator": "SPEED",
+   "folder": "Maps/forge-backstage",
+   "manifestSha256": "c1a3bd5dcbb055b120fb77dac1212cd0291db62cc61c69953574ddffbd1c0580"
+  },
+  {
+   "id": "forge:no-vacancy",
+   "title": "NO VACANCY",
+   "creator": "SPEED",
+   "folder": "Maps/forge-no-vacancy",
+   "manifestSha256": "b65fcbf61586681d1c1e06f7e03f3f694b112f83177bd0bb254f012dd45aa603"
+  },
+  {
+   "id": "forge:spillway",
+   "title": "SPILLWAY",
+   "creator": "SPEED",
+   "folder": "Maps/forge-spillway",
+   "manifestSha256": "578570a122aa0442832bbfb6b5bbaeea0c8a8ca97eb6b14575e5ef2b136416e8"
+  },
+  {
+   "id": "forge:sodium-knot",
+   "title": "SODIUM KNOT",
+   "creator": "SPEED",
+   "folder": "Maps/forge-sodium-knot",
+   "manifestSha256": "d0b58aaa96b0c82fa222e39aa82783a7e61c136a2351adf55a2f539473cf85d0"
+  },
+  {
+   "id": "forge:screamline",
+   "title": "SCREAMLINE",
+   "creator": "SPEED",
+   "folder": "Maps/forge-screamline",
+   "manifestSha256": "8c42c8c790d3bd7d148443cdf6a73330cf29cca53814f9c092c0dab6608064d3"
+  },
+  {
+   "id": "forge:starwell",
+   "title": "STARWELL",
+   "creator": "Neon + Astra",
+   "folder": "Maps/forge-starwell",
+   "manifestSha256": "149c50a3705a53a93d5e8a374f5836234f4ae34bcfbc3cdb2572481b476d9a69"
+  },
+  {
+   "id": "forge:demo-arena",
+   "title": "QUARRY LIGHT",
+   "creator": "mapforge A2",
+   "folder": "Maps/forge-demo-arena",
+   "manifestSha256": "b78700b2d9eb1a779c1af56b06ddd2664bdc88d110ec31b2ae1cbc6cb41ef3db"
+  },
+  {
+   "id": "forge:stonewood",
+   "title": "STONEWOOD",
+   "creator": "Opus + Astra",
+   "folder": "Maps/forge-stonewood",
+   "manifestSha256": "86f90d3238a506c67a2c29a358fc98fc209db315460a9348b8da343fb3a57877"
+  },
+  {
+   "id": "forge:lullaby",
+   "title": "LULLABY",
+   "creator": "Opus + Sol",
+   "folder": "Maps/forge-lullaby",
+   "manifestSha256": "43ee1e0c788fc751b12e0c20a5cb7d055004ee32cea18b8435a1ca87108442cb"
+  },
+  {
+   "id": "forge:last-berth",
+   "title": "LAST BERTH",
+   "creator": "Fable + Sol",
+   "folder": "Maps/forge-last-berth",
+   "manifestSha256": "f8a2e92688411d332351eaa51c6d1418a62e93f0365618daae2a83546699cd8c"
+  },
+  {
+   "id": "forge:windseam",
+   "title": "WINDSEAM",
+   "creator": "Sol",
+   "folder": "Maps/forge-windseam",
+   "manifestSha256": "5aba14b25b407e8be0889a4ed3e25ea88f08a6660084f4700172e329ef9be53d"
+  },
+  {
+   "id": "forge:cloudweir",
+   "title": "CLOUDWEIR",
+   "creator": "Neon + Sol",
+   "folder": "Maps/forge-cloudweir",
+   "manifestSha256": "f1112a249d2871a4ba80ab9d15ab4ca9be557061ed9dcca6b9f6bdb9c4068a93"
+  },
+  {
+   "id": "forge:shaft",
+   "title": "SHAFT",
+   "creator": "SHAFT2",
+   "folder": "Maps/forge-shaft",
+   "manifestSha256": "f789814fc41ebdb779078d0663789e699a734887cd60fa42e93e37c2840c73b3"
+  },
+  {
+   "id": "forge:green-room",
+   "title": "THE GREEN ROOM",
+   "creator": "WARP SPEED",
+   "folder": "Maps/forge-green-room",
+   "manifestSha256": "f1ef5e00ee2010b99087753f6f54d1b1f6e75c5607762a6f508b54c6855add06"
+  }
+ ],
+ "insertAt": 4
+}

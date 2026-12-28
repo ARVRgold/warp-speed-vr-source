@@ -1,0 +1,89 @@
+Warp Speed 0.2.0 original gun, melee and grenade audio (2026-12-13)
+Every file below is original deterministic synthesis by tools/speed-audio/build_v020_gun_audio.py (numpy only; no samples, recordings or library material), dedicated CC0.
+Seed = first 8 bytes (little-endian) of sha256("v020gun:" + generator key); each line gives the key.
+Replaced files kept their names, sample rates and frame counts; [new] files are the 0.2.0 guns' own cues.
+Inventory and provenance of what they replaced: campaign/speed/v020/audio/guns/INVENTORY.md (outside the project).
+
+Expansion/Audio/melee/R26SwordWhoosh.wav  [melee] R26SwordWhoosh  key "Expansion/Audio/melee/R26SwordWhoosh.wav"  seed 3346708514520914430  sha256 d65c46cb8b677f39c4f989db3647a86ae9313294edb34bc336f9a3bcef65efa9
+Expansion/Audio/melee/block.wav  [melee] block  key "Expansion/Audio/melee/block.wav"  seed 6160118530769545099  sha256 4ca0684443e63dca0f0280a5b46bdd36d9baf89816bac0162ae307fde5829eab
+Expansion/Audio/melee/clash.wav  [melee] clash  key "Expansion/Audio/melee/clash.wav"  seed 17879082188969149225  sha256 16dbfd269c48e53a332b508e28ef2616ccac37442518b18f19bb0aadd7235dc2
+Expansion/Audio/melee/flesh-hit.wav  [melee] flesh-hit  key "Expansion/Audio/melee/flesh-hit.wav"  seed 17196878797897502769  sha256 3357f01da700b54b25617b7111e24f4887e1d10cc536a998f7a24dcc44e98c34
+Expansion/Audio/melee/parry.wav  [melee] parry  key "Expansion/Audio/melee/parry.wav"  seed 11544027584068571831  sha256 dd4e0993db2801211dd616690439aaa6fd186ba1da3dcd0983f227d0fbe6cd0e
+Expansion/Audio/melee/swish-heavy.wav  [melee] swish-heavy  key "Expansion/Audio/melee/swish-heavy.wav"  seed 17500469868900522316  sha256 783412bb1f8f051cba565432baf75260b4b1c39e17d3fc04681aeeac7f80bf15
+Expansion/Audio/melee/swish-light.wav  [melee] swish-light  key "Expansion/Audio/melee/swish-light.wav"  seed 16609002872804770977  sha256 07a423d01c056cb128df7f191b332b4e8b44dd9180a6e3c8bd643ea157c1e2fa
+Explosives/frag_blast-0.wav  [grenades] frag_blast  key "Explosives/frag_blast-0.wav"  seed 3768324669259324411  sha256 d64f897132ca4c10239bb941a454aa35b0d026231c3d5c453e57110a0a23deb3
+Explosives/grenade_throw-0.wav  [grenades] grenade_throw  key "Explosives/grenade_throw-0.wav"  seed 2941780859400559475  sha256 3df54673b709d4f4cf9148c9fbd6f53b572612aef31e20cfd1dd32b51ab1c98b
+Explosives/shield-pulse.wav  [grenades] shield-pulse  key "Explosives/shield-pulse.wav"  seed 13476808379212298390  sha256 fc990ee98faeb51894bd19a3ed2dd8191d9d563a226f5ac66a18b6e8ea0a3341
+Explosives/zone_arm-0.wav  [grenades] zone_arm  key "Explosives/zone_arm-0.wav"  seed 10575237578321803422  sha256 968946ddccb61300e29038063c4ee87ae160f0545aa7143f78c86008d4688a72
+Explosives/zone_bloom-0.wav  [grenades] zone_bloom  key "Explosives/zone_bloom-0.wav"  seed 11683140874703571754  sha256 c3b57ae8042a78ed147a8a3029af1e14772f15d032d359548499dcc181b00fc7
+HandsWeapons/audio/akm-bolt-0.wav  [mech] bolt, akm  key "audio/akm-bolt-0.wav"  seed 17514038332922313095  sha256 3b637c4793a824ba4c3b88aa58bd6f368b16f390be8d35c3c5351f23c4e6cb43
+HandsWeapons/audio/akm-bolt-1.wav  [mech] bolt, akm, take 1  key "audio/akm-bolt-1.wav"  seed 17677690966908559633  sha256 41fed0d915bd8df38e7a8209a6a7ef05b6af1529a43288a99632c8d467a8d608
+HandsWeapons/audio/akm-mag_insert-0.wav  [mech] mag_insert, akm  key "audio/akm-mag_insert-0.wav"  seed 4165621469432579106  sha256 d82b624b651fdaef11148e08b87506b137972009c05911d2986e5b57dd8a02ab
+HandsWeapons/audio/akm-mag_insert-1.wav  [mech] mag_insert, akm, take 1  key "audio/akm-mag_insert-1.wav"  seed 2748624034100013697  sha256 f44717e8cf33e46ef41ab2f0230c68b3073ee4c08864c25887885a26521d8c81
+HandsWeapons/audio/amr50-shot-0.wav  [new new] WRECKER anti-materiel rifle, 1.2/s  key "audio/amr50-shot-0.wav"  seed 3455987775929930987  sha256 bee9d595016349a188ba851460310236ecffa0d643921ddc347cfd7baaf26d89
+HandsWeapons/audio/cx4-bolt-0.wav  [mech] bolt, cx4  key "audio/cx4-bolt-0.wav"  seed 1940513772458336930  sha256 ab75c0ac7cc5ecd5f9c271a4bd21b134c3fd25e8adca3759c81d7821fa9674e0
+HandsWeapons/audio/cx4-mag_insert-0.wav  [mech] mag_insert, cx4  key "audio/cx4-mag_insert-0.wav"  seed 9515998164307649258  sha256 58fb385c5dbc1ad7e51edd763f993e35e2fbc09f673b7cfe157b88be86f29583
+HandsWeapons/audio/cx4-shot-0.wav  [shots] carbine 9mm, 6/s  key "audio/cx4-shot-0.wav"  seed 14468186455140259678  sha256 a9f9b98bd5ab1736ac896c7bd56ebae1344ff0b87a8ef6f9d1ba8b6b382c7d55
+HandsWeapons/audio/drum12-shot-0.wav  [new new] MOSHPIT drum auto shotgun, 5/s  key "audio/drum12-shot-0.wav"  seed 6903650048492393829  sha256 0e46d65385c430181ed3463462223cb67ffcfdf41396bb2b5b1fae6c1f498f80
+HandsWeapons/audio/drum45-shot-0.wav  [new new] BONESAW drum SMG .45, auto 10/s  key "audio/drum45-shot-0.wav"  seed 11969921761576851316  sha256 51a346e53b50e7f92518251a676e06da0c5632282c12113427f18467b03e2b0a
+HandsWeapons/audio/generic-bolt-0.wav  [mech] bolt, generic  key "audio/generic-bolt-0.wav"  seed 12298418148589635548  sha256 7aebd8e183ab8388c6457e48b6de21680ab823acf2ef1483d6f0063a5e2d910c
+HandsWeapons/audio/generic-dry-0.wav  [mech] dry, generic  key "audio/generic-dry-0.wav"  seed 12778676042477709011  sha256 bb2ca1ca4d21e741d405451645a3423a35d6ab526ef3aea2278cc576eab3f0f5
+HandsWeapons/audio/generic-dry-1.wav  [mech] dry, generic, take 1  key "audio/generic-dry-1.wav"  seed 426957773294693515  sha256 4fe8fd4d0a114f955382ab84d518c84fcb93c44c8bbe17a7e887aa197c91abbf
+HandsWeapons/audio/generic-mag_eject-0.wav  [mech] mag_eject, generic  key "audio/generic-mag_eject-0.wav"  seed 6776329621908058900  sha256 9e3bad89479f387c7af8d84a30a3ffd174423f82987356fb3d894d4be69dcb93
+HandsWeapons/audio/generic-mag_insert-0.wav  [mech] mag_insert, generic  key "audio/generic-mag_insert-0.wav"  seed 1215869700669642582  sha256 2b6d58fd969c75610d430a27c76c2d899ddb43e7cc78b0906ad7792470fd87fc
+HandsWeapons/audio/generic-pouch-0.wav  [mech] pouch, generic  key "audio/generic-pouch-0.wav"  seed 2738635409952560405  sha256 96d5e01a457c084e7971552e7965a71651bf51b75f7dd07bdf8fd930106a2351
+HandsWeapons/audio/hand50-shot-0.wav  [new new] HEADSTONE .50 pistol, 2.2/s  key "audio/hand50-shot-0.wav"  seed 16924109737939695076  sha256 33591e685c0685858dbc32aba8a924449d17e4d714afbd531bbbfd9f2a24e157
+HandsWeapons/audio/hyper2-shot-0.wav  [new new] DOUBLETAP burst rifle, 2 rounds 33 ms apart  key "audio/hyper2-shot-0.wav"  seed 9974562626013521342  sha256 fca8a67f69e83620e17b66a1772c6a9784295f25482692a6b610b0d4db181055
+HandsWeapons/audio/lever-bolt-0.wav  [new new] levercycle, lever  key "audio/lever-bolt-0.wav"  seed 2992749157478058560  sha256 9fbca1555e04d76e7937d5dae33aea8d8ae0fa345663227ad30f305a29418450
+HandsWeapons/audio/lever-shot-0.wav  [new new] HANGMAN lever rifle, 2.5/s  key "audio/lever-shot-0.wav"  seed 1149694430025937857  sha256 05ae949f3684520a65c48a4eaea6666202a5516ee5f12d4091ea3f8e974d23d5
+HandsWeapons/audio/magnum-shot-0.wav  [shots] revolver .357, 3/s  key "audio/magnum-shot-0.wav"  seed 16012494456643339177  sha256 761ee2a1086f59fbd44080c516197e964f4ff344fd8f2a4659bf3f12041abae7
+HandsWeapons/audio/mp5-shot-0.wav  [shots] SMG 9mm roller, auto 13/s  key "audio/mp5-shot-0.wav"  seed 8660500133644538742  sha256 4e2b20aece8ba152b855a21ee9807408d138050ba42e51838c024c09f59a37a5
+HandsWeapons/audio/mp9-shot-0.wav  [shots] SMG 9mm, auto 12.5/s  key "audio/mp9-shot-0.wav"  seed 11421594338080622447  sha256 f4e62176b2edb4cedeae8dd0a304f59aed25cbaae022f644de78b84acab52a6a
+HandsWeapons/audio/p90-shot-0.wav  [shots] PDW 5.7mm, auto 15/s  key "audio/p90-shot-0.wav"  seed 15035451697082462494  sha256 895768caadcdfddd029fb1d5b0fa2aa17fd5e5a2685b9c91eb13ecdc62ce907e
+HandsWeapons/audio/pump12-bolt-0.wav  [new new] pump, pump12  key "audio/pump12-bolt-0.wav"  seed 7758710245195355112  sha256 21ae5d122c272cb729745a3ec7409e90bb04ec957705a361c08cf94a07bbfceb
+HandsWeapons/audio/pump12-shot-0.wav  [new new] PALLBEARER pump shotgun, 1.6/s  key "audio/pump12-shot-0.wav"  seed 14018069611190032987  sha256 64e8dc0c79c660f71509c6bae57389cd3cf6e33ba52282a8a755f166d9911950
+HandsWeapons/audio/px4-shot-0.wav  [shots] pistol 9mm, semi 4.8/s  key "audio/px4-shot-0.wav"  seed 13166778760116595076  sha256 464aedadcb2ee8609577ceb30c9c0398cfc637f1a695eea40348839bcfad6477
+HandsWeapons/audio/spr-bolt-0.wav  [mech] bolt, spr  key "audio/spr-bolt-0.wav"  seed 14008067407354676258  sha256 b85ccbdc0af8c46c624ae84f28991ff230ecd70eebd4e887c1d3a2acc55d1132
+HandsWeapons/audio/spr-mag_eject-0.wav  [mech] mag_eject, spr  key "audio/spr-mag_eject-0.wav"  seed 4714289676640709353  sha256 1e2022e6325b555b37e97856f7276c8886ce37fd0139d2b00a208205ebdadc63
+HandsWeapons/audio/spr-mag_insert-0.wav  [mech] mag_insert, spr  key "audio/spr-mag_insert-0.wav"  seed 1583919744402333944  sha256 b340ebdaac18505bcf44937e91ca318433821839cd4839789a879cbc9981f72e
+HandsWeapons/audio/ump-shot-0.wav  [shots] SMG .45, auto 14/s  key "audio/ump-shot-0.wav"  seed 6055669245580914329  sha256 3df22e4de45e7d438cc4abdda465567c3e4ad55cb32b08089e5e6cfadf8c11eb
+HandsWeapons/audio/vec-shot-0.wav  [new new] SKITTER compact SMG, auto 20/s  key "audio/vec-shot-0.wav"  seed 4309869693170259996  sha256 996bbbc52d20528d8ec97d95643b087983a8e08949107ab25c3ae6609eeebdf6
+HandsWeapons/audio/wand-cast.wav  [grenades] wand-cast  key "HandsWeapons/audio/wand-cast.wav"  seed 16595973196699212061  sha256 863dbead0aa09c675208a2bd898972a2d7ae4572d5332eedb311cff828b0a02b
+HandsWeapons/awp-source-bolt-0.wav  [mech] bolt, awp  key "awp-source-bolt-0.wav"  seed 5904453708404407936  sha256 649592a39c3d5e7cf393f38189403846a723b9a7f30e3a5c50908448a505b4fe
+HandsWeapons/awp-source-dry-0.wav  [mech] dry, awp  key "awp-source-dry-0.wav"  seed 16636445592835377070  sha256 7bfc0a4e4aa68686e52d34e70932a3a9c304f8902bba018fef4a2f01c48e593c
+HandsWeapons/awp-source-dry-1.wav  [mech] dry, awp, take 1  key "awp-source-dry-1.wav"  seed 2005893488542402388  sha256 6ee60c73691e47374c2aa31b459b95fff934ff6cf17c1f85dc962c952735fc18
+HandsWeapons/awp-source-mag_eject-0.wav  [mech] mag_eject, awp  key "awp-source-mag_eject-0.wav"  seed 2242831854326485203  sha256 6c26d1383d716efa8d0c4566b636d031a75c392bf5279fb59dcbfc6a66621908
+HandsWeapons/awp-source-mag_insert-0.wav  [mech] mag_insert, awp  key "awp-source-mag_insert-0.wav"  seed 12586973972219577684  sha256 ec5acd545b5d390b1cc7deff57ec7388339851023d38034bf4f2de21b58a7682
+HandsWeapons/awp-source-pouch-0.wav  [mech] pouch, awp  key "awp-source-pouch-0.wav"  seed 11144533065463817731  sha256 9485d24825d41a0db72ca2025e894174400cc9102682a3da1d45fc88e66c8e63
+HandsWeapons/blade-swing.wav  [melee] blade-swing  key "blade-swing.wav"  seed 6388680846454095769  sha256 83feab823a33c98c8c31041696b814a13d557dc2a3c6e554e58b57d434137597
+HandsWeapons/dt11-close-0.wav  [mech] close, dt11  key "dt11-close-0.wav"  seed 12540209193712189969  sha256 46c7e1fecb2a51a5485cb7286b6687223d224fa466f9530f98e6eb237b97d1a3
+HandsWeapons/dt11-insert-0.wav  [mech] insert, dt11  key "dt11-insert-0.wav"  seed 8485261872806774330  sha256 4adde3f6cf9b35bb5737db2595d6bfbe8fa63764880b0aa966d1f50047f089ff
+HandsWeapons/dt11-open-0.wav  [mech] open, dt11  key "dt11-open-0.wav"  seed 6237148493905752435  sha256 8354f616ce5c1a5a121c39e0492f8021ce52a00cbabdf6ee81cf552801dec742
+HandsWeapons/dt11-recoil-0631-shot.wav  [shots] over-under shotgun, 5/s  key "dt11-recoil-0631-shot.wav"  seed 18137208238083822738  sha256 9aa0eb87a7962cfcb76c55ed04aa88fe5770ab532aba7c1449803469a6ce26fa
+HandsWeapons/dual-matadors-mag_insert-0.wav  [mech] insert, matadors  key "dual-matadors-mag_insert-0.wav"  seed 17666207299977510366  sha256 8b4797248f045fe8ca4546e09607177ebb4801b9fb853bd6284959ac4feb1fa8
+HandsWeapons/dual-matadors-shot-0.wav  [shots] sawn-off shotgun pair, 3.1/s  key "dual-matadors-shot-0.wav"  seed 15732249518267171908  sha256 595c56bb41246f104bda9c1765a29e2d89f5bdb0fad912026e234d3e2e4f0a49
+HandsWeapons/dual-uzis-mag_insert-0.wav  [mech] mag_insert, uzis  key "dual-uzis-mag_insert-0.wav"  seed 10432737387212557412  sha256 13d7d1345fc4ec93f3770c23278e4ebd366f8e46ac32b8634c2a5ceb82c3e6e3
+HandsWeapons/dual-uzis-mag_insert-1.wav  [mech] mag_insert, uzis, take 1  key "dual-uzis-mag_insert-1.wav"  seed 3331958697276605469  sha256 80734f49622081dc42f3698808b4690b3401e73d1456f9e77a72ac3de19a3ee4
+HandsWeapons/dual-uzis-shot-0.wav  [shots] open-bolt 9mm pair, auto 13/s each  key "dual-uzis-shot-0.wav"  seed 9996630309818929448  sha256 d20bf24784de1299b3e1bd691d1fd2d1d8917769a50862310033cbc4be452383
+HandsWeapons/fal-audio-bolt-0.wav  [mech] bolt, fal  key "fal-audio-bolt-0.wav"  seed 16147610328769414548  sha256 d6c00cdc9ad2cdeac9628445da3e0ec123eafe7496c7130cb0a9c0fa5571d32e
+HandsWeapons/fal-audio-mag_insert-0.wav  [mech] mag_insert, fal  key "fal-audio-mag_insert-0.wav"  seed 9610118041783444816  sha256 8fab57a9ad16fbc0da56114ade4a01c08b672ce02cf207d6bf0f6414b554e930
+HandsWeapons/katana-raise.wav  [melee] katana-raise  key "katana-raise.wav"  seed 8305134412980832567  sha256 4e8026de62a0b2586fe605324e7c0364aa9e414f5c6dd0025eaf3c31e560c2f7
+HandsWeapons/katana-shield.wav  [melee] katana-shield  key "katana-shield.wav"  seed 11586083709660405830  sha256 9e7628c176276a472f78188a7f649ec1abc0dbd8a46e93bcec004695591fdba6
+HandsWeapons/knife-swing.wav  [melee] knife-swing  key "knife-swing.wav"  seed 17642362789059303220  sha256 5ec4435ad2b3554f3ab5460c69efc33bb4146a1b261a7552c48d366b00a8806c
+HandsWeapons/m1014-audio-bolt-0.wav  [mech] bolt, m1014  key "m1014-audio-bolt-0.wav"  seed 17920066932272974465  sha256 3f6afc3945c81fd1ff9866d1b9c1b4d36b11e2fa9317415c18dbf18afc856e74
+HandsWeapons/m1014-audio-dry-0.wav  [mech] dry, m1014  key "m1014-audio-dry-0.wav"  seed 14470408268599072189  sha256 5fb3f11076d8ce4156d58544c5f1d320de061ea1884f72bef0e45b61d79d48e0
+HandsWeapons/m1014-audio-dry-1.wav  [mech] dry, m1014, take 1  key "m1014-audio-dry-1.wav"  seed 9692281865487838532  sha256 7fa6bdaee7ed40fe27e283eae3e28a0e229f4aa3c3c24b46fcc7ef017f7ab303
+HandsWeapons/m1014-audio-mag_eject-0.wav  [mech] mag_eject, m1014  key "m1014-audio-mag_eject-0.wav"  seed 18232919615031335972  sha256 92455a652601a687bf62bc279802dd3dc3160199bb6eb38f88feaa6f81cb7079
+HandsWeapons/m1014-audio-mag_insert-0.wav  [mech] insert, m1014  key "m1014-audio-mag_insert-0.wav"  seed 398047792908772700  sha256 73be0bf76724a1ac1e9211c126bd81f04cc3f9b83bb7882932ce919d30862db2
+HandsWeapons/m1014-audio-pouch-0.wav  [mech] pouch, m1014  key "m1014-audio-pouch-0.wav"  seed 9939967558063615413  sha256 e5c703c0b8e9b5dc36b923b62cef2870f974858388386fa96cc63107966cb87a
+HandsWeapons/m60-source-bolt-0.wav  [mech] bolt, m60  key "m60-source-bolt-0.wav"  seed 17924920940412740538  sha256 4681b1911e965d085587db7e63b9e14949cc97e465a3a367568528719d628841
+HandsWeapons/m60-source-close-0.wav  [mech] close, m60  key "m60-source-close-0.wav"  seed 1168787824791780675  sha256 8eae4ac47b4dc0272bd4f7542f47d93477e8d2460da3e39936b9841032ed2969
+HandsWeapons/m60-source-dry-0.wav  [mech] dry, m60  key "m60-source-dry-0.wav"  seed 14359332694529432715  sha256 2eb7c5e2d2268860ea75347f0e6fa8762f60978dcede5de8a094ff54dcdc025f
+HandsWeapons/m60-source-dry-1.wav  [mech] dry, m60, take 1  key "m60-source-dry-1.wav"  seed 17372771028849962036  sha256 cd8f0ccc4c854d83b451c2239c28b373212a1553b430a9e942ca64605d02012a
+HandsWeapons/m60-source-mag_eject-0.wav  [mech] mag_eject, m60  key "m60-source-mag_eject-0.wav"  seed 7911121144577340476  sha256 d620af66c4f1efacbc8b8ce4a4200295a7bc7060fc5b231b276270a34b1dba22
+HandsWeapons/m60-source-mag_insert-0.wav  [mech] mag_insert, m60  key "m60-source-mag_insert-0.wav"  seed 4742855852525593501  sha256 95c77a3d3797e4223f20408439ba72319a725d93f991dc880bb45f2fd24181e2
+HandsWeapons/m60-source-open-0.wav  [mech] open, m60  key "m60-source-open-0.wav"  seed 10552790540712573458  sha256 95baba1cef4eed0428ae31982a6b6d528523815b2ecb44db7570bd94195abd0a
+HandsWeapons/m60-source-pouch-0.wav  [mech] pouch, m60  key "m60-source-pouch-0.wav"  seed 1884092767431045716  sha256 bb7d9a82fa1df9d360d7f04bb784f1c774b729d9fd63f4a3c03a14e66f25f893
+HandsWeapons/s85-audio-bolt-0.wav  [mech] bolt, s85  key "s85-audio-bolt-0.wav"  seed 6100743296761823383  sha256 ae21d8a459e6de6d8aabb069ff2740ba9c5abf08a82326abcf955e3debb11530
+HandsWeapons/s85-audio-mag_insert-0.wav  [mech] mag_insert, s85  key "s85-audio-mag_insert-0.wav"  seed 14400899629943746639  sha256 fa2f94add1e2b9d6f76175adcf5012d445f241d22641a05a5463e8035d791140
+HandsWeapons/s85-audio-pouch-0.wav  [mech] pouch, s85  key "s85-audio-pouch-0.wav"  seed 5056541891562373466  sha256 40c33fa477fd0488405de84440a1aa43c007ca9c67e21d80dcaa0ff50e7c8a46

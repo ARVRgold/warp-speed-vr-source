@@ -1,0 +1,25 @@
+{
+ "materials": [
+  {
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 1,
+   "roughness": 0.45,
+   "doubleSided": true,
+   "alphaMode": "OPAQUE",
+   "baseColor": "katana-0-baseColor.png",
+   "normal": "katana-0-normal.png",
+   "metallicMap": "katana-0-metallic.png",
+   "occlusion": "katana-0-occlusion.png"
+  }
+ ],
+ "parts": [
+  "Body"
+ ],
+ "generator": "tools/speed-models/build_melee_and_grenades.py",
+ "description": "Punk forged katana: curved single-edged blade with hammered hamon, diamond-wrapped tsuka, octagonal gear tsuba with rivets, dark folded steel and distressed crimson wrap."
+}

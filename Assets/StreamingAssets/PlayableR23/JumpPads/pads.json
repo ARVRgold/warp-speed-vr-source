@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "maps": [
+    {
+      "mapId": "range",
+      "sourceSha256": "7bee5a91411b095f44f4b69d8e20a2b2d0d26e28b57865e042c79463e960cee7",
+      "pads": []
+    },
+    {
+      "mapId": "valley",
+      "sourceSha256": "52d05443eaf9ffe0f872ac46eba670da05e3a86c55d45e57aa980ce46ed029d5",
+      "pads": []
+    },
+    {
+      "mapId": "cyber_bird",
+      "sourceSha256": "9a35ad5e52e1181613a11b56544a16e6da0002eeb81f65800054403894efc647",
+      "pads": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "baseline": "original preserved Opus R23 2026-11-03 ashfall-r23/source",
+  "inputs": {
+    "scripts/sandbox_map_091.gd": "7bee5a91411b095f44f4b69d8e20a2b2d0d26e28b57865e042c79463e960cee7",
+    "scripts/world.gd": "52d05443eaf9ffe0f872ac46eba670da05e3a86c55d45e57aa980ce46ed029d5",
+    "assets/data/map_semantics_r14.json": "d2eec08d77b134b10b0a0095a16f2fe4feb82139299b38eac7c84582d7d8a0b2",
+    "assets/data/archive_semantics_r9.json": "472d1eb38e244ebb7843ea4840d6f05baa997c184fd4b39afb6d53ca7afd1e8a",
+    "scripts/map_semantics_r14.gd": "573b4b2628e81be3eb4d3655bc59e1719c31e4dbb17250195150e8dbc1d79447",
+    "scripts/archive_gameplay_r8.gd": "3ed0d1ea44f9c2126532155f824afcb355234dde0dc9c306e6f63734089c9ab0",
+    "scripts/archive_semantics_r8.gd": "857bbf458575af9407d4f969eb9b158683088dc1c89199c9ea57c5b91a9526e5",
+    "scripts/archive_semantics_r9.gd": "a24e26762d5f3b4f03c498116e47d25099166f5ba837a4c1a86289208b0197b2"
+  },
+  "maps": [
+    {
+      "mapId": "range",
+      "sourceSha256": "7bee5a91411b095f44f4b69d8e20a2b2d0d26e28b57865e042c79463e960cee7",
+      "pads": 0,
+      "tilted": 0,
+      "scaled": 0
+    },
+    {
+      "mapId": "valley",
+      "sourceSha256": "52d05443eaf9ffe0f872ac46eba670da05e3a86c55d45e57aa980ce46ed029d5",
+      "pads": 0,
+      "tilted": 0,
+      "scaled": 0
+    },
+    {
+      "mapId": "cyber_bird",
+      "sourceSha256": "9a35ad5e52e1181613a11b56544a16e6da0002eeb81f65800054403894efc647",
+      "pads": 0,
+      "tilted": 0,
+      "scaled": 0
+    }
+  ],
+  "conversion": "Actual source rows only. Reflect local center/normal Z once, no campaign4800 offset. Preserve source order, radius and speed. Paintball has no native rows or legacy jump-pad material; no replacement pads invented.",
+  "r26": "Campaign r12 MAPS: rows after the first five come from each map's source-semantics.json jump list (importer rows, Z reflected once, radius/speed preserved) and from ~/ashfall/campaign/staging/MAPS/R26MapData.py geometry detection of down-scaled three-support launch frames (radius max(1.3*scale,0.6), speed aimed at walkable landing geometry including connected floors; model includes Flight 0.3s launch clearance, g=16.2 and belly terminal=25). The first five rows are unchanged."
+}

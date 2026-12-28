@@ -1,0 +1,193 @@
+{
+ "exposure": 1.0,
+ "sky": {
+  "mode": "panorama",
+  "zenith": [
+   0.02,
+   0.12,
+   0.16
+  ],
+  "horizon": [
+   0.8,
+   0.3,
+   0.44
+  ],
+  "nadir": [
+   0.11,
+   0.07,
+   0.19
+  ],
+  "sunGlow": 0.0,
+  "sunRadius": 0.9,
+  "clouds": 0.0,
+  "horizonHaze": 1.0,
+  "hazeColor": [
+   0.95,
+   0.7,
+   0.52
+  ],
+  "panorama": "ql_sky.jpg",
+  "energy": 1.0,
+  "yaw": 0.0
+ },
+ "sun": {
+  "azimuth": 250,
+  "elevation": 36,
+  "color": [
+   1.0,
+   0.851,
+   0.7686
+  ],
+  "intensity": 0.36,
+  "shadows": true,
+  "shadowStrength": 0.62
+ },
+ "ambient": {
+  "mode": "trilight",
+  "sky": [
+   0.8627,
+   0.8314,
+   0.9843
+  ],
+  "equator": [
+   0.8118,
+   0.7529,
+   0.8941
+  ],
+  "ground": [
+   0.7098,
+   0.5412,
+   0.6824
+  ],
+  "intensity": 1.0
+ },
+ "fog": {
+  "enabled": false,
+  "color": [
+   0.8,
+   0.3,
+   0.44
+  ],
+  "density": 0.0
+ },
+ "reflections": {
+  "intensity": 1.0,
+  "probe": [
+   5.0,
+   90.0,
+   -5.0
+  ]
+ },
+ "lights": [
+  {
+   "type": "point",
+   "position": [
+    -37.17157287525381,
+    21.2,
+    37.82842712474619
+   ],
+   "color": [
+    1.0,
+    0.6941,
+    0.3529
+   ],
+   "intensity": 1.5,
+   "range": 9.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -37.17157287525381,
+    21.2,
+    32.17157287525381
+   ],
+   "color": [
+    1.0,
+    0.6941,
+    0.3529
+   ],
+   "intensity": 1.5,
+   "range": 9.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -42.82842712474619,
+    21.2,
+    32.17157287525381
+   ],
+   "color": [
+    1.0,
+    0.6941,
+    0.3529
+   ],
+   "intensity": 1.5,
+   "range": 9.0
+  },
+  {
+   "type": "point",
+   "position": [
+    -42.82842712474619,
+    21.2,
+    37.82842712474619
+   ],
+   "color": [
+    1.0,
+    0.6941,
+    0.3529
+   ],
+   "intensity": 1.5,
+   "range": 9.0
+  },
+  {
+   "type": "point",
+   "position": [
+    5.0,
+    19.5,
+    -5.0
+   ],
+   "color": [
+    1.0,
+    0.3725,
+    0.6235
+   ],
+   "intensity": 60.0,
+   "range": 26.0
+  },
+  {
+   "type": "point",
+   "position": [
+    19.772750592476395,
+    2.95,
+    14.610315317311818
+   ],
+   "color": [
+    1.0,
+    0.8314,
+    0.6039
+   ],
+   "intensity": 0.3,
+   "range": 8.0
+  },
+  {
+   "type": "point",
+   "position": [
+    17.0,
+    6.55,
+    15.0
+   ],
+   "color": [
+    1.0,
+    0.8784,
+    0.9333
+   ],
+   "intensity": 0.3,
+   "range": 8.0
+  }
+ ],
+ "lightPool": {
+  "max": 6,
+  "distance": 60.0
+ },
+ "version": 1
+}

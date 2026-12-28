@@ -1,0 +1,31 @@
+{
+ "materials": [
+  {
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 1,
+   "roughness": 0.45,
+   "doubleSided": true,
+   "alphaMode": "OPAQUE",
+   "baseColor": "excalibur-0-baseColor.png",
+   "normal": "excalibur-0-normal.png",
+   "metallicMap": "excalibur-0-metallic.png",
+   "occlusion": "excalibur-0-occlusion.png",
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission": "excalibur-0-emission.png"
+  }
+ ],
+ "parts": [
+  "Body"
+ ],
+ "generator": "tools/speed-models/build_melee_and_grenades.py",
+ "description": "Heavy punk broadsword: double-edged war blade with central fuller, flared crossguard, ribbed leather and iron hilt, studded counter-pommel, weathered steel with crimson/volt stripe and etched geometric sigils."
+}
