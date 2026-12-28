@@ -1,0 +1,3846 @@
+{
+ "version": 1,
+ "source": "Asset-Pack-v2 studio/pieces LootItem_*.glb, fitted by tools/gunskins",
+ "profiles": [
+  {
+   "id": "mk18",
+   "pack": "AssaultMK18",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "mk18",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 6,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "boneyard",
+     "label": "BONEYARD",
+     "file": "mk18-boneyard.skinbin",
+     "albedo": "mk18-boneyard-albedo.png",
+     "surface": "mk18-boneyard-surface.png",
+     "astc": "mk18-boneyard.r26t",
+     "proxy": "mk18-boneyard-proxy.r26t",
+     "crc": [
+      3238363391,
+      2360651955
+     ]
+    },
+    {
+     "id": "riot",
+     "label": "RIOT",
+     "file": "mk18-riot.skinbin",
+     "albedo": "mk18-riot-albedo.png",
+     "surface": "mk18-riot-surface.png",
+     "astc": "mk18-riot.r26t",
+     "proxy": "mk18-riot-proxy.r26t",
+     "crc": [
+      1166939553,
+      1403771458
+     ]
+    },
+    {
+     "id": "roadkill",
+     "label": "ROADKILL",
+     "set": "monsters",
+     "file": "mk18-roadkill.skinbin",
+     "albedo": "mk18-roadkill-albedo.png",
+     "surface": "mk18-roadkill-surface.png",
+     "astc": "mk18-roadkill.r26t",
+     "proxy": "mk18-roadkill-proxy.r26t",
+     "crc": [
+      3706720875,
+      880909863
+     ]
+    }
+   ]
+  },
+  {
+   "id": "akm",
+   "pack": "AssaultAKM",
+   "file": "akm.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 29722,
+   "arts": [
+    {
+     "name": "akm",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "vigil",
+     "label": "VIGIL",
+     "file": "akm-vigil.skinbin",
+     "albedo": "akm-vigil-albedo.png",
+     "surface": "akm-vigil-surface.png",
+     "astc": "akm-vigil.r26t",
+     "proxy": "akm-vigil-proxy.r26t",
+     "crc": [
+      867997358,
+      142612358
+     ]
+    },
+    {
+     "id": "emberline",
+     "label": "EMBERLINE",
+     "albedo": "akm-emberline-albedo.png",
+     "surface": "akm-emberline-surface.png",
+     "astc": "akm-emberline.r26t",
+     "proxy": "akm-emberline-proxy.r26t",
+     "crc": [
+      2769570339,
+      3340536770
+     ]
+    },
+    {
+     "id": "plague",
+     "label": "PLAGUE DOCTOR",
+     "file": "akm-plague.skinbin",
+     "albedo": "akm-plague-albedo.png",
+     "surface": "akm-plague-surface.png",
+     "astc": "akm-plague.r26t",
+     "proxy": "akm-plague-proxy.r26t",
+     "crc": [
+      4225173317,
+      3830067874
+     ]
+    },
+    {
+     "id": "sunstroke",
+     "label": "SUNSTROKE",
+     "set": "monsters",
+     "file": "akm-sunstroke.skinbin",
+     "albedo": "akm-sunstroke-albedo.png",
+     "surface": "akm-sunstroke-surface.png",
+     "astc": "akm-sunstroke.r26t",
+     "proxy": "akm-sunstroke-proxy.r26t",
+     "crc": [
+      253678843,
+      3714514880
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spr",
+   "pack": "SniperMK12",
+   "file": "spr.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 22377,
+   "arts": [
+    {
+     "name": "spr",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 6,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "spr-scope",
+     "parts": [
+      {
+       "index": 0,
+       "part": "ScopeMount",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "ScopeMount",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "ScopeHousing",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "ScopeHousing",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "ScopeHousing",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "ScopeDarkInterior",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 6,
+       "part": "FrontObjectiveGlass",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 7,
+       "part": "RearOcularGlass",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "swarm",
+     "label": "SWARM",
+     "file": "spr-swarm.skinbin",
+     "albedo": "spr-swarm-albedo.png",
+     "surface": "spr-swarm-surface.png",
+     "astc": "spr-swarm.r26t",
+     "proxy": "spr-swarm-proxy.r26t",
+     "crc": [
+      2977349784,
+      2565108717
+     ]
+    },
+    {
+     "id": "surveyor",
+     "label": "BRIAR",
+     "albedo": "spr-surveyor-albedo.png",
+     "surface": "spr-surveyor-surface.png",
+     "astc": "spr-surveyor.r26t",
+     "proxy": "spr-surveyor-proxy.r26t",
+     "crc": [
+      3257465896,
+      1911024134
+     ]
+    },
+    {
+     "id": "plague",
+     "label": "PLAGUE DOCTOR",
+     "file": "spr-plague.skinbin",
+     "albedo": "spr-plague-albedo.png",
+     "surface": "spr-plague-surface.png",
+     "astc": "spr-plague.r26t",
+     "proxy": "spr-plague-proxy.r26t",
+     "crc": [
+      3687583953,
+      859904735
+     ]
+    },
+    {
+     "id": "stormcrow",
+     "label": "STORM CROW",
+     "set": "monsters",
+     "file": "spr-stormcrow.skinbin",
+     "albedo": "spr-stormcrow-albedo.png",
+     "surface": "spr-stormcrow-surface.png",
+     "astc": "spr-stormcrow.r26t",
+     "proxy": "spr-stormcrow-proxy.r26t",
+     "crc": [
+      2518505124,
+      1537546871
+     ]
+    }
+   ]
+  },
+  {
+   "id": "magnum",
+   "pack": "Pistol357",
+   "file": "magnum.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 25220,
+   "arts": [
+    {
+     "name": "magnum",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "magnum-cylinder",
+     "parts": [
+      {
+       "index": 0,
+       "part": "DrumBody",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "DrumRecesses",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "LiveRound0",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "LiveRound0.Primer",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "DrumFlutes",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "LiveRound1",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 6,
+       "part": "LiveRound1.Primer",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 7,
+       "part": "LiveRound2",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 8,
+       "part": "LiveRound2.Primer",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 9,
+       "part": "LiveRound3",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 10,
+       "part": "LiveRound3.Primer",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 11,
+       "part": "LiveRound4",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 12,
+       "part": "LiveRound4.Primer",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 13,
+       "part": "LiveRound5",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 14,
+       "part": "LiveRound5.Primer",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 15,
+       "part": "LiveRound6",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 16,
+       "part": "LiveRound6.Primer",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 17,
+       "part": "DrumRims",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "swings": [
+    {
+     "art": "magnum-cylinder",
+     "point": [
+      0.0,
+      -0.0075,
+      0.0
+     ],
+     "axis": [
+      0.0,
+      0.0,
+      1.0
+     ],
+     "along": [
+      -1.0,
+      0.0,
+      0.0
+     ],
+     "angle": 89.0,
+     "travel": 0.1
+    }
+   ],
+   "skins": [
+    {
+     "id": "gallows",
+     "label": "GALLOWS",
+     "file": "magnum-gallows.skinbin",
+     "albedo": "magnum-gallows-albedo.png",
+     "surface": "magnum-gallows-surface.png",
+     "astc": "magnum-gallows.r26t",
+     "proxy": "magnum-gallows-proxy.r26t",
+     "crc": [
+      4189152698,
+      3289363943
+     ]
+    },
+    {
+     "id": "vesper",
+     "label": "VESPER",
+     "albedo": "magnum-vesper-albedo.png",
+     "surface": "magnum-vesper-surface.png",
+     "astc": "magnum-vesper.r26t",
+     "proxy": "magnum-vesper-proxy.r26t",
+     "crc": [
+      3151611311,
+      2769164124
+     ]
+    },
+    {
+     "id": "plague",
+     "label": "PLAGUE DOCTOR",
+     "file": "magnum-plague.skinbin",
+     "albedo": "magnum-plague-albedo.png",
+     "surface": "magnum-plague-surface.png",
+     "astc": "magnum-plague.r26t",
+     "proxy": "magnum-plague-proxy.r26t",
+     "crc": [
+      3837952023,
+      3369345518
+     ]
+    },
+    {
+     "id": "snakeoil",
+     "label": "SNAKE OIL",
+     "set": "monsters",
+     "file": "magnum-snakeoil.skinbin",
+     "albedo": "magnum-snakeoil-albedo.png",
+     "surface": "magnum-snakeoil-surface.png",
+     "astc": "magnum-snakeoil.r26t",
+     "proxy": "magnum-snakeoil-proxy.r26t",
+     "crc": [
+      1331279642,
+      4040724706
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cx4",
+   "pack": "AssaultCX4",
+   "file": "cx4.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 29948,
+   "arts": [
+    {
+     "name": "cx4",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "SourceBarrelExtension",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "howl",
+     "label": "HOWL",
+     "file": "cx4-howl.skinbin",
+     "albedo": "cx4-howl-albedo.png",
+     "surface": "cx4-howl-surface.png",
+     "astc": "cx4-howl.r26t",
+     "proxy": "cx4-howl-proxy.r26t",
+     "crc": [
+      1401801675,
+      2646991283
+     ]
+    },
+    {
+     "id": "pelagic",
+     "label": "PELAGIC",
+     "albedo": "cx4-pelagic-albedo.png",
+     "surface": "cx4-pelagic-surface.png",
+     "astc": "cx4-pelagic.r26t",
+     "proxy": "cx4-pelagic-proxy.r26t",
+     "crc": [
+      2439402314,
+      2857334767
+     ]
+    },
+    {
+     "id": "alleycat",
+     "label": "ALLEY CAT",
+     "set": "monsters",
+     "file": "cx4-alleycat.skinbin",
+     "albedo": "cx4-alleycat-albedo.png",
+     "surface": "cx4-alleycat-surface.png",
+     "astc": "cx4-alleycat.r26t",
+     "proxy": "cx4-alleycat-proxy.r26t",
+     "crc": [
+      560006101,
+      4239195977
+     ]
+    }
+   ]
+  },
+  {
+   "id": "px4",
+   "pack": "PistolPx4",
+   "file": "px4.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 29697,
+   "arts": [
+    {
+     "name": "px4",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Slide",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "witchmoth",
+     "label": "WITCHMOTH",
+     "file": "px4-witchmoth.skinbin",
+     "albedo": "px4-witchmoth-albedo.png",
+     "surface": "px4-witchmoth-surface.png",
+     "astc": "px4-witchmoth.r26t",
+     "proxy": "px4-witchmoth-proxy.r26t",
+     "crc": [
+      4277282579,
+      52700622
+     ]
+    },
+    {
+     "id": "squall",
+     "label": "SQUALL",
+     "albedo": "px4-squall-albedo.png",
+     "surface": "px4-squall-surface.png",
+     "astc": "px4-squall.r26t",
+     "proxy": "px4-squall-proxy.r26t",
+     "crc": [
+      742459000,
+      1973213192
+     ]
+    },
+    {
+     "id": "toadstool",
+     "label": "TOADSTOOL",
+     "set": "monsters",
+     "file": "px4-toadstool.skinbin",
+     "albedo": "px4-toadstool-albedo.png",
+     "surface": "px4-toadstool-surface.png",
+     "astc": "px4-toadstool.r26t",
+     "proxy": "px4-toadstool-proxy.r26t",
+     "crc": [
+      2042847724,
+      4050936039
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m1014",
+   "pack": "ShotgunM1014",
+   "file": "m1014.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 28812,
+   "arts": [
+    {
+     "name": "m1014",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body.0",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body.1",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body.2",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Body.3",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Body.4",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "Body.5",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 6,
+       "part": "Body.6",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "m1014-bolt",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Bolt.0",
+       "offset": [
+        0.06,
+        0.045,
+        0.1
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "undertow",
+     "label": "UNDERTOW",
+     "file": "m1014-undertow.skinbin",
+     "albedo": "m1014-undertow-albedo.png",
+     "surface": "m1014-undertow-surface.png",
+     "astc": "m1014-undertow.r26t",
+     "proxy": "m1014-undertow-proxy.r26t",
+     "crc": [
+      550937097,
+      1172951998
+     ]
+    },
+    {
+     "id": "cinder",
+     "label": "CINDER",
+     "albedo": "m1014-cinder-albedo.png",
+     "surface": "m1014-cinder-surface.png",
+     "astc": "m1014-cinder.r26t",
+     "proxy": "m1014-cinder-proxy.r26t",
+     "crc": [
+      2851016000,
+      4206180183
+     ]
+    },
+    {
+     "id": "plague",
+     "label": "PLAGUE DOCTOR",
+     "file": "m1014-plague.skinbin",
+     "albedo": "m1014-plague-albedo.png",
+     "surface": "m1014-plague-surface.png",
+     "astc": "m1014-plague.r26t",
+     "proxy": "m1014-plague-proxy.r26t",
+     "crc": [
+      3318032688,
+      1062348035
+     ]
+    },
+    {
+     "id": "gator",
+     "label": "GATOR",
+     "set": "monsters",
+     "file": "m1014-gator.skinbin",
+     "albedo": "m1014-gator-albedo.png",
+     "surface": "m1014-gator-surface.png",
+     "astc": "m1014-gator.r26t",
+     "proxy": "m1014-gator-proxy.r26t",
+     "crc": [
+      181601438,
+      2013834787
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ump",
+   "pack": "SMGUMP",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "ump",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "SourceChargingSlot",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "SourceCarrier",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "carrion",
+     "label": "CARRION",
+     "file": "ump-carrion.skinbin",
+     "albedo": "ump-carrion-albedo.png",
+     "surface": "ump-carrion-surface.png",
+     "astc": "ump-carrion.r26t",
+     "proxy": "ump-carrion-proxy.r26t",
+     "crc": [
+      3850433715,
+      571414284
+     ]
+    },
+    {
+     "id": "anarchy",
+     "label": "ANARCHY",
+     "file": "ump-anarchy.skinbin",
+     "albedo": "ump-anarchy-albedo.png",
+     "surface": "ump-anarchy-surface.png",
+     "astc": "ump-anarchy.r26t",
+     "proxy": "ump-anarchy-proxy.r26t",
+     "crc": [
+      2336903243,
+      632224441
+     ]
+    },
+    {
+     "id": "ump-olympian",
+     "label": "OLYMPIAN",
+     "file": "ump-olympian.skinbin",
+     "albedo": "ump-ump-olympian-albedo.png",
+     "surface": "ump-ump-olympian-surface.png",
+     "astc": "ump-ump-olympian.r26t",
+     "proxy": "ump-ump-olympian-proxy.r26t",
+     "crc": [
+      4025263012,
+      1409405064
+     ]
+    },
+    {
+     "id": "bruiser",
+     "label": "BRUISER",
+     "set": "monsters",
+     "file": "ump-bruiser.skinbin",
+     "albedo": "ump-bruiser-albedo.png",
+     "surface": "ump-bruiser-surface.png",
+     "astc": "ump-bruiser.r26t",
+     "proxy": "ump-bruiser-proxy.r26t",
+     "crc": [
+      3975105677,
+      49817042
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p90",
+   "pack": "SMGP90",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "p90",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "spore",
+     "label": "SPORE",
+     "file": "p90-spore.skinbin",
+     "albedo": "p90-spore-albedo.png",
+     "surface": "p90-spore-surface.png",
+     "astc": "p90-spore.r26t",
+     "proxy": "p90-spore-proxy.r26t",
+     "crc": [
+      3539557425,
+      2404245352
+     ]
+    },
+    {
+     "id": "plague",
+     "label": "PLAGUE DOCTOR",
+     "file": "p90-plague.skinbin",
+     "albedo": "p90-plague-albedo.png",
+     "surface": "p90-plague-surface.png",
+     "astc": "p90-plague.r26t",
+     "proxy": "p90-plague-proxy.r26t",
+     "crc": [
+      3301194781,
+      772942841
+     ]
+    },
+    {
+     "id": "jelly",
+     "label": "JELLY",
+     "set": "monsters",
+     "file": "p90-jelly.skinbin",
+     "albedo": "p90-jelly-albedo.png",
+     "surface": "p90-jelly-surface.png",
+     "astc": "p90-jelly.r26t",
+     "proxy": "p90-jelly-proxy.r26t",
+     "crc": [
+      3764064449,
+      2971832943
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mp5",
+   "pack": "SMGMP5",
+   "file": "mp5.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 21590,
+   "arts": [
+    {
+     "name": "mp5",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 6,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "banshee",
+     "label": "BANSHEE",
+     "file": "mp5-banshee.skinbin",
+     "albedo": "mp5-banshee-albedo.png",
+     "surface": "mp5-banshee-surface.png",
+     "astc": "mp5-banshee.r26t",
+     "proxy": "mp5-banshee-proxy.r26t",
+     "crc": [
+      396064480,
+      3075456084
+     ]
+    },
+    {
+     "id": "static",
+     "label": "STATIC",
+     "file": "mp5-static.skinbin",
+     "albedo": "mp5-static-albedo.png",
+     "surface": "mp5-static-surface.png",
+     "astc": "mp5-static.r26t",
+     "proxy": "mp5-static-proxy.r26t",
+     "crc": [
+      3728679811,
+      2123081232
+     ]
+    },
+    {
+     "id": "caldera",
+     "label": "CALDERA",
+     "albedo": "mp5-caldera-albedo.png",
+     "surface": "mp5-caldera-surface.png",
+     "astc": "mp5-caldera.r26t",
+     "proxy": "mp5-caldera-proxy.r26t",
+     "crc": [
+      857315300,
+      1117153578
+     ]
+    },
+    {
+     "id": "bloodmoon",
+     "label": "BLOODMOON",
+     "set": "monsters",
+     "file": "mp5-bloodmoon.skinbin",
+     "albedo": "mp5-bloodmoon-albedo.png",
+     "surface": "mp5-bloodmoon-surface.png",
+     "astc": "mp5-bloodmoon.r26t",
+     "proxy": "mp5-bloodmoon-proxy.r26t",
+     "crc": [
+      1051541055,
+      936359829
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mp9",
+   "pack": "SMGMP9",
+   "file": "mp9.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 23958,
+   "arts": [
+    {
+     "name": "mp9",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "SourceRetainedSuppressor",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "widow",
+     "label": "WIDOW",
+     "file": "mp9-widow.skinbin",
+     "albedo": "mp9-widow-albedo.png",
+     "surface": "mp9-widow-surface.png",
+     "astc": "mp9-widow.r26t",
+     "proxy": "mp9-widow-proxy.r26t",
+     "crc": [
+      3721131510,
+      2170842585
+     ]
+    },
+    {
+     "id": "volt",
+     "label": "VOLT",
+     "file": "mp9-volt.skinbin",
+     "albedo": "mp9-volt-albedo.png",
+     "surface": "mp9-volt-surface.png",
+     "astc": "mp9-volt.r26t",
+     "proxy": "mp9-volt-proxy.r26t",
+     "crc": [
+      2886930732,
+      4288359445
+     ]
+    },
+    {
+     "id": "breakwater",
+     "label": "BREAKWATER",
+     "albedo": "mp9-breakwater-albedo.png",
+     "surface": "mp9-breakwater-surface.png",
+     "astc": "mp9-breakwater.r26t",
+     "proxy": "mp9-breakwater-proxy.r26t",
+     "crc": [
+      2161285415,
+      2649964452
+     ]
+    },
+    {
+     "id": "hornet",
+     "label": "HORNET",
+     "set": "monsters",
+     "file": "mp9-hornet.skinbin",
+     "albedo": "mp9-hornet-albedo.png",
+     "surface": "mp9-hornet-surface.png",
+     "astc": "mp9-hornet.r26t",
+     "proxy": "mp9-hornet-proxy.r26t",
+     "crc": [
+      256384709,
+      961073396
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1911",
+   "pack": "Pistol1911",
+   "file": "1911.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 28549,
+   "arts": [
+    {
+     "name": "1911",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Slide",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "shatterglass",
+     "label": "SHATTERGLASS",
+     "file": "1911-shatterglass.skinbin",
+     "albedo": "1911-shatterglass-albedo.png",
+     "surface": "1911-shatterglass-surface.png",
+     "astc": "1911-shatterglass.r26t",
+     "proxy": "1911-shatterglass-proxy.r26t",
+     "crc": [
+      1232401930,
+      1153088213
+     ]
+    },
+    {
+     "id": "gilded",
+     "label": "GILDED",
+     "albedo": "1911-gilded-albedo.png",
+     "surface": "1911-gilded-surface.png",
+     "astc": "1911-gilded.r26t",
+     "proxy": "1911-gilded-proxy.r26t",
+     "crc": [
+      1158643724,
+      343705611
+     ]
+    },
+    {
+     "id": "luckydevil",
+     "label": "LUCKY DEVIL",
+     "set": "monsters",
+     "file": "1911-luckydevil.skinbin",
+     "albedo": "1911-luckydevil-albedo.png",
+     "surface": "1911-luckydevil-surface.png",
+     "astc": "1911-luckydevil.r26t",
+     "proxy": "1911-luckydevil-proxy.r26t",
+     "crc": [
+      3191423109,
+      1122510549
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tec9",
+   "pack": "PistolTec9",
+   "file": "tec9.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 29504,
+   "arts": [
+    {
+     "name": "tec9",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "ratking",
+     "label": "RATKING",
+     "file": "tec9-ratking.skinbin",
+     "albedo": "tec9-ratking-albedo.png",
+     "surface": "tec9-ratking-surface.png",
+     "astc": "tec9-ratking.r26t",
+     "proxy": "tec9-ratking-proxy.r26t",
+     "crc": [
+      2170976500,
+      3949238724
+     ]
+    },
+    {
+     "id": "cinder",
+     "label": "CINDER",
+     "albedo": "tec9-cinder-albedo.png",
+     "surface": "tec9-cinder-surface.png",
+     "astc": "tec9-cinder.r26t",
+     "proxy": "tec9-cinder-proxy.r26t",
+     "crc": [
+      1051711082,
+      547003266
+     ]
+    },
+    {
+     "id": "slobber",
+     "label": "SLOBBER",
+     "set": "monsters",
+     "file": "tec9-slobber.skinbin",
+     "albedo": "tec9-slobber-albedo.png",
+     "surface": "tec9-slobber-surface.png",
+     "astc": "tec9-slobber.r26t",
+     "proxy": "tec9-slobber-proxy.r26t",
+     "crc": [
+      3026887958,
+      3166452652
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rfb",
+   "pack": "AssaultRFB",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "rfb",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "lamprey",
+     "label": "LAMPREY",
+     "file": "rfb-lamprey.skinbin",
+     "albedo": "rfb-lamprey-albedo.png",
+     "surface": "rfb-lamprey-surface.png",
+     "astc": "rfb-lamprey.r26t",
+     "proxy": "rfb-lamprey-proxy.r26t",
+     "crc": [
+      2334261531,
+      899929449
+     ]
+    },
+    {
+     "id": "phantom",
+     "label": "PHANTOM",
+     "file": "rfb-phantom.skinbin",
+     "albedo": "rfb-phantom-albedo.png",
+     "surface": "rfb-phantom-surface.png",
+     "astc": "rfb-phantom.r26t",
+     "proxy": "rfb-phantom-proxy.r26t",
+     "crc": [
+      756145181,
+      4124845280
+     ]
+    },
+    {
+     "id": "mantis",
+     "label": "MANTIS",
+     "set": "monsters",
+     "file": "rfb-mantis.skinbin",
+     "albedo": "rfb-mantis-albedo.png",
+     "surface": "rfb-mantis-surface.png",
+     "astc": "rfb-mantis.r26t",
+     "proxy": "rfb-mantis-proxy.r26t",
+     "crc": [
+      2293312240,
+      899435516
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fal",
+   "pack": "AssaultFAL",
+   "file": "fal.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 18758,
+   "arts": [
+    {
+     "name": "fal",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "wicker",
+     "label": "WICKER",
+     "file": "fal-wicker.skinbin",
+     "albedo": "fal-wicker-albedo.png",
+     "surface": "fal-wicker-surface.png",
+     "astc": "fal-wicker.r26t",
+     "proxy": "fal-wicker-proxy.r26t",
+     "crc": [
+      630019129,
+      3577270511
+     ]
+    },
+    {
+     "id": "meridian",
+     "label": "MERIDIAN",
+     "albedo": "fal-meridian-albedo.png",
+     "surface": "fal-meridian-surface.png",
+     "astc": "fal-meridian.r26t",
+     "proxy": "fal-meridian-proxy.r26t",
+     "crc": [
+      3689886619,
+      3623686881
+     ]
+    },
+    {
+     "id": "blackram",
+     "label": "BLACK RAM",
+     "set": "monsters",
+     "file": "fal-blackram.skinbin",
+     "albedo": "fal-blackram-albedo.png",
+     "surface": "fal-blackram-surface.png",
+     "astc": "fal-blackram.r26t",
+     "proxy": "fal-blackram-proxy.r26t",
+     "crc": [
+      2882391673,
+      2059138689
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s85",
+   "pack": "SniperSako85",
+   "file": "s85.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 24950,
+   "arts": [
+    {
+     "name": "s85",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 6,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 7,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 8,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 9,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 10,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 11,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 12,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 13,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 14,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 15,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "marshlight",
+     "label": "MARSHLIGHT",
+     "file": "s85-marshlight.skinbin",
+     "albedo": "s85-marshlight-albedo.png",
+     "surface": "s85-marshlight-surface.png",
+     "astc": "s85-marshlight.r26t",
+     "proxy": "s85-marshlight-proxy.r26t",
+     "crc": [
+      1550343601,
+      3500925608
+     ]
+    },
+    {
+     "id": "luthier",
+     "label": "HEARTWOOD",
+     "albedo": "s85-luthier-albedo.png",
+     "surface": "s85-luthier-surface.png",
+     "astc": "s85-luthier.r26t",
+     "proxy": "s85-luthier-proxy.r26t",
+     "crc": [
+      2163386039,
+      1201611385
+     ]
+    },
+    {
+     "id": "mothership",
+     "label": "MOTHERSHIP",
+     "set": "monsters",
+     "file": "s85-mothership.skinbin",
+     "albedo": "s85-mothership-albedo.png",
+     "surface": "s85-mothership-surface.png",
+     "astc": "s85-mothership.r26t",
+     "proxy": "s85-mothership-proxy.r26t",
+     "crc": [
+      1698365266,
+      4242860463
+     ]
+    }
+   ]
+  },
+  {
+   "id": "smaw",
+   "pack": "RocketLauncherSMAW",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "smaw",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "hellmouth",
+     "label": "HELLMOUTH",
+     "file": "smaw-hellmouth.skinbin",
+     "albedo": "smaw-hellmouth-albedo.png",
+     "surface": "smaw-hellmouth-surface.png",
+     "astc": "smaw-hellmouth.r26t",
+     "proxy": "smaw-hellmouth-proxy.r26t",
+     "crc": [
+      3209249805,
+      3213305961
+     ]
+    },
+    {
+     "id": "plague",
+     "label": "PLAGUE DOCTOR",
+     "file": "smaw-plague.skinbin",
+     "albedo": "smaw-plague-albedo.png",
+     "surface": "smaw-plague-surface.png",
+     "astc": "smaw-plague.r26t",
+     "proxy": "smaw-plague-proxy.r26t",
+     "crc": [
+      2575197190,
+      2074690865
+     ]
+    },
+    {
+     "id": "kraken",
+     "label": "KRAKEN",
+     "set": "monsters",
+     "file": "smaw-kraken.skinbin",
+     "albedo": "smaw-kraken-albedo.png",
+     "surface": "smaw-kraken-surface.png",
+     "astc": "smaw-kraken.r26t",
+     "proxy": "smaw-kraken-proxy.r26t",
+     "crc": [
+      3880252644,
+      3290881680
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dt11",
+   "pack": "ShotgunDT11",
+   "file": "dt11.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 25502,
+   "arts": [
+    {
+     "name": "dt11",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 6,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 7,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "dt11-barrels",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Barrels",
+       "offset": [
+        0.0,
+        -0.135,
+        0.13
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Barrels",
+       "offset": [
+        0.0,
+        -0.135,
+        0.13
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Barrels",
+       "offset": [
+        0.0,
+        -0.135,
+        0.13
+       ]
+      }
+     ],
+     "pivot": [
+      0.0,
+      0.13525,
+      0.002
+     ]
+    },
+    {
+     "name": "dt11-chambers",
+     "parts": [
+      {
+       "index": 0,
+       "part": "OpenChamberMouth0",
+       "offset": [
+        0.0,
+        -0.135,
+        0.13
+       ]
+      },
+      {
+       "index": 1,
+       "part": "LiveShellCap0",
+       "offset": [
+        0.0,
+        -0.135,
+        0.13
+       ]
+      },
+      {
+       "index": 2,
+       "part": "SpentShellCap0",
+       "offset": [
+        0.0,
+        -0.135,
+        0.13
+       ]
+      },
+      {
+       "index": 3,
+       "part": "OpenChamberMouth1",
+       "offset": [
+        0.0,
+        -0.135,
+        0.13
+       ]
+      },
+      {
+       "index": 4,
+       "part": "LiveShellCap1",
+       "offset": [
+        0.0,
+        -0.135,
+        0.13
+       ]
+      },
+      {
+       "index": 5,
+       "part": "SpentShellCap1",
+       "offset": [
+        0.0,
+        -0.135,
+        0.13
+       ]
+      }
+     ],
+     "pivot": [
+      0.0,
+      0.13525,
+      0.002
+     ]
+    }
+   ],
+   "turns": [
+    {
+     "art": "dt11-pair",
+     "euler": [
+      0.0,
+      90.0,
+      0.0
+     ]
+    }
+   ],
+   "skins": [
+    {
+     "id": "heirloom",
+     "label": "HEIRLOOM",
+     "albedo": "dt11-heirloom-albedo.png",
+     "surface": "dt11-heirloom-surface.png",
+     "astc": "dt11-heirloom.r26t",
+     "proxy": "dt11-heirloom-proxy.r26t",
+     "crc": [
+      887437856,
+      1677062719
+     ]
+    },
+    {
+     "id": "hemlock",
+     "label": "HEMLOCK",
+     "albedo": "dt11-hemlock-albedo.png",
+     "surface": "dt11-hemlock-surface.png",
+     "astc": "dt11-hemlock.r26t",
+     "proxy": "dt11-hemlock-proxy.r26t",
+     "crc": [
+      3321873228,
+      3925948019
+     ]
+    },
+    {
+     "id": "cockatrice",
+     "label": "COCKATRICE",
+     "set": "monsters",
+     "file": "dt11-cockatrice.skinbin",
+     "albedo": "dt11-cockatrice-albedo.png",
+     "surface": "dt11-cockatrice-surface.png",
+     "astc": "dt11-cockatrice.r26t",
+     "proxy": "dt11-cockatrice-proxy.r26t",
+     "crc": [
+      1528513720,
+      1296612899
+     ]
+    }
+   ]
+  },
+  {
+   "id": "awp",
+   "pack": "SniperAWP",
+   "file": "awp.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 28646,
+   "arts": [
+    {
+     "name": "awp",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    },
+    {
+     "name": "awp-chamber",
+     "parts": [
+      {
+       "index": 0,
+       "part": "SourceRetainedBrassChamber",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "strix",
+     "label": "STRIX",
+     "file": "awp-strix.skinbin",
+     "albedo": "awp-strix-albedo.png",
+     "surface": "awp-strix-surface.png",
+     "astc": "awp-strix.r26t",
+     "proxy": "awp-strix-proxy.r26t",
+     "crc": [
+      4253278250,
+      4253903390
+     ]
+    },
+    {
+     "id": "isobar",
+     "label": "ISOBAR",
+     "albedo": "awp-isobar-albedo.png",
+     "surface": "awp-isobar-surface.png",
+     "astc": "awp-isobar.r26t",
+     "proxy": "awp-isobar-proxy.r26t",
+     "crc": [
+      2535212462,
+      160632044
+     ]
+    },
+    {
+     "id": "coldsnap",
+     "label": "COLD SNAP",
+     "set": "monsters",
+     "file": "awp-coldsnap.skinbin",
+     "albedo": "awp-coldsnap-albedo.png",
+     "surface": "awp-coldsnap-surface.png",
+     "astc": "awp-coldsnap.r26t",
+     "proxy": "awp-coldsnap-proxy.r26t",
+     "crc": [
+      2629435257,
+      2767715600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m60",
+   "pack": "AssaultM60",
+   "file": "m60.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 19290,
+   "arts": [
+    {
+     "name": "m60-main",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 6,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 7,
+       "part": "Cover",
+       "offset": [
+        0.0015411414,
+        0.0199894716,
+        0.07853131694
+       ]
+      },
+      {
+       "index": 8,
+       "part": "Cover",
+       "offset": [
+        0.0015411414,
+        0.0199894716,
+        0.07853131694
+       ]
+      },
+      {
+       "index": 9,
+       "part": "Cover",
+       "offset": [
+        0.0015411414,
+        0.0199894716,
+        0.07853131694
+       ]
+      },
+      {
+       "index": 10,
+       "part": "Bolt",
+       "offset": [
+        0.0448353235,
+        0.00426057515,
+        0.09120431243
+       ]
+      }
+     ]
+    },
+    {
+     "name": "m60-donor",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Magazine",
+       "offset": [
+        -0.04931006848,
+        0.01512533089,
+        0.04920581269
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        -0.04931006848,
+        0.01512533089,
+        0.04920581269
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Magazine",
+       "offset": [
+        -0.04931006848,
+        0.01512533089,
+        0.04920581269
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        -0.04931006848,
+        0.01512533089,
+        0.04920581269
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Magazine",
+       "offset": [
+        -0.04931006848,
+        0.01512533089,
+        0.04920581269
+       ]
+      },
+      {
+       "index": 5,
+       "part": "Magazine",
+       "offset": [
+        -0.04931006848,
+        0.01512533089,
+        0.04920581269
+       ]
+      },
+      {
+       "index": 6,
+       "part": "Magazine",
+       "offset": [
+        -0.04931006848,
+        0.01512533089,
+        0.04920581269
+       ]
+      },
+      {
+       "index": 7,
+       "part": "Belt",
+       "offset": [
+        0.0762,
+        0.0254,
+        -0.01905
+       ]
+      },
+      {
+       "index": 8,
+       "part": "Belt",
+       "offset": [
+        0.0762,
+        0.0254,
+        -0.01905
+       ]
+      },
+      {
+       "index": 9,
+       "part": "Belt",
+       "offset": [
+        0.0762,
+        0.0254,
+        -0.01905
+       ]
+      },
+      {
+       "index": 10,
+       "part": "Belt",
+       "offset": [
+        0.0762,
+        0.0254,
+        -0.01905
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "deadfair",
+     "label": "DEADFAIR",
+     "file": "m60-deadfair.skinbin",
+     "albedo": "m60-deadfair-albedo.png",
+     "surface": "m60-deadfair-surface.png",
+     "astc": "m60-deadfair.r26t",
+     "proxy": "m60-deadfair-proxy.r26t",
+     "crc": [
+      3481377198,
+      3537885463
+     ]
+    },
+    {
+     "id": "timberline",
+     "label": "TIMBERLINE",
+     "albedo": "m60-timberline-albedo.png",
+     "surface": "m60-timberline-surface.png",
+     "astc": "m60-timberline.r26t",
+     "proxy": "m60-timberline-proxy.r26t",
+     "crc": [
+      137564327,
+      3396593435
+     ]
+    },
+    {
+     "id": "mammoth",
+     "label": "MAMMOTH",
+     "set": "monsters",
+     "file": "m60-mammoth.skinbin",
+     "albedo": "m60-mammoth-albedo.png",
+     "surface": "m60-mammoth-surface.png",
+     "astc": "m60-mammoth.r26t",
+     "proxy": "m60-mammoth-proxy.r26t",
+     "crc": [
+      3532981726,
+      4140872325
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uzis",
+   "pack": "SMGUzi",
+   "file": "uzis.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 25662,
+   "arts": [
+    {
+     "name": "dual-uzis",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "cottonmouth",
+     "label": "COTTONMOUTH",
+     "file": "uzis-cottonmouth.skinbin",
+     "albedo": "uzis-cottonmouth-albedo.png",
+     "surface": "uzis-cottonmouth-surface.png",
+     "astc": "uzis-cottonmouth.r26t",
+     "proxy": "uzis-cottonmouth-proxy.r26t",
+     "crc": [
+      1810215152,
+      1115090225
+     ]
+    },
+    {
+     "id": "saltline",
+     "label": "SALTLINE",
+     "albedo": "uzis-saltline-albedo.png",
+     "surface": "uzis-saltline-surface.png",
+     "astc": "uzis-saltline.r26t",
+     "proxy": "uzis-saltline-proxy.r26t",
+     "crc": [
+      1510311515,
+      3503441911
+     ]
+    },
+    {
+     "id": "twoimps",
+     "label": "TWO IMPS",
+     "set": "monsters",
+     "file": "uzis-twoimps.skinbin",
+     "albedo": "uzis-twoimps-albedo.png",
+     "surface": "uzis-twoimps-surface.png",
+     "astc": "uzis-twoimps.r26t",
+     "proxy": "uzis-twoimps-proxy.r26t",
+     "crc": [
+      2363942491,
+      1745610570
+     ]
+    }
+   ]
+  },
+  {
+   "id": "matadors",
+   "pack": "ShotgunMatador",
+   "file": "matadors.skinbin",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "triangles": 20260,
+   "arts": [
+    {
+     "name": "dual-matadors",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "dollhouse",
+     "label": "DOLLHOUSE",
+     "file": "matadors-dollhouse.skinbin",
+     "albedo": "matadors-dollhouse-albedo.png",
+     "surface": "matadors-dollhouse-surface.png",
+     "astc": "matadors-dollhouse.r26t",
+     "proxy": "matadors-dollhouse-proxy.r26t",
+     "crc": [
+      1136424420,
+      321539347
+     ]
+    },
+    {
+     "id": "ruedo",
+     "label": "RUEDO",
+     "albedo": "matadors-ruedo-albedo.png",
+     "surface": "matadors-ruedo-surface.png",
+     "astc": "matadors-ruedo.r26t",
+     "proxy": "matadors-ruedo-proxy.r26t",
+     "crc": [
+      3077027679,
+      2588056289
+     ]
+    },
+    {
+     "id": "chupacabra",
+     "label": "CHUPACABRA",
+     "set": "monsters",
+     "file": "matadors-chupacabra.skinbin",
+     "albedo": "matadors-chupacabra-albedo.png",
+     "surface": "matadors-chupacabra-surface.png",
+     "astc": "matadors-chupacabra.r26t",
+     "proxy": "matadors-chupacabra-proxy.r26t",
+     "crc": [
+      2123358058,
+      278970679
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pump12",
+   "pack": "ShotgunPump12",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "pump12",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "pallbearer",
+     "label": "PALLBEARER",
+     "file": "pump12-pallbearer.skinbin",
+     "albedo": "pump12-pallbearer-albedo.png",
+     "surface": "pump12-pallbearer-surface.png",
+     "astc": "pump12-pallbearer.r26t",
+     "proxy": "pump12-pallbearer-proxy.r26t",
+     "crc": [
+      3924735160,
+      1158352335
+     ]
+    },
+    {
+     "id": "bouncer",
+     "label": "BOUNCER",
+     "set": "monsters",
+     "file": "pump12-bouncer.skinbin",
+     "albedo": "pump12-bouncer-albedo.png",
+     "surface": "pump12-bouncer-surface.png",
+     "astc": "pump12-bouncer.r26t",
+     "proxy": "pump12-bouncer-proxy.r26t",
+     "crc": [
+      4189820474,
+      3688501055
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hand50",
+   "pack": "PistolHand50",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "hand50",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Slide",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "headstone",
+     "label": "HEADSTONE",
+     "file": "hand50-headstone.skinbin",
+     "albedo": "hand50-headstone-albedo.png",
+     "surface": "hand50-headstone-surface.png",
+     "astc": "hand50-headstone.r26t",
+     "proxy": "hand50-headstone-proxy.r26t",
+     "crc": [
+      3667774806,
+      282738785
+     ]
+    },
+    {
+     "id": "rhino",
+     "label": "RHINO",
+     "set": "monsters",
+     "file": "hand50-rhino.skinbin",
+     "albedo": "hand50-rhino-albedo.png",
+     "surface": "hand50-rhino-surface.png",
+     "astc": "hand50-rhino.r26t",
+     "proxy": "hand50-rhino-proxy.r26t",
+     "crc": [
+      184540576,
+      104542375
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drum45",
+   "pack": "SMGDrum45",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "drum45",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "bonesaw",
+     "label": "BONESAW",
+     "file": "drum45-bonesaw.skinbin",
+     "albedo": "drum45-bonesaw-albedo.png",
+     "surface": "drum45-bonesaw-surface.png",
+     "astc": "drum45-bonesaw.r26t",
+     "proxy": "drum45-bonesaw-proxy.r26t",
+     "crc": [
+      408134457,
+      3582196368
+     ]
+    },
+    {
+     "id": "sharkbait",
+     "label": "SHARK BAIT",
+     "set": "monsters",
+     "file": "drum45-sharkbait.skinbin",
+     "albedo": "drum45-sharkbait-albedo.png",
+     "surface": "drum45-sharkbait-surface.png",
+     "astc": "drum45-sharkbait.r26t",
+     "proxy": "drum45-sharkbait-proxy.r26t",
+     "crc": [
+      4054293821,
+      1327675627
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vec",
+   "pack": "SMGVec",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "vec",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "skitter",
+     "label": "SKITTER",
+     "file": "vec-skitter.skinbin",
+     "albedo": "vec-skitter-albedo.png",
+     "surface": "vec-skitter-surface.png",
+     "astc": "vec-skitter.r26t",
+     "proxy": "vec-skitter-proxy.r26t",
+     "crc": [
+      3264573868,
+      3835757146
+     ]
+    },
+    {
+     "id": "gecko",
+     "label": "GECKO",
+     "set": "monsters",
+     "file": "vec-gecko.skinbin",
+     "albedo": "vec-gecko-albedo.png",
+     "surface": "vec-gecko-surface.png",
+     "astc": "vec-gecko.r26t",
+     "proxy": "vec-gecko-proxy.r26t",
+     "crc": [
+      1401807266,
+      3501026378
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amr50",
+   "pack": "SniperAmr50",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "amr50",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "wrecker",
+     "label": "WRECKER",
+     "file": "amr50-wrecker.skinbin",
+     "albedo": "amr50-wrecker-albedo.png",
+     "surface": "amr50-wrecker-surface.png",
+     "astc": "amr50-wrecker.r26t",
+     "proxy": "amr50-wrecker-proxy.r26t",
+     "crc": [
+      923756414,
+      4004347275
+     ]
+    },
+    {
+     "id": "leviathan",
+     "label": "LEVIATHAN",
+     "set": "monsters",
+     "file": "amr50-leviathan.skinbin",
+     "albedo": "amr50-leviathan-albedo.png",
+     "surface": "amr50-leviathan-surface.png",
+     "astc": "amr50-leviathan.r26t",
+     "proxy": "amr50-leviathan-proxy.r26t",
+     "crc": [
+      2000042584,
+      197410961
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hyper2",
+   "pack": "AssaultHyper2",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "hyper2",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "doubletap",
+     "label": "DOUBLETAP",
+     "file": "hyper2-doubletap.skinbin",
+     "albedo": "hyper2-doubletap-albedo.png",
+     "surface": "hyper2-doubletap-surface.png",
+     "astc": "hyper2-doubletap.r26t",
+     "proxy": "hyper2-doubletap-proxy.r26t",
+     "crc": [
+      81614357,
+      2304787496
+     ]
+    },
+    {
+     "id": "jackalope",
+     "label": "JACKALOPE",
+     "set": "monsters",
+     "file": "hyper2-jackalope.skinbin",
+     "albedo": "hyper2-jackalope-albedo.png",
+     "surface": "hyper2-jackalope-surface.png",
+     "astc": "hyper2-jackalope.r26t",
+     "proxy": "hyper2-jackalope-proxy.r26t",
+     "crc": [
+      2338245268,
+      3168477854
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drum12",
+   "pack": "ShotgunDrum12",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "drum12",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "moshpit",
+     "label": "MOSHPIT",
+     "file": "drum12-moshpit.skinbin",
+     "albedo": "drum12-moshpit-albedo.png",
+     "surface": "drum12-moshpit-surface.png",
+     "astc": "drum12-moshpit.r26t",
+     "proxy": "drum12-moshpit-proxy.r26t",
+     "crc": [
+      297328606,
+      3273471869
+     ]
+    },
+    {
+     "id": "warpig",
+     "label": "WAR PIG",
+     "set": "monsters",
+     "file": "drum12-warpig.skinbin",
+     "albedo": "drum12-warpig-albedo.png",
+     "surface": "drum12-warpig-surface.png",
+     "astc": "drum12-warpig.r26t",
+     "proxy": "drum12-warpig-proxy.r26t",
+     "crc": [
+      3711680880,
+      4090321686
+     ]
+    }
+   ]
+  },
+  {
+   "id": "xbow",
+   "pack": "SniperXbow",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "xbow",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "StringRest",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 6,
+       "part": "StringDrawn",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "nightjar",
+     "label": "NIGHTJAR",
+     "file": "xbow-nightjar.skinbin",
+     "albedo": "xbow-nightjar-albedo.png",
+     "surface": "xbow-nightjar-surface.png",
+     "astc": "xbow-nightjar.r26t",
+     "proxy": "xbow-nightjar-proxy.r26t",
+     "crc": [
+      4092902347,
+      821085796
+     ]
+    },
+    {
+     "id": "vulture",
+     "label": "VULTURE",
+     "set": "monsters",
+     "file": "xbow-vulture.skinbin",
+     "albedo": "xbow-vulture-albedo.png",
+     "surface": "xbow-vulture-surface.png",
+     "astc": "xbow-vulture.r26t",
+     "proxy": "xbow-vulture-proxy.r26t",
+     "crc": [
+      832125218,
+      2839830200
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lever",
+   "pack": "AssaultLever",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "lever",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 5,
+       "part": "Bolt/Lever",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "hangman",
+     "label": "HANGMAN",
+     "file": "lever-hangman.skinbin",
+     "albedo": "lever-hangman-albedo.png",
+     "surface": "lever-hangman-surface.png",
+     "astc": "lever-hangman.r26t",
+     "proxy": "lever-hangman-proxy.r26t",
+     "crc": [
+      239763032,
+      881053583
+     ]
+    },
+    {
+     "id": "dustdevil",
+     "label": "DUST DEVIL",
+     "set": "monsters",
+     "file": "lever-dustdevil.skinbin",
+     "albedo": "lever-dustdevil-albedo.png",
+     "surface": "lever-dustdevil-surface.png",
+     "astc": "lever-dustdevil.r26t",
+     "proxy": "lever-dustdevil-proxy.r26t",
+     "crc": [
+      2552043775,
+      1048010515
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gl40",
+   "pack": "RocketLauncherGL40",
+   "packColor": [
+    0.25098039215686274,
+    0.20784313725490197,
+    0.2
+   ],
+   "arts": [
+    {
+     "name": "gl40",
+     "parts": [
+      {
+       "index": 0,
+       "part": "Body",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 1,
+       "part": "Barrel",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 2,
+       "part": "Barrel/Drum",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 3,
+       "part": "Magazine",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      {
+       "index": 4,
+       "part": "Bolt",
+       "offset": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     ]
+    }
+   ],
+   "turns": [],
+   "skins": [
+    {
+     "id": "calliope",
+     "label": "CALLIOPE",
+     "file": "gl40-calliope.skinbin",
+     "albedo": "gl40-calliope-albedo.png",
+     "surface": "gl40-calliope-surface.png",
+     "astc": "gl40-calliope.r26t",
+     "proxy": "gl40-calliope-proxy.r26t",
+     "crc": [
+      79019680,
+      1051535782
+     ]
+    },
+    {
+     "id": "clowncar",
+     "label": "CLOWN CAR",
+     "set": "monsters",
+     "file": "gl40-clowncar.skinbin",
+     "albedo": "gl40-clowncar-albedo.png",
+     "surface": "gl40-clowncar-surface.png",
+     "astc": "gl40-clowncar.r26t",
+     "proxy": "gl40-clowncar-proxy.r26t",
+     "crc": [
+      3924953606,
+      401169630
+     ]
+    }
+   ]
+  }
+ ]
+}
