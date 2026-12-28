@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "sourceContentId": "23951bcc4c358a38a0fd1ad59fa24cef0171f5df6c6c2cc2e38dca5a095f5520",
+  "clips": [
+    {
+      "kind": "wind",
+      "variant": 0,
+      "file": "wind_00.wav",
+      "source": "tools/speed-audio/build_speed_audio.py:wind_00.wav",
+      "sha256": "24873fab200a1fe5b761b634be56276cc64c14056bad7a8f637f07ce07ea8f75",
+      "bytes": 512044,
+      "pcmSha256": "997d27f911c72b2296b936ce0d4e43a0475222e25c9d1cdfe4622369f05a7f00",
+      "channels": 1,
+      "rate": 32000,
+      "frames": 256000
+    },
+    {
+      "kind": "creak",
+      "variant": 0,
+      "file": "creak_00.wav",
+      "source": "tools/speed-audio/build_speed_audio.py:creak_00.wav",
+      "sha256": "4424b570589947c01068620134007c49f098bbd4d18411d6fa1f15715a1ebf06",
+      "bytes": 108844,
+      "pcmSha256": "068f6a58de96527de652c8d50bc959a5eeb337b21cd55042aa1c126fb1a1e908",
+      "channels": 1,
+      "rate": 32000,
+      "frames": 54400
+    },
+    {
+      "kind": "creak",
+      "variant": 1,
+      "file": "creak_01.wav",
+      "source": "tools/speed-audio/build_speed_audio.py:creak_01.wav",
+      "sha256": "ad37d9a9d106893bdd074882a3cc081285e53f5651e94304fbbbd1df006c1099",
+      "bytes": 108844,
+      "pcmSha256": "6a6083d5a8a7986be0bc0bfe47e08a77e42d2969f35ec71d51e0aeb49d182fbb",
+      "channels": 1,
+      "rate": 32000,
+      "frames": 54400
+    },
+    {
+      "kind": "creak",
+      "variant": 2,
+      "file": "creak_02.wav",
+      "source": "tools/speed-audio/build_speed_audio.py:creak_02.wav",
+      "sha256": "e1de760fcd873584a5fb7c4a8836803423aad1c33ce38836f520e85efee82297",
+      "bytes": 108844,
+      "pcmSha256": "4e3d189cb78944d40e7e163f559d50c81d311de56f573d672da7aaf6184cc3ef",
+      "channels": 1,
+      "rate": 32000,
+      "frames": 54400
+    }
+  ]
+}

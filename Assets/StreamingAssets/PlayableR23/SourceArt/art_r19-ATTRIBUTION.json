@@ -1,0 +1,11 @@
+{
+  "status": "original replacement artwork; unavailable source artwork is not reconstructed",
+  "author": "OpenAI Codex for ASHFALL R19, 2026-11-01",
+  "files": {
+    "freight.png": "Original fictional NORTHLINE freight sign design, rasterized with locally installed Arial. No font file embedded or redistributed.",
+    "freight_texture.res": "Mipmapped ETC2 Texture2D derivative of freight.png, embedded image data; runtime/export asset.",
+    "../materials/assembly_r19.gdshader": "Original procedural rubber/rim, steel deck, rail and reflector artwork."
+  },
+  "source_geometry": "Archive models, their original textures and baked triangle/UV derivatives retain their source credits and terms. They are outside the ASHFALL code license and original-asset dedication.",
+  "scope": "Exact billboard plate point-cloud family and proven truck flatbed / van wheel profile families. No global pink or white material replacement."
+}

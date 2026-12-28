@@ -1,0 +1,87 @@
+{
+ "exposure": 1.0,
+ "sky": {
+  "mode": "panorama",
+  "zenith": [
+   0.1843,
+   0.4157,
+   0.4471
+  ],
+  "horizon": [
+   0.8471,
+   0.4392,
+   0.2275
+  ],
+  "nadir": [
+   0.4157,
+   0.2196,
+   0.149
+  ],
+  "sunGlow": 0.0,
+  "sunRadius": 0.8,
+  "clouds": 0.0,
+  "horizonHaze": 0.0,
+  "hazeColor": [
+   0.7608,
+   0.3608,
+   0.1647
+  ],
+  "panorama": "sky-9f2cb7b365.png",
+  "energy": 1.0,
+  "yaw": 0.0
+ },
+ "sun": {
+  "azimuth": 285.0,
+  "elevation": 13,
+  "color": [
+   1.0,
+   0.6902,
+   0.3765
+  ],
+  "intensity": 0.95,
+  "shadows": false,
+  "shadowStrength": 0.0
+ },
+ "ambient": {
+  "mode": "trilight",
+  "sky": [
+   0.5412,
+   0.6431,
+   0.651
+  ],
+  "equator": [
+   0.7529,
+   0.5412,
+   0.3765
+  ],
+  "ground": [
+   0.3529,
+   0.2431,
+   0.1882
+  ],
+  "intensity": 1.0
+ },
+ "fog": {
+  "enabled": true,
+  "color": [
+   0.7608,
+   0.3608,
+   0.1647
+  ],
+  "density": 0.00085
+ },
+ "reflections": {
+  "intensity": 0.6,
+  "probe": [
+   0.0,
+   23.0,
+   0.0
+  ]
+ },
+ "lights": [],
+ "lightPool": {
+  "max": 0,
+  "distance": 60
+ },
+ "version": 1
+}
