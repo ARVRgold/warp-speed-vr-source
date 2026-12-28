@@ -1,0 +1,19 @@
+{
+  "cues": [
+    {
+      "kind": "remote_wind",
+      "files": [
+        "remote_wind_00.wav"
+      ]
+    },
+    {
+      "kind": "ricochet",
+      "files": [
+        "ricochet_00.wav",
+        "ricochet_01.wav",
+        "ricochet_02.wav",
+        "ricochet_03.wav"
+      ]
+    }
+  ]
+}

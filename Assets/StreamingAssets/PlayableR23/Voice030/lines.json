@@ -1,0 +1,946 @@
+{
+ "lines": [
+  {
+   "id": "mc_arms_out",
+   "who": "mc",
+   "text": "Arms out.",
+   "seconds": 1.39
+  },
+  {
+   "id": "mc_now",
+   "who": "mc",
+   "text": "Now.",
+   "seconds": 1.17
+  },
+  {
+   "id": "mc_race",
+   "who": "mc",
+   "text": "Race?",
+   "seconds": 1.24
+  },
+  {
+   "id": "mc_wave_swarm",
+   "who": "mc",
+   "text": "Here they come. All of them.",
+   "seconds": 2.41
+  },
+  {
+   "id": "mc_wave_flyers",
+   "who": "mc",
+   "text": "Look up. They learned to fly.",
+   "seconds": 2.66
+  },
+  {
+   "id": "mc_wave_snipers",
+   "who": "mc",
+   "text": "Snipers on the roof. Keep moving.",
+   "seconds": 3.06
+  },
+  {
+   "id": "mc_wave_riders",
+   "who": "mc",
+   "text": "Bikes. Lots of bikes.",
+   "seconds": 2.14
+  },
+  {
+   "id": "mc_wave_mixed",
+   "who": "mc",
+   "text": "A bit of everything. Good luck.",
+   "seconds": 2.68
+  },
+  {
+   "id": "mc_wave_guest",
+   "who": "mc",
+   "text": "Special guest tonight. Nobody invited them.",
+   "seconds": 3.73
+  },
+  {
+   "id": "mc_set2",
+   "who": "mc",
+   "text": "Set two. They brought friends.",
+   "seconds": 2.47
+  },
+  {
+   "id": "mc_set3",
+   "who": "mc",
+   "text": "Set three. Nobody sleeps.",
+   "seconds": 2.48
+  },
+  {
+   "id": "mc_night_won_1",
+   "who": "mc",
+   "text": "The sun is up. You're still here.",
+   "seconds": 2.54
+  },
+  {
+   "id": "mc_night_won_2",
+   "who": "mc",
+   "text": "That was the whole night. Well played.",
+   "seconds": 2.91
+  },
+  {
+   "id": "mc_night_lost_1",
+   "who": "mc",
+   "text": "Show's over. Sweep up the pieces.",
+   "seconds": 3.0
+  },
+  {
+   "id": "mc_night_lost_2",
+   "who": "mc",
+   "text": "Lights out. Same time tomorrow?",
+   "seconds": 3.09
+  },
+  {
+   "id": "mc_last_minute",
+   "who": "mc",
+   "text": "One minute left. Make it loud.",
+   "seconds": 2.87
+  },
+  {
+   "id": "mc_volume_up",
+   "who": "mc",
+   "text": "Turning it up. Don't blame me.",
+   "seconds": 2.74
+  },
+  {
+   "id": "mc_tape_loose",
+   "who": "mc",
+   "text": "The tape is loose!",
+   "seconds": 1.82
+  },
+  {
+   "id": "mc_tape_taken",
+   "who": "mc",
+   "text": "Somebody has the tape. Get them.",
+   "seconds": 2.89
+  },
+  {
+   "id": "mc_final_lap",
+   "who": "mc",
+   "text": "Final lap. Everything you've got.",
+   "seconds": 3.04
+  },
+  {
+   "id": "mc_mixtape_1",
+   "who": "mc",
+   "text": "First track. Press play.",
+   "seconds": 2.39
+  },
+  {
+   "id": "mc_mixtape_2",
+   "who": "mc",
+   "text": "Next track. Shake it off.",
+   "seconds": 2.12
+  },
+  {
+   "id": "mc_mixtape_3",
+   "who": "mc",
+   "text": "Last track. This one counts double.",
+   "seconds": 3.01
+  },
+  {
+   "id": "mc_champion",
+   "who": "mc",
+   "text": "We have a champion. Try to look surprised.",
+   "seconds": 3.41
+  },
+  {
+   "id": "mc_tonight",
+   "who": "mc",
+   "text": "Tonight's show is up. One night only.",
+   "seconds": 3.19
+  },
+  {
+   "id": "conductor_intro",
+   "who": "conductor",
+   "text": "You are late. Try to keep time.",
+   "seconds": 2.49
+  },
+  {
+   "id": "conductor_overtake_1",
+   "who": "conductor",
+   "text": "Behind me. Where you belong.",
+   "seconds": 2.36
+  },
+  {
+   "id": "conductor_overtake_2",
+   "who": "conductor",
+   "text": "That corner was a quarter beat slow.",
+   "seconds": 2.51
+  },
+  {
+   "id": "conductor_overtake_3",
+   "who": "conductor",
+   "text": "Watch closely. This is how it goes.",
+   "seconds": 2.93
+  },
+  {
+   "id": "conductor_passed_1",
+   "who": "conductor",
+   "text": "That was not in the score.",
+   "seconds": 1.97
+  },
+  {
+   "id": "conductor_passed_2",
+   "who": "conductor",
+   "text": "Enjoy it. It will not last.",
+   "seconds": 2.48
+  },
+  {
+   "id": "conductor_hit_you_1",
+   "who": "conductor",
+   "text": "Silence in the back row.",
+   "seconds": 2.08
+  },
+  {
+   "id": "conductor_hit_you_2",
+   "who": "conductor",
+   "text": "A small correction.",
+   "seconds": 1.8
+  },
+  {
+   "id": "conductor_hit_by_you_1",
+   "who": "conductor",
+   "text": "How unprofessional.",
+   "seconds": 1.92
+  },
+  {
+   "id": "conductor_hit_by_you_2",
+   "who": "conductor",
+   "text": "You will pay for this suit.",
+   "seconds": 1.92
+  },
+  {
+   "id": "conductor_warp",
+   "who": "conductor",
+   "text": "Faster. All of you.",
+   "seconds": 2.17
+  },
+  {
+   "id": "conductor_win",
+   "who": "conductor",
+   "text": "Perfect. Exactly as written.",
+   "seconds": 2.72
+  },
+  {
+   "id": "conductor_lose",
+   "who": "conductor",
+   "text": "Again. From the top.",
+   "seconds": 1.78
+  },
+  {
+   "id": "conductor_unlock",
+   "who": "conductor",
+   "text": "Take my baton. Do not drop it.",
+   "seconds": 2.72
+  },
+  {
+   "id": "feedback_intro",
+   "who": "feedback",
+   "text": "Is this thing on? It is now!",
+   "seconds": 1.79
+  },
+  {
+   "id": "feedback_overtake_1",
+   "who": "feedback",
+   "text": "Coming through, way too fast!",
+   "seconds": 1.79
+  },
+  {
+   "id": "feedback_overtake_2",
+   "who": "feedback",
+   "text": "Wait, was that a wall?",
+   "seconds": 1.5
+  },
+  {
+   "id": "feedback_overtake_3",
+   "who": "feedback",
+   "text": "Louder! Louder! Oh, hello!",
+   "seconds": 1.71
+  },
+  {
+   "id": "feedback_passed_1",
+   "who": "feedback",
+   "text": "Hey! I was using that road!",
+   "seconds": 1.88
+  },
+  {
+   "id": "feedback_passed_2",
+   "who": "feedback",
+   "text": "Good one! Do it again!",
+   "seconds": 1.6
+  },
+  {
+   "id": "feedback_hit_you_1",
+   "who": "feedback",
+   "text": "Sorry! Not sorry! Boom!",
+   "seconds": 1.73
+  },
+  {
+   "id": "feedback_hit_you_2",
+   "who": "feedback",
+   "text": "That was my good amp!",
+   "seconds": 1.45
+  },
+  {
+   "id": "feedback_hit_by_you_1",
+   "who": "feedback",
+   "text": "Ouch! That was amazing!",
+   "seconds": 1.64
+  },
+  {
+   "id": "feedback_hit_by_you_2",
+   "who": "feedback",
+   "text": "My ears are ringing! I love it!",
+   "seconds": 1.93
+  },
+  {
+   "id": "feedback_warp",
+   "who": "feedback",
+   "text": "Everything up to eleven!",
+   "seconds": 1.59
+  },
+  {
+   "id": "feedback_win",
+   "who": "feedback",
+   "text": "I broke everything and I won!",
+   "seconds": 1.97
+  },
+  {
+   "id": "feedback_lose",
+   "who": "feedback",
+   "text": "Best crash of my life!",
+   "seconds": 1.69
+  },
+  {
+   "id": "feedback_unlock",
+   "who": "feedback",
+   "text": "Here, take the big amp. Careful!",
+   "seconds": 1.99
+  },
+  {
+   "id": "encore_intro",
+   "who": "encore",
+   "text": "Good evening. I saved you the last song.",
+   "seconds": 3.8
+  },
+  {
+   "id": "encore_overtake_1",
+   "who": "encore",
+   "text": "Do not wait up for me.",
+   "seconds": 2.46
+  },
+  {
+   "id": "encore_overtake_2",
+   "who": "encore",
+   "text": "The crowd is looking this way now.",
+   "seconds": 3.44
+  },
+  {
+   "id": "encore_overtake_3",
+   "who": "encore",
+   "text": "Close your eyes. It ends sooner.",
+   "seconds": 3.42
+  },
+  {
+   "id": "encore_passed_1",
+   "who": "encore",
+   "text": "Oh, I like you.",
+   "seconds": 2.36
+  },
+  {
+   "id": "encore_passed_2",
+   "who": "encore",
+   "text": "Run along. I know the ending.",
+   "seconds": 3.27
+  },
+  {
+   "id": "encore_hit_you_1",
+   "who": "encore",
+   "text": "Smile. They are watching.",
+   "seconds": 2.55
+  },
+  {
+   "id": "encore_hit_you_2",
+   "who": "encore",
+   "text": "Nothing personal. It is only a show.",
+   "seconds": 3.79
+  },
+  {
+   "id": "encore_hit_by_you_1",
+   "who": "encore",
+   "text": "Careful. The mask is an heirloom.",
+   "seconds": 3.36
+  },
+  {
+   "id": "encore_hit_by_you_2",
+   "who": "encore",
+   "text": "There you are. I was getting bored.",
+   "seconds": 3.33
+  },
+  {
+   "id": "encore_warp",
+   "who": "encore",
+   "text": "And now, the real show.",
+   "seconds": 2.76
+  },
+  {
+   "id": "encore_win",
+   "who": "encore",
+   "text": "They always ask for one more.",
+   "seconds": 3.1
+  },
+  {
+   "id": "encore_lose",
+   "who": "encore",
+   "text": "Well. Nobody has seen me lose before.",
+   "seconds": 3.28
+  },
+  {
+   "id": "encore_unlock",
+   "who": "encore",
+   "text": "Keep the jacket. It remembers me.",
+   "seconds": 3.44
+  },
+  {
+   "id": "riot_intro",
+   "who": "riot",
+   "text": "Ha ha! Fresh paint for my front wheel!",
+   "seconds": 3.11
+  },
+  {
+   "id": "riot_taunt_1",
+   "who": "riot",
+   "text": "Ha ha! Stand still, it's quicker!",
+   "seconds": 3.11
+  },
+  {
+   "id": "riot_taunt_2",
+   "who": "riot",
+   "text": "You run like my old bike!",
+   "seconds": 1.79
+  },
+  {
+   "id": "riot_taunt_3",
+   "who": "riot",
+   "text": "Ha ha! I brake for nobody!",
+   "seconds": 2.38
+  },
+  {
+   "id": "riot_taunt_4",
+   "who": "riot",
+   "text": "Louder engine, bigger grin!",
+   "seconds": 1.8
+  },
+  {
+   "id": "riot_attack_1",
+   "who": "riot",
+   "text": "Lights on. Here I come!",
+   "seconds": 1.58
+  },
+  {
+   "id": "riot_attack_2",
+   "who": "riot",
+   "text": "Straight line, baby! Ha ha!",
+   "seconds": 2.52
+  },
+  {
+   "id": "riot_open_1",
+   "who": "riot",
+   "text": "Whoa, who put that there?",
+   "seconds": 1.58
+  },
+  {
+   "id": "riot_open_2",
+   "who": "riot",
+   "text": "Hold on, hold on, she stalled!",
+   "seconds": 1.96
+  },
+  {
+   "id": "riot_hurt",
+   "who": "riot",
+   "text": "Ha ha! That tickles! Ouch!",
+   "seconds": 2.35
+  },
+  {
+   "id": "riot_beaten",
+   "who": "riot",
+   "text": "Ha ha! Keep the bike. Worth it.",
+   "seconds": 2.63
+  },
+  {
+   "id": "riot_win",
+   "who": "riot",
+   "text": "Ha ha! Sweep that up for me!",
+   "seconds": 2.79
+  },
+  {
+   "id": "splitlip_intro",
+   "who": "splitlip",
+   "text": "Quiet. I am counting.",
+   "seconds": 2.25
+  },
+  {
+   "id": "splitlip_taunt_1",
+   "who": "splitlip",
+   "text": "I can hear your boots.",
+   "seconds": 1.89
+  },
+  {
+   "id": "splitlip_taunt_2",
+   "who": "splitlip",
+   "text": "Too loud. Too slow.",
+   "seconds": 2.21
+  },
+  {
+   "id": "splitlip_taunt_3",
+   "who": "splitlip",
+   "text": "You blinked first.",
+   "seconds": 1.65
+  },
+  {
+   "id": "splitlip_taunt_4",
+   "who": "splitlip",
+   "text": "Look up. Too late.",
+   "seconds": 2.04
+  },
+  {
+   "id": "splitlip_attack_1",
+   "who": "splitlip",
+   "text": "Hold very still.",
+   "seconds": 1.7
+  },
+  {
+   "id": "splitlip_attack_2",
+   "who": "splitlip",
+   "text": "Right on the beat.",
+   "seconds": 1.62
+  },
+  {
+   "id": "splitlip_open_1",
+   "who": "splitlip",
+   "text": "Good timing.",
+   "seconds": 1.43
+  },
+  {
+   "id": "splitlip_open_2",
+   "who": "splitlip",
+   "text": "My hands are empty.",
+   "seconds": 1.97
+  },
+  {
+   "id": "splitlip_hurt",
+   "who": "splitlip",
+   "text": "That one counted.",
+   "seconds": 1.73
+  },
+  {
+   "id": "splitlip_beaten",
+   "who": "splitlip",
+   "text": "Finally. Somebody listened.",
+   "seconds": 2.5
+  },
+  {
+   "id": "splitlip_win",
+   "who": "splitlip",
+   "text": "Hush now. It is over.",
+   "seconds": 2.31
+  },
+  {
+   "id": "vandal_intro",
+   "who": "vandal",
+   "text": "La la la, what a nice clean wall.",
+   "seconds": 2.45
+  },
+  {
+   "id": "vandal_taunt_1",
+   "who": "vandal",
+   "text": "Red, red, run away from red.",
+   "seconds": 2.26
+  },
+  {
+   "id": "vandal_taunt_2",
+   "who": "vandal",
+   "text": "I'll spell your name wrong.",
+   "seconds": 1.78
+  },
+  {
+   "id": "vandal_taunt_3",
+   "who": "vandal",
+   "text": "La la la, mind the wet paint.",
+   "seconds": 2.24
+  },
+  {
+   "id": "vandal_taunt_4",
+   "who": "vandal",
+   "text": "You're standing on my sky.",
+   "seconds": 1.91
+  },
+  {
+   "id": "vandal_attack_1",
+   "who": "vandal",
+   "text": "Don't smudge it!",
+   "seconds": 1.47
+  },
+  {
+   "id": "vandal_attack_2",
+   "who": "vandal",
+   "text": "Hold still, I'm doing your eyes.",
+   "seconds": 2.28
+  },
+  {
+   "id": "vandal_open_1",
+   "who": "vandal",
+   "text": "It's still drying. Don't touch it!",
+   "seconds": 2.39
+  },
+  {
+   "id": "vandal_open_2",
+   "who": "vandal",
+   "text": "Not the gold one!",
+   "seconds": 1.66
+  },
+  {
+   "id": "vandal_hurt",
+   "who": "vandal",
+   "text": "Hey! That was my good side!",
+   "seconds": 2.3
+  },
+  {
+   "id": "vandal_beaten",
+   "who": "vandal",
+   "text": "Fine. You can sign it too.",
+   "seconds": 2.31
+  },
+  {
+   "id": "vandal_win",
+   "who": "vandal",
+   "text": "La la la, all finished. So pretty.",
+   "seconds": 2.67
+  },
+  {
+   "id": "headliner_intro",
+   "who": "headliner",
+   "text": "You came alone. We never do.",
+   "seconds": 3.68
+  },
+  {
+   "id": "headliner_taunt_1",
+   "who": "headliner",
+   "text": "Every seat is taken tonight.",
+   "seconds": 3.42
+  },
+  {
+   "id": "headliner_taunt_2",
+   "who": "headliner",
+   "text": "We know all of your songs.",
+   "seconds": 3.11
+  },
+  {
+   "id": "headliner_taunt_3",
+   "who": "headliner",
+   "text": "Look at us when you fall.",
+   "seconds": 3.19
+  },
+  {
+   "id": "headliner_taunt_4",
+   "who": "headliner",
+   "text": "One stage. Four shadows. No exit.",
+   "seconds": 4.46
+  },
+  {
+   "id": "headliner_attack_1",
+   "who": "headliner",
+   "text": "Lights! Find them!",
+   "seconds": 2.84
+  },
+  {
+   "id": "headliner_attack_2",
+   "who": "headliner",
+   "text": "Fall with us!",
+   "seconds": 2.58
+  },
+  {
+   "id": "headliner_open_1",
+   "who": "headliner",
+   "text": "Who cut the lights?",
+   "seconds": 2.45
+  },
+  {
+   "id": "headliner_open_2",
+   "who": "headliner",
+   "text": "The stage is moving!",
+   "seconds": 3.07
+  },
+  {
+   "id": "headliner_hurt",
+   "who": "headliner",
+   "text": "You missed a verse!",
+   "seconds": 2.46
+  },
+  {
+   "id": "headliner_beaten",
+   "who": "headliner",
+   "text": "Take a bow. Take ours.",
+   "seconds": 3.29
+  },
+  {
+   "id": "headliner_win",
+   "who": "headliner",
+   "text": "Thank you. You were a lovely audience.",
+   "seconds": 3.83
+  },
+  {
+   "id": "treble_grudge_1",
+   "who": "treble",
+   "text": "I remember that turn. And your face.",
+   "seconds": 2.42
+  },
+  {
+   "id": "treble_grudge_2",
+   "who": "treble",
+   "text": "You scratched my finish, darling.",
+   "seconds": 2.22
+  },
+  {
+   "id": "treble_grudge_3",
+   "who": "treble",
+   "text": "Front row, darling. Watch and learn.",
+   "seconds": 2.46
+  },
+  {
+   "id": "treble_challenge",
+   "who": "treble",
+   "text": "You and me. No backing band.",
+   "seconds": 2.15
+  },
+  {
+   "id": "treble_revenge_1",
+   "who": "treble",
+   "text": "There. Now we're in tune.",
+   "seconds": 1.95
+  },
+  {
+   "id": "treble_revenge_2",
+   "who": "treble",
+   "text": "Flat. Just like your landing.",
+   "seconds": 2.28
+  },
+  {
+   "id": "treble_respect_1",
+   "who": "treble",
+   "text": "That was almost elegant.",
+   "seconds": 2.01
+  },
+  {
+   "id": "treble_respect_2",
+   "who": "treble",
+   "text": "Fine. You may carry my case.",
+   "seconds": 2.08
+  },
+  {
+   "id": "bass_grudge_1",
+   "who": "bass",
+   "text": "You bumped me. I bump back.",
+   "seconds": 1.76
+  },
+  {
+   "id": "bass_grudge_2",
+   "who": "bass",
+   "text": "I felt that. Everybody felt that.",
+   "seconds": 2.48
+  },
+  {
+   "id": "bass_grudge_3",
+   "who": "bass",
+   "text": "Big guy. Long memory.",
+   "seconds": 1.81
+  },
+  {
+   "id": "bass_challenge",
+   "who": "bass",
+   "text": "You. Me. Something breaks.",
+   "seconds": 2.92
+  },
+  {
+   "id": "bass_revenge_1",
+   "who": "bass",
+   "text": "Boom! That's how it's done!",
+   "seconds": 1.68
+  },
+  {
+   "id": "bass_revenge_2",
+   "who": "bass",
+   "text": "Low end wins again!",
+   "seconds": 1.68
+  },
+  {
+   "id": "bass_respect_1",
+   "who": "bass",
+   "text": "You hit hard. I like you.",
+   "seconds": 1.74
+  },
+  {
+   "id": "bass_respect_2",
+   "who": "bass",
+   "text": "There's room for two in here.",
+   "seconds": 1.88
+  },
+  {
+   "id": "alto_grudge_1",
+   "who": "alto",
+   "text": "Ooh, you're on my list now!",
+   "seconds": 1.66
+  },
+  {
+   "id": "alto_grudge_2",
+   "who": "alto",
+   "text": "Guess who's right behind you!",
+   "seconds": 1.84
+  },
+  {
+   "id": "alto_grudge_3",
+   "who": "alto",
+   "text": "I put gum on your glider!",
+   "seconds": 1.74
+  },
+  {
+   "id": "alto_challenge",
+   "who": "alto",
+   "text": "Race you! I already started!",
+   "seconds": 1.96
+  },
+  {
+   "id": "alto_revenge_1",
+   "who": "alto",
+   "text": "Got you! Did you see your face?",
+   "seconds": 1.93
+  },
+  {
+   "id": "alto_revenge_2",
+   "who": "alto",
+   "text": "Tag! No tag backs!",
+   "seconds": 1.58
+  },
+  {
+   "id": "alto_respect_1",
+   "who": "alto",
+   "text": "Okay, that was sneaky. Teach me!",
+   "seconds": 2.26
+  },
+  {
+   "id": "alto_respect_2",
+   "who": "alto",
+   "text": "You're no fun. You're great!",
+   "seconds": 1.68
+  },
+  {
+   "id": "tenor_grudge_1",
+   "who": "tenor",
+   "text": "Three races ago. I wrote it down.",
+   "seconds": 2.44
+  },
+  {
+   "id": "tenor_grudge_2",
+   "who": "tenor",
+   "text": "You again. Good.",
+   "seconds": 1.59
+  },
+  {
+   "id": "tenor_grudge_3",
+   "who": "tenor",
+   "text": "I kept the dent. To remember.",
+   "seconds": 2.43
+  },
+  {
+   "id": "tenor_challenge",
+   "who": "tenor",
+   "text": "We settle it right here.",
+   "seconds": 1.84
+  },
+  {
+   "id": "tenor_revenge_1",
+   "who": "tenor",
+   "text": "That's one. I have a list.",
+   "seconds": 1.93
+  },
+  {
+   "id": "tenor_revenge_2",
+   "who": "tenor",
+   "text": "Now we're even. Almost.",
+   "seconds": 2.01
+  },
+  {
+   "id": "tenor_respect_1",
+   "who": "tenor",
+   "text": "All right. I'm crossing your name out.",
+   "seconds": 2.36
+  },
+  {
+   "id": "tenor_respect_2",
+   "who": "tenor",
+   "text": "I don't hate you today.",
+   "seconds": 1.8
+  },
+  {
+   "id": "reed_grudge_1",
+   "who": "reed",
+   "text": "Hey! I was drafting there!",
+   "seconds": 2.13
+  },
+  {
+   "id": "reed_grudge_2",
+   "who": "reed",
+   "text": "You broke my best reed!",
+   "seconds": 2.04
+  },
+  {
+   "id": "reed_grudge_3",
+   "who": "reed",
+   "text": "I'm right behind you. Always behind you.",
+   "seconds": 2.57
+  },
+  {
+   "id": "reed_challenge",
+   "who": "reed",
+   "text": "Give me a tow, then lose!",
+   "seconds": 2.06
+  },
+  {
+   "id": "reed_revenge_1",
+   "who": "reed",
+   "text": "Thanks for the wind! Goodbye!",
+   "seconds": 2.09
+  },
+  {
+   "id": "reed_revenge_2",
+   "who": "reed",
+   "text": "Squeak squeak! Coming through!",
+   "seconds": 2.14
+  },
+  {
+   "id": "reed_respect_1",
+   "who": "reed",
+   "text": "Nice slipstream. Very roomy.",
+   "seconds": 2.29
+  },
+  {
+   "id": "reed_respect_2",
+   "who": "reed",
+   "text": "Can I follow you home?",
+   "seconds": 1.76
+  },
+  {
+   "id": "roadie_level0_1",
+   "who": "roadie",
+   "text": "Hey, kid. You are new here. Start with level zero, the poster with the arrows. I will teach you everything.",
+   "seconds": 7.11
+  },
+  {
+   "id": "roadie_level0_2",
+   "who": "roadie",
+   "text": "Level zero first, kid. Hit the pink button. You learn everything on the way up.",
+   "seconds": 5.82
+  }
+ ]
+}

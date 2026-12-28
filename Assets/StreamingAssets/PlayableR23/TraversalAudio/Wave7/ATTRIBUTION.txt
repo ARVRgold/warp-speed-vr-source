@@ -1,0 +1,2 @@
+SPEED / Warp Speed Wave 7: remote_wind_00.wav and ricochet_00..03.wav are original deterministic synthesis by
+tools/speed-audio/build_wave7_audio.py, dedicated CC0 1.0. No samples or third-party audio.
