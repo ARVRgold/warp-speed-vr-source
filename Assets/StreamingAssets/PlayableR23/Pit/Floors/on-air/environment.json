@@ -1,0 +1,87 @@
+{
+ "exposure": 1.0,
+ "sky": {
+  "mode": "panorama",
+  "zenith": [
+   0.05,
+   0.035,
+   0.065
+  ],
+  "horizon": [
+   0.05,
+   0.035,
+   0.065
+  ],
+  "nadir": [
+   0.05,
+   0.035,
+   0.065
+  ],
+  "sunGlow": 0.0,
+  "sunRadius": 0.7,
+  "clouds": 0.0,
+  "horizonHaze": 1.0,
+  "hazeColor": [
+   0.14,
+   0.18,
+   0.28
+  ],
+  "panorama": "sky_pit.jpg",
+  "energy": 1.0,
+  "yaw": 0.0
+ },
+ "sun": {
+  "azimuth": 200.0,
+  "elevation": 55.0,
+  "color": [
+   1.0,
+   0.9,
+   0.8
+  ],
+  "intensity": 0.0,
+  "shadows": false,
+  "shadowStrength": 0.0
+ },
+ "ambient": {
+  "mode": "trilight",
+  "sky": [
+   0.5,
+   0.52,
+   0.6
+  ],
+  "equator": [
+   0.46,
+   0.46,
+   0.52
+  ],
+  "ground": [
+   0.34,
+   0.31,
+   0.34
+  ],
+  "intensity": 1.0
+ },
+ "fog": {
+  "enabled": false,
+  "color": [
+   0.05,
+   0.04,
+   0.07
+  ],
+  "density": 0.0
+ },
+ "reflections": {
+  "intensity": 0.3,
+  "probe": [
+   -91.4,
+   2.05,
+   -182.2
+  ]
+ },
+ "lights": [],
+ "lightPool": {
+  "max": 6,
+  "distance": 30.0
+ },
+ "version": 1
+}

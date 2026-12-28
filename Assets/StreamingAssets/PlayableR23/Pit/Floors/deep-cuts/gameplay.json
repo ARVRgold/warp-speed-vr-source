@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "bounds": {
+  "min": [
+   -56.64068417770004,
+   -14.0
+  ],
+  "max": [
+   85.0,
+   553.8806841777
+  ]
+ },
+ "killFloorY": -122.0,
+ "warmup": {
+  "position": [
+   -1.8,
+   2.25,
+   -11.4
+  ],
+  "yaw": 0.0
+ },
+ "spawns": {
+  "ffa": [
+   {
+    "position": [
+     -1.8,
+     2.25,
+     -11.4
+    ],
+    "yaw": 0.0
+   }
+  ]
+ },
+ "teamLaunch": {
+  "pods": false
+ },
+ "loot": {
+  "caches": []
+ },
+ "healthStations": [],
+ "jumpPads": [],
+ "closeQuarters": {
+  "cell": 2.5,
+  "origin": [
+   0,
+   0,
+   0
+  ],
+  "heat": 1.35,
+  "speedKill": 14,
+  "warp": 0.35
+ }
+}
