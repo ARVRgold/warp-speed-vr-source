@@ -1,0 +1,58 @@
+{
+  "materials": [
+    {
+      "color": [
+        0.20392156862745098,
+        0.2,
+        0.2627450980392157,
+        1
+      ],
+      "metallic": 0.17,
+      "roughness": 0.63
+    },
+    {
+      "color": [
+        0.1607843137254902,
+        0.1607843137254902,
+        0.19215686274509805,
+        1
+      ],
+      "metallic": 0.14,
+      "roughness": 0.71
+    },
+    {
+      "color": [
+        1,
+        0.88,
+        0.78,
+        1
+      ],
+      "metallic": 0.14,
+      "roughness": 0.32,
+      "emissionColor": [
+        1,
+        0.66,
+        0.42
+      ],
+      "emissionStrength": 0.75,
+      "baseColor": "zone-field.png",
+      "emission": "zone-field.png"
+    },
+    {
+      "color": [
+        0.6,
+        0.596078431372549,
+        0.6588235294117647,
+        1
+      ],
+      "metallic": 0.49,
+      "roughness": 0.39
+    }
+  ],
+  "parts": [
+    "Ceramic zone capsule",
+    "Dark waist cage",
+    "Red field core",
+    "Crown"
+  ]
+}

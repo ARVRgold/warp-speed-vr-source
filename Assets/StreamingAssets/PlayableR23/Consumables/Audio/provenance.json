@@ -1,0 +1,118 @@
+{
+  "origin": "Warp Speed 0.2.0 original work (FEEDBACK-b3 item 15). Every cue below is synthesized from scratch by tools/speed-items/build_sounds.py (filtered noise, impulse trains, damped modes; fixed seeds). No third-party game audio, no recordings, no sample packs. File names are kept from R23 so audio.json and the playback code are unchanged; the old R23 files were third-party game samples (their reference097/099/0992 attribution notes are retired; copies in campaign/speed/v020/assets/backup/audio/).",
+  "generator": "tools/speed-items/build_sounds.py",
+  "generator_sha256": "932973491549e30dac5ee355dc271b3645051bc0db948390f0ab33e5426efe39",
+  "levels": "Each cue scaled to the replaced file's RMS; peak <= -1 dBFS.",
+  "files": {
+    "consume_drink_00.wav": {
+      "sha256": "2eafa26549b35700135312226ae7e4abd1204f5dbf230db6b6b4d9ee8d91bdf6",
+      "bytes": 49964,
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 24960,
+      "seconds": 0.52,
+      "peak": 0.8566,
+      "rms": 0.1242,
+      "replaced_sha256": "21fbb4c9c228696bb774852361e74bdfe114b0678254aa8cf47fe54353668fdb"
+    },
+    "consume_drink_01.wav": {
+      "sha256": "9a911c387e6e8ce936cccdb6029c7654a846b81f783a4679f4ec8f2207b3bb26",
+      "bytes": 49964,
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 24960,
+      "seconds": 0.52,
+      "peak": 0.8485,
+      "rms": 0.1438,
+      "replaced_sha256": "2c263e63a90f98748062c084e34844572350cae9cb60011dc56964bcbff9e619"
+    },
+    "isolated_banana_consume_open_00.wav": {
+      "sha256": "b12dcd32698dddba0d886aa1eb4bf69746449ead94c104bc1e8faad83fb22cf3",
+      "bytes": 48044,
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 24000,
+      "seconds": 0.5,
+      "peak": 0.0886,
+      "rms": 0.0098,
+      "replaced_sha256": "e3c32dc5deafa4496333dbea159a0d5a7e8f981cac4558e58085f380b32cee40"
+    },
+    "isolated_shaker_consume_drink_00.wav": {
+      "sha256": "5af016bc976bd5a8b5900d6c9410c7f3e5970642dfccf2d0f47de2fd8b3f4313",
+      "bytes": 118124,
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 59040,
+      "seconds": 1.23,
+      "peak": 0.2873,
+      "rms": 0.0586,
+      "replaced_sha256": "f545e69bbd6bf34a14257ee752a377ab2943fb30fc10552a59d9e542fb0a8054"
+    },
+    "isolated_shaker_consume_ready_00.wav": {
+      "sha256": "9cb6157a74340bb85cb62b3dc572d535feb9003ad5bc113d3f30bf189cdfd5f1",
+      "bytes": 64364,
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 32160,
+      "seconds": 0.67,
+      "peak": 0.4656,
+      "rms": 0.0826,
+      "replaced_sha256": "e662c470c4c89bf5fc93e8c053cff268c55ce5acde0a091137e2c4b0bc098342"
+    },
+    "isolated_soda_consume_drink_00.wav": {
+      "sha256": "62225906aebddc9836c0cbcbb8a4b2e5d5a8457a9210b9c5af9003b10053a7b6",
+      "bytes": 174764,
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 87360,
+      "seconds": 1.82,
+      "peak": 0.3209,
+      "rms": 0.0413,
+      "replaced_sha256": "4b7ec9c42b570d49c718ad20b6ddf931107e4c7ead158d106189cc0acab792da"
+    },
+    "isolated_soda_consume_open_00.wav": {
+      "sha256": "86292b8dd385b713f7e6cf1ea18e74d095eb0af20a08316c5d96846bd5d58434",
+      "bytes": 56684,
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 28320,
+      "seconds": 0.59,
+      "peak": 0.1041,
+      "rms": 0.0096,
+      "replaced_sha256": "6d4fc717b495da042b918f77c94cdf95975f020239f443b4c432da3af5492be4"
+    },
+    "shaker_full0992.wav": {
+      "sha256": "093cee56f1bc4062a0627d0b145e6969f9a23e3ac4e5534ec3934dde17698d02",
+      "bytes": 313004,
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 156480,
+      "seconds": 3.26,
+      "peak": 0.4171,
+      "rms": 0.0596,
+      "replaced_sha256": "f75d919102ecb8ec35feb118f7aee742a78110d31b6078b66538459bf1d1af16"
+    },
+    "shaker_open_00.wav": {
+      "sha256": "b479c8ebfa419a385afb27fa822471de7ba37dbefed603c024771b16dcd37b42",
+      "bytes": 32204,
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 16080,
+      "seconds": 0.335,
+      "peak": 0.5533,
+      "rms": 0.03,
+      "replaced_sha256": "d7b5e3da2ba483373b3422e99c84299deea355443912e4505bcef6dfd7d9a8c9"
+    },
+    "weapon_swap_ui0992.wav": {
+      "sha256": "01e2972fcbe66aae4935a173f39c66aacca90beaaeffbe0465a5dfb3eaecedde",
+      "bytes": 23564,
+      "channels": 1,
+      "sampleRate": 48000,
+      "frames": 11760,
+      "seconds": 0.245,
+      "peak": 0.1199,
+      "rms": 0.0226,
+      "replaced_sha256": "69c2792fd9ed1adebf92e5e56b48776a05bd2512f558437461bd070b065182e9"
+    }
+  }
+}

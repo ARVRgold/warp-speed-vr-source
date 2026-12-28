@@ -1,0 +1,33 @@
+{
+ "materials": [
+  {
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 1,
+   "roughness": 0.45,
+   "doubleSided": true,
+   "alphaMode": "OPAQUE",
+   "baseColor": "shieldgrenade-0-baseColor.png",
+   "normal": "shieldgrenade-0-normal.png",
+   "metallicMap": "shieldgrenade-0-metallic.png",
+   "occlusion": "shieldgrenade-0-occlusion.png",
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emission": "shieldgrenade-0-emission.png",
+   "emissionStrength": 1.4,
+   "occlusionStrength": 1.0
+  }
+ ],
+ "parts": [
+  "Body"
+ ],
+ "generator": "tools/speed-models/build_melee_and_grenades.py",
+ "description": "Hexagonal punk-tech shield emitter grenade: ribbed dark-steel caps, six armoured struts around a glowing cyan/volt honeycomb core, knurled crimson activation ring, status LEDs, spoon lever."
+}

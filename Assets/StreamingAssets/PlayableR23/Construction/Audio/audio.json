@@ -1,0 +1,202 @@
+{
+  "cues": [
+    {
+      "kind": "build_place",
+      "file": "build_place_0.wav",
+      "source": "res://assets/audio/reference099/isolated_build_place_00.wav",
+      "sha256": "155092b03fd308d8f6566936cc9ff89971ed45a9c9e14e1f36cfeee783abfc5a"
+    },
+    {
+      "kind": "build_place",
+      "file": "build_place_1.wav",
+      "source": "res://assets/audio/reference099/isolated_build_place_01.wav",
+      "sha256": "521e834fe508537a1b2995bf5a5969f61d7723a0b92f0c2799354684b7ecc79b"
+    },
+    {
+      "kind": "build_break",
+      "file": "build_break_0.wav",
+      "source": "generated: campaign/tmp/AUDIO20/synth_build_break.py (r20 AUDIO20, CC0)",
+      "sha256": "3de0666aa363978709b5c9f73c811b0e6d7229cad93401480fa324021aa23096"
+    },
+    {
+      "kind": "build_break",
+      "file": "build_break_1.wav",
+      "source": "generated: campaign/tmp/AUDIO20/synth_build_break.py (r20 AUDIO20, CC0)",
+      "sha256": "998e1df3cc179a89192486d3d575421603dce66fa3f42d8a216109f4acf6933d"
+    },
+    {
+      "kind": "build_break",
+      "file": "build_break_2.wav",
+      "source": "generated: campaign/tmp/AUDIO20/synth_build_break.py (r20 AUDIO20, CC0)",
+      "sha256": "9559c8220ac52f9fbd3591c3e7a3876041da6878608a8e953324390ef0129640"
+    },
+    {
+      "kind": "build_lightning",
+      "file": "build_lightning_0.wav",
+      "source": "res://assets/audio/reference099/isolated_build_lightning_00.wav",
+      "sha256": "8bf8e4add8296eb811de45c1dbfc15ad3313643eba989710b696c8873f5acf7c"
+    },
+    {
+      "kind": "build_place_t0_floor",
+      "file": "build_place_t0_floor_0.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "b23c3687e20f7fb87d1f841167921b2932cc57df1da1be1d03ecc315fd90398b"
+    },
+    {
+      "kind": "build_place_t0_floor",
+      "file": "build_place_t0_floor_1.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "5bda917e8115b98592fab4ce1a2aa509618d06b3576ff31b06a972e973d39441"
+    },
+    {
+      "kind": "build_place_t0_floor",
+      "file": "build_place_t0_floor_2.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "11f8513ac942ba770293193067a61e45e7b037234f66287df40bfa56fd81a0cb"
+    },
+    {
+      "kind": "build_place_t0_wall",
+      "file": "build_place_t0_wall_0.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "d3c91a1097c2ca8d93a379e6dba22af16b4fb34c2520481b9c5b416fc5274416"
+    },
+    {
+      "kind": "build_place_t0_wall",
+      "file": "build_place_t0_wall_1.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "a56aac9ec505491a02b9c6ea2cd32a6df51d50941f3f07a300a32c4ae3f365ff"
+    },
+    {
+      "kind": "build_place_t0_wall",
+      "file": "build_place_t0_wall_2.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "9330d3c610a14dad4be5d5e05aa6588006ad15361c29f11ffe0f901ba194043a"
+    },
+    {
+      "kind": "build_place_t0_small",
+      "file": "build_place_t0_small_0.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "c7a3f6935d7bba6bc49d09392d0a557d2a1c9684162d2e0ccffc129930ec454c"
+    },
+    {
+      "kind": "build_place_t0_small",
+      "file": "build_place_t0_small_1.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "276396635410c4add4203996be3d4b97f60203e7ab391d9f841057d4b8cb2bac"
+    },
+    {
+      "kind": "build_place_t0_small",
+      "file": "build_place_t0_small_2.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "ba949966ecd87676e9e97e339ca18b73d89921a3f0fd29540cb3b981fc8930a7"
+    },
+    {
+      "kind": "build_place_t1_floor",
+      "file": "build_place_t1_floor_0.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "1bc69d6a71dde014b2f0e6be9587de193f4165b00cfae5890356afc29a94d46b"
+    },
+    {
+      "kind": "build_place_t1_floor",
+      "file": "build_place_t1_floor_1.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "d1af65adb061eb474f944b6bf55cb718b3ac761556b19ca9666b7eda8e77bc11"
+    },
+    {
+      "kind": "build_place_t1_floor",
+      "file": "build_place_t1_floor_2.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "c5af31da337e2db6f3a09079488fd84c0999c7e8938e4b98c30378a28819d235"
+    },
+    {
+      "kind": "build_place_t1_wall",
+      "file": "build_place_t1_wall_0.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "4fd279906c2fd34f45e2216a299d56213049893e55013907b3ba04be7e8a6127"
+    },
+    {
+      "kind": "build_place_t1_wall",
+      "file": "build_place_t1_wall_1.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "55cbb84834a65b0d1b6f492df92c5b157802b72510ab2cc45b1843907791ec35"
+    },
+    {
+      "kind": "build_place_t1_wall",
+      "file": "build_place_t1_wall_2.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "71a95644d87fe9683ac2dfaf6c6a9f1837349199bd1c775cbe24841c3cfe2730"
+    },
+    {
+      "kind": "build_place_t1_small",
+      "file": "build_place_t1_small_0.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "f328209f0e5011e9f42bd329e2259537df96e042432028cb07980ca454f9a216"
+    },
+    {
+      "kind": "build_place_t1_small",
+      "file": "build_place_t1_small_1.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "4e81a1608bfa13555d60f4bd4ce6c367157a59350941feeaf6fb5f9d3f11078c"
+    },
+    {
+      "kind": "build_place_t1_small",
+      "file": "build_place_t1_small_2.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "c3565be7c6410d1b6b581e12330ed9c49453755f1e8af20c6e737aa07c0f815f"
+    },
+    {
+      "kind": "build_place_t2_floor",
+      "file": "build_place_t2_floor_0.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "ed48052973553e830614735c7b16086c06f7992cd685a184f856cddee8bfc9c8"
+    },
+    {
+      "kind": "build_place_t2_floor",
+      "file": "build_place_t2_floor_1.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "c2f9a92fd8082437d01aa468a82b69af4ab587ec30372f7d9d014daeb0f0da91"
+    },
+    {
+      "kind": "build_place_t2_floor",
+      "file": "build_place_t2_floor_2.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "9b60f0e0413b04e69eb5f38bb1a2fb95c371d32b85e3650e0edf9b33d586aded"
+    },
+    {
+      "kind": "build_place_t2_wall",
+      "file": "build_place_t2_wall_0.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "12117ebed96307e1d182e39b9d9f509ba953b342294299c389657f9a93965822"
+    },
+    {
+      "kind": "build_place_t2_wall",
+      "file": "build_place_t2_wall_1.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "eca07ad9df7faebb5df10520f5a3c6838d94a92b81ab4347c50d0562145b09d7"
+    },
+    {
+      "kind": "build_place_t2_wall",
+      "file": "build_place_t2_wall_2.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "be48413eab88a1f76621722035d232c84cb16f2e4fdfb819a0946363042a185c"
+    },
+    {
+      "kind": "build_place_t2_small",
+      "file": "build_place_t2_small_0.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "e190f0603014227f00d42760efd6511e21d04a69f249500e3e0d5964cd67e3ad"
+    },
+    {
+      "kind": "build_place_t2_small",
+      "file": "build_place_t2_small_1.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "7c8ea5166429295c1f4fe5db69a7ad5a875c18d339e6684a3d5a3d6f0ec11323"
+    },
+    {
+      "kind": "build_place_t2_small",
+      "file": "build_place_t2_small_2.wav",
+      "source": "generated: tools/speed-audio/build_v020_build_place.py (Warp Speed 0.2.0, CC0)",
+      "sha256": "23489fa77940f8f1bd1af94b8fa067039747992a0bd09c0df86b368d52cbed95"
+    }
+  ]
+}

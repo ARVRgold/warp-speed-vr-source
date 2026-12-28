@@ -1,0 +1,10 @@
+Original procedural sound, Warp Speed 0.2.0 (2026-12-13). Not sampled from any game, recording or sound library.
+Generator: tools/speed-audio/build_v020_gun_audio.py (deterministic numpy synthesis: noise, transients, filtered bodies, modal clicks; dedicated CC0).
+Each file is seeded from the first 8 bytes (little-endian) of sha256("v020gun:" + its generator key, listed below); a re-run reproduces it byte for byte.
+Files covered by this record:
+  Explosives/grenade_throw-0.wav  key "Explosives/grenade_throw-0.wav"  seed 2941780859400559475  sha256 3df54673b709d4f4cf9148c9fbd6f53b572612aef31e20cfd1dd32b51ab1c98b
+  Explosives/frag_blast-0.wav  key "Explosives/frag_blast-0.wav"  seed 3768324669259324411  sha256 d64f897132ca4c10239bb941a454aa35b0d026231c3d5c453e57110a0a23deb3
+  Explosives/zone_bloom-0.wav  key "Explosives/zone_bloom-0.wav"  seed 11683140874703571754  sha256 c3b57ae8042a78ed147a8a3029af1e14772f15d032d359548499dcc181b00fc7
+  Explosives/zone_arm-0.wav  key "Explosives/zone_arm-0.wav"  seed 10575237578321803422  sha256 968946ddccb61300e29038063c4ee87ae160f0545aa7143f78c86008d4688a72
+  Explosives/shield-pulse.wav  key "Explosives/shield-pulse.wav"  seed 13476808379212298390  sha256 fc990ee98faeb51894bd19a3ed2dd8191d9d563a226f5ac66a18b6e8ea0a3341
+These replace earlier cues whose record said "Locally sampled Population: One". Full list of regenerated files: HandsWeapons/v020-procedural-audio-ATTRIBUTION.txt.

@@ -1,0 +1,10 @@
+Warp Speed - player characters
+
+All 35 characters in this folder (meshes and textures) are original procedural work made for this project:
+31 mascots (sourceIndex 0 to 30, tools/speed-models/build_v030_mascots.py) and the four bosses (31 to 34). No
+third-party geometry or textures apart from the glove below.
+
+Articulated VR hand / glove base mesh and UV layout (preview-menu-left/right.meshbin and
+HandsWeapons/left|right.meshbin): Godot XR Tools "Hand_Glove_low" by DigitalN8m4r3
+(Miodrag Sejic), CC0-1.0 (assets) / MIT (repository),
+https://github.com/GodotVR/godot-xr-tools. Each skin paints its glove material on that UV.

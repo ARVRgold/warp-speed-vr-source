@@ -1,0 +1,4 @@
+SHIELD GRENADE (shieldgrenade): Original SPEED procedural model (tools/speed-models/build_melee_and_grenades.py).
+Hexagonal punk-tech shield emitter grenade: ribbed dark-steel caps, six armoured struts around a glowing cyan/volt honeycomb core, knurled crimson activation ring, status LEDs, spoon lever.
+Geometry, UV atlas and every texture map (base colour, normal, metallic/smoothness, occlusion, emission) are generated entirely from code in this repository; no third-party mesh, scan, photo or texture data is used.
+Fitted to the existing gameplay datums (grip, blade base/tip, collider and bounds) so physics and hand fit are unchanged.

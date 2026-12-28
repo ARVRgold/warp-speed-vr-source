@@ -1,0 +1,27 @@
+{
+  "origin": "Warp Speed 0.2.0 original work. No third-party game art, mesh or texture bytes. Replaces the R23 provenance that recorded the Godot source PNG (old copy kept outside StreamingAssets in campaign/speed/v020/assets/backup/construction-provenance.json.bak).",
+  "panel_texture": {
+    "file": "build_panel_user.png",
+    "sha256": "428a3e15f7c5403c628880af35f650d9678f4f5beb5302ba073c71585ed81188",
+    "made_by": "tools/speed-branding/build_branding.py",
+    "made_by_sha256": "47cd6378e6232d8727bfffe70d8811b5d05b544c3fc1197e0aa2b21c9a7122fb"
+  },
+  "frame_art": {
+    "code": "Assets/Ashfall/Integration/Playable/Activities/V020BuildArt.cs",
+    "code_sha256": "65148bfe5189115fc2c1fcc9ff59e7459d8e05d84ce34799a5a74167e3b4dc06",
+    "what": "Square-tube scrap frame (9 cm tube, 1.5 cm proud) around each build box's large faces, diagonal brace on walls; runtime-generated rust/steel texture; tinted by the existing tier/damage/flash property block. No colliders; build colliders, health and timings unchanged."
+  },
+  "material": {
+    "albedo": "white",
+    "metallic": 0.6,
+    "roughness": 0.78,
+    "emission": false
+  },
+  "health": {
+    "wall": 180,
+    "floor": 140,
+    "ramp": 160
+  },
+  "collapseStepSeconds": 0.3,
+  "audio": "Audio/ is procedural CC0 (see Audio/audio_reference099_ATTRIBUTION.txt); not changed by 0.2.0 item 15."
+}

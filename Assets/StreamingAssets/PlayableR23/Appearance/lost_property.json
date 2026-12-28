@@ -1,0 +1,71 @@
+{
+ "version": 1,
+ "id": "lost_property",
+ "label": "Lost Property",
+ "sourceIndex": 37,
+ "eyeToShoulder": 0.18,
+ "bodyRear": 0.06,
+ "gloveMaterialIndex": 1,
+ "leftWrist": [
+  0.001026332217453563,
+  0.022985152075430573,
+  -0.05350169563455417
+ ],
+ "rightWrist": [
+  -0.001026332217453563,
+  0.022985152075430573,
+  -0.05350169563455417
+ ],
+ "stabilizePreviewLegs": true,
+ "chestplateFollowsJacket": true,
+ "materials": [
+  {
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 1,
+   "roughness": 1,
+   "doubleSided": false,
+   "baseColor": "lost_property-body-baseColor.png",
+   "normal": "lost_property-body-normal.png",
+   "metallicMap": "lost_property-body-metallic.png",
+   "occlusion": "lost_property-body-occlusion.png",
+   "emission": "lost_property-body-emission.png",
+   "emissionColor": [
+    1,
+    1,
+    1
+   ],
+   "emissionEnergy": 2.2,
+   "normalScale": 1.0,
+   "occlusionStrength": 1
+  },
+  {
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 1,
+   "roughness": 1,
+   "doubleSided": false,
+   "baseColor": "lost_property-glove-baseColor.png",
+   "normal": "lost_property-glove-normal.png",
+   "metallicMap": "lost_property-glove-metallic.png",
+   "occlusion": "lost_property-glove-occlusion.png",
+   "emission": "",
+   "emissionColor": [
+    0,
+    0,
+    0
+   ],
+   "emissionEnergy": 1.0,
+   "normalScale": 1.0,
+   "occlusionStrength": 1
+  }
+ ]
+}

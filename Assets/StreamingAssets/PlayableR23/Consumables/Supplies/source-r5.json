@@ -1,0 +1,66 @@
+{
+  "origin": "Original Warp Speed 0.2.0 art. Geometry and textures are generated procedurally by tools/speed-items (Python) on the shared gunskins fine-bake pipeline. No Godot ASHFALL or other third-party mesh, texture or reference was used.",
+  "replaces": "The R23/R24 items recreated from another game (soda can, protein shaker, banana, ammo boxes with gun glyphs, builds blocks, tactical backpack); old files are kept outside the build in campaign/speed/v020/assets/backup.",
+  "format": "meshbin magic 0x52323346 (R23VRConsumables.FineMagic, loader V020FineItems.cs): parts with position, normal, tangent, uv, metal; embedded albedo (RGB+AO) and surface (normal+smoothness) PNGs.",
+  "tools_sha256": {
+    "build_consumables.py": "ff2c9821bcf39cbba2471e364f1448586d46248e0a0a8928e370f82685ebe8aa",
+    "build_supplies.py": "60961e6dc8ab3e7ac91c017836e8f05e77c81e36474e885bc7b5b11f478ce0c5",
+    "geo.py": "f25578a37a91983b3bbbd1014b77a3207c70df2a3d2ed9610005c08f9963ea0b",
+    "icons.py": "c78f113854dd93bc17186d63605d8396b6ec618b9ebc634d611263431708ed76",
+    "itemio.py": "558df8c22a49ee1a483c101569372740bedb281605de06574e784527b6f9bd7e",
+    "itemkit.py": "cf0552b307f20c326effdfd37e27c9b8b730fd5c7256e14908237c821c0499e5",
+    "itempaint.py": "63fea13d632d8d31933bed21095d2bfad14aa22a80ce2668ee7912f5c5b7ea91"
+  },
+  "note": "File name kept from R5 to avoid asset churn; content describes the 0.2.0 supplies.",
+  "items": [
+    {
+      "id": "pistol",
+      "display": "PISTOL ROUNDS",
+      "builder": "tools/speed-items/build_supplies.py",
+      "meshbin_sha256": "692b73e8ff2e023d87ac52ef9d42c8ee3369be5bf91a316f8ce1028d60628c7f",
+      "json_sha256": "3946846415ad79f7b2ffd2bfdc9377a71ef3e0826e28050c98cf19e9b7ab2bec"
+    },
+    {
+      "id": "smg",
+      "display": "SMG ROUNDS",
+      "builder": "tools/speed-items/build_supplies.py",
+      "meshbin_sha256": "1063f1d6a53aa14dc0f9e60e452444bf9e6d7b8ab8f3f955c41e98fb6fe8192d",
+      "json_sha256": "3946846415ad79f7b2ffd2bfdc9377a71ef3e0826e28050c98cf19e9b7ab2bec"
+    },
+    {
+      "id": "rifle",
+      "display": "RIFLE ROUNDS",
+      "builder": "tools/speed-items/build_supplies.py",
+      "meshbin_sha256": "f87ef2982c0e4a175bb89a62382f1b7b607fec71b0dfe6fb2337a98d47772d73",
+      "json_sha256": "3946846415ad79f7b2ffd2bfdc9377a71ef3e0826e28050c98cf19e9b7ab2bec"
+    },
+    {
+      "id": "shells",
+      "display": "BUCKSHOT",
+      "builder": "tools/speed-items/build_supplies.py",
+      "meshbin_sha256": "781f9b6445d4ed9ffa35b8d7e3fc84d706a3ba884a5e78ee485dd5ea5c04716a",
+      "json_sha256": "3946846415ad79f7b2ffd2bfdc9377a71ef3e0826e28050c98cf19e9b7ab2bec"
+    },
+    {
+      "id": "sniper",
+      "display": "SNIPER ROUNDS",
+      "builder": "tools/speed-items/build_supplies.py",
+      "meshbin_sha256": "ff1e37bc1be557a77f995098d23b005e4bf586226743e20dc6d79cab3f5d6103",
+      "json_sha256": "3946846415ad79f7b2ffd2bfdc9377a71ef3e0826e28050c98cf19e9b7ab2bec"
+    },
+    {
+      "id": "builds",
+      "display": "SCRAP BUNDLE",
+      "builder": "tools/speed-items/build_supplies.py",
+      "meshbin_sha256": "a4f8195052240f8a63c1f83d42bf7a6cd982569b4f120981d4e85006f8ac9ccf",
+      "json_sha256": "3946846415ad79f7b2ffd2bfdc9377a71ef3e0826e28050c98cf19e9b7ab2bec"
+    },
+    {
+      "id": "backpack",
+      "display": "STASH PACK +1 SLOT",
+      "builder": "tools/speed-items/build_supplies.py",
+      "meshbin_sha256": "623f971144e949a30cc152c2a053d6e57d4cb0bc8bc9a9def1e66907eab6e53e",
+      "json_sha256": "3946846415ad79f7b2ffd2bfdc9377a71ef3e0826e28050c98cf19e9b7ab2bec"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "version": 1,
+ "id": "turbo_ghost",
+ "label": "Turbo Ghost",
+ "sourceIndex": 26,
+ "eyeToShoulder": 0.18,
+ "bodyRear": 0.06,
+ "gloveMaterialIndex": 1,
+ "leftWrist": [
+  0.001026332217453563,
+  0.022985152075430573,
+  -0.05350169563455417
+ ],
+ "rightWrist": [
+  -0.001026332217453563,
+  0.022985152075430573,
+  -0.05350169563455417
+ ],
+ "stabilizePreviewLegs": true,
+ "chestplateFollowsJacket": true,
+ "materials": [
+  {
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 1,
+   "roughness": 1,
+   "doubleSided": false,
+   "baseColor": "turbo_ghost-body-baseColor.png",
+   "normal": "turbo_ghost-body-normal.png",
+   "metallicMap": "turbo_ghost-body-metallic.png",
+   "occlusion": "turbo_ghost-body-occlusion.png",
+   "emission": "turbo_ghost-body-emission.png",
+   "emissionColor": [
+    1,
+    1,
+    1
+   ],
+   "emissionEnergy": 2.4,
+   "normalScale": 1.0,
+   "occlusionStrength": 1
+  },
+  {
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 1,
+   "roughness": 1,
+   "doubleSided": false,
+   "baseColor": "turbo_ghost-glove-baseColor.png",
+   "normal": "turbo_ghost-glove-normal.png",
+   "metallicMap": "turbo_ghost-glove-metallic.png",
+   "occlusion": "turbo_ghost-glove-occlusion.png",
+   "emission": "",
+   "emissionColor": [
+    0,
+    0,
+    0
+   ],
+   "emissionEnergy": 1.0,
+   "normalScale": 1.0,
+   "occlusionStrength": 1
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "version": 1,
+ "id": "roadie",
+ "label": "Roadie",
+ "sourceIndex": 35,
+ "eyeToShoulder": 0.18,
+ "bodyRear": 0.06,
+ "gloveMaterialIndex": 1,
+ "leftWrist": [
+  0.001026332217453563,
+  0.022985152075430573,
+  -0.05350169563455417
+ ],
+ "rightWrist": [
+  -0.001026332217453563,
+  0.022985152075430573,
+  -0.05350169563455417
+ ],
+ "stabilizePreviewLegs": true,
+ "chestplateFollowsJacket": true,
+ "materials": [
+  {
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 1,
+   "roughness": 1,
+   "doubleSided": false,
+   "baseColor": "roadie-body-baseColor.png",
+   "normal": "roadie-body-normal.png",
+   "metallicMap": "roadie-body-metallic.png",
+   "occlusion": "roadie-body-occlusion.png",
+   "emission": "roadie-body-emission.png",
+   "emissionColor": [
+    1,
+    1,
+    1
+   ],
+   "emissionEnergy": 2.6,
+   "normalScale": 1.0,
+   "occlusionStrength": 1
+  },
+  {
+   "color": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "metallic": 1,
+   "roughness": 1,
+   "doubleSided": false,
+   "baseColor": "roadie-glove-baseColor.png",
+   "normal": "roadie-glove-normal.png",
+   "metallicMap": "roadie-glove-metallic.png",
+   "occlusion": "roadie-glove-occlusion.png",
+   "emission": "",
+   "emissionColor": [
+    0,
+    0,
+    0
+   ],
+   "emissionEnergy": 1.0,
+   "normalScale": 1.0,
+   "occlusionStrength": 1
+  }
+ ]
+}

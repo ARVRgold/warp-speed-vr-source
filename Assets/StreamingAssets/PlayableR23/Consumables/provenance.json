@@ -1,0 +1,37 @@
+{
+  "origin": "Original Warp Speed 0.2.0 art. Geometry and textures are generated procedurally by tools/speed-items (Python) on the shared gunskins fine-bake pipeline. No Godot ASHFALL or other third-party mesh, texture or reference was used.",
+  "replaces": "The R23/R24 items recreated from another game (soda can, protein shaker, banana, ammo boxes with gun glyphs, builds blocks, tactical backpack); old files are kept outside the build in campaign/speed/v020/assets/backup.",
+  "format": "meshbin magic 0x52323346 (R23VRConsumables.FineMagic, loader V020FineItems.cs): parts with position, normal, tangent, uv, metal; embedded albedo (RGB+AO) and surface (normal+smoothness) PNGs.",
+  "tools_sha256": {
+    "build_consumables.py": "ff2c9821bcf39cbba2471e364f1448586d46248e0a0a8928e370f82685ebe8aa",
+    "build_supplies.py": "60961e6dc8ab3e7ac91c017836e8f05e77c81e36474e885bc7b5b11f478ce0c5",
+    "geo.py": "f25578a37a91983b3bbbd1014b77a3207c70df2a3d2ed9610005c08f9963ea0b",
+    "icons.py": "c78f113854dd93bc17186d63605d8396b6ec618b9ebc634d611263431708ed76",
+    "itemio.py": "558df8c22a49ee1a483c101569372740bedb281605de06574e784527b6f9bd7e",
+    "itemkit.py": "cf0552b307f20c326effdfd37e27c9b8b730fd5c7256e14908237c821c0499e5",
+    "itempaint.py": "63fea13d632d8d31933bed21095d2bfad14aa22a80ce2668ee7912f5c5b7ea91"
+  },
+  "items": [
+    {
+      "id": "banana",
+      "display": "STITCH ROLL",
+      "builder": "tools/speed-items/build_consumables.py",
+      "meshbin_sha256": "be03f0508413cfb84472f6544834ac52cc26281ad7dc59193dc767edd846269a",
+      "json_sha256": "7e9785a3bb0c113a893202d8129d81f1086d7addc054289744474a1b75426dea"
+    },
+    {
+      "id": "soda",
+      "display": "NERVE JAR",
+      "builder": "tools/speed-items/build_consumables.py",
+      "meshbin_sha256": "847eb284a7f98032933239e3add2f0833c3c83c015a2e087003a04838ea99111",
+      "json_sha256": "16bdcefa29fd4f59eb188efd8911f5479610eae971964a8a83a804d62ec06b5e"
+    },
+    {
+      "id": "shaker",
+      "display": "WAR PAINT",
+      "builder": "tools/speed-items/build_consumables.py",
+      "meshbin_sha256": "21ab5851ecfd669f67cba7d4f04c4b499cbf60db08f1c2666c4b94f8423bf9c6",
+      "json_sha256": "efaa0b132449e3d95276b3a35694ee2f1e786bad40ec57f78748342d88ec9308"
+    }
+  ]
+}
