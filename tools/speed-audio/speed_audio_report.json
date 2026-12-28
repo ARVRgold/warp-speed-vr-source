@@ -1,0 +1,398 @@
+[
+ {
+  "file": "Assets/Ashfall/Integration/Playable/UI/Resources/R26MatchStart.wav",
+  "sr": 48000,
+  "ch": 2,
+  "frames": 153600,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -19.36,
+  "lufs": -16.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/Branding/startup-sting.wav",
+  "sr": 48000,
+  "ch": 2,
+  "frames": 124800,
+  "peak_dbfs": -2.61,
+  "rms_dbfs": -18.81,
+  "lufs": -16.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/1911-audio-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -22.79,
+  "lufs": -18.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/audio/akm-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -20.54,
+  "lufs": -17.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/audio/cx4-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -24.23,
+  "lufs": -19.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/audio/magnum-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -20.43,
+  "lufs": -17.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/audio/mk18-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -21.91,
+  "lufs": -18.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/audio/mp5-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -23.33,
+  "lufs": -19.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/audio/mp9-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -23.35,
+  "lufs": -19.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/audio/p90-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -23.88,
+  "lufs": -19.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/audio/px4-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -23.06,
+  "lufs": -19.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/audio/spr-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -22.52,
+  "lufs": -18.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/audio/ump-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -23.38,
+  "lufs": -19.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/awp-source-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 197040,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -19.01,
+  "lufs": -16.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/dt11-recoil-0631-shot.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -17.4,
+  "lufs": -16.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/dual-matadors-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.63,
+  "rms_dbfs": -19.1,
+  "lufs": -16.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/dual-uzis-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -23.14,
+  "lufs": -19.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/fal-audio-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -19.7,
+  "lufs": -17.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/m1014-audio-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -18.71,
+  "lufs": -16.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/m60-source-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -20.48,
+  "lufs": -17.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/rfb-audio-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -20.74,
+  "lufs": -17.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/s85-audio-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -18.89,
+  "lufs": -16.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/smaw-launch.wav",
+  "sr": 32000,
+  "ch": 1,
+  "frames": 32000,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -15.99,
+  "lufs": -18.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/HandsWeapons/tec9-audio-shot-0.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 161519,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -24.13,
+  "lufs": -19.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/Soundscape/combat.wav",
+  "sr": 48000,
+  "ch": 2,
+  "frames": 1920000,
+  "peak_dbfs": -7.07,
+  "rms_dbfs": -21.14,
+  "lufs": -19.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/Soundscape/creak_00.wav",
+  "sr": 32000,
+  "ch": 1,
+  "frames": 54400,
+  "peak_dbfs": -4.0,
+  "rms_dbfs": -17.12,
+  "lufs": -17.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/Soundscape/creak_01.wav",
+  "sr": 32000,
+  "ch": 1,
+  "frames": 54400,
+  "peak_dbfs": -4.0,
+  "rms_dbfs": -17.17,
+  "lufs": -17.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/Soundscape/creak_02.wav",
+  "sr": 32000,
+  "ch": 1,
+  "frames": 54400,
+  "peak_dbfs": -4.0,
+  "rms_dbfs": -16.8,
+  "lufs": -17.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/Soundscape/exploration.wav",
+  "sr": 48000,
+  "ch": 2,
+  "frames": 1920000,
+  "peak_dbfs": -8.14,
+  "rms_dbfs": -22.44,
+  "lufs": -21.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/Soundscape/extraction.wav",
+  "sr": 48000,
+  "ch": 2,
+  "frames": 1920000,
+  "peak_dbfs": -8.55,
+  "rms_dbfs": -21.84,
+  "lufs": -20.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/Soundscape/turbine_00.wav",
+  "sr": 32000,
+  "ch": 1,
+  "frames": 192000,
+  "peak_dbfs": -8.01,
+  "rms_dbfs": -18.68,
+  "lufs": -21.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/Soundscape/wind_00.wav",
+  "sr": 32000,
+  "ch": 1,
+  "frames": 256000,
+  "peak_dbfs": -6.85,
+  "rms_dbfs": -22.07,
+  "lufs": -21.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/boost_pad.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 60000,
+  "peak_dbfs": -2.68,
+  "rms_dbfs": -16.23,
+  "lufs": -15.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/boost_pickup.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 43200,
+  "peak_dbfs": -1.57,
+  "rms_dbfs": -16.66,
+  "lufs": -15.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/fpv_buzz.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 96000,
+  "peak_dbfs": -11.03,
+  "rms_dbfs": -19.8,
+  "lufs": -18.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/fpv_explode.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 153600,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -14.76,
+  "lufs": -16.01
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/fpv_launch.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 81600,
+  "peak_dbfs": -4.02,
+  "rms_dbfs": -17.2,
+  "lufs": -16.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/ground_drone_deploy.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 76800,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -14.38,
+  "lufs": -16.02
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/ground_drone_fire.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 52800,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -16.44,
+  "lufs": -14.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/kill_rush.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 76800,
+  "peak_dbfs": -2.64,
+  "rms_dbfs": -14.29,
+  "lufs": -15.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/killstreak_ready.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 100800,
+  "peak_dbfs": -7.13,
+  "rms_dbfs": -17.16,
+  "lufs": -15.5
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/skyroad_harden.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 52800,
+  "peak_dbfs": -1.5,
+  "rms_dbfs": -18.8,
+  "lufs": -16.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/uav_launch.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 124800,
+  "peak_dbfs": -4.27,
+  "rms_dbfs": -17.97,
+  "lufs": -17.0
+ },
+ {
+  "file": "Assets/StreamingAssets/PlayableR23/SpeedAudio/uav_ping.wav",
+  "sr": 48000,
+  "ch": 1,
+  "frames": 115200,
+  "peak_dbfs": -5.17,
+  "rms_dbfs": -18.6,
+  "lufs": -18.0
+ }
+]

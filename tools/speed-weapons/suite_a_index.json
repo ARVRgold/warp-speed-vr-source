@@ -1,0 +1,271 @@
+{
+ "version": 1,
+ "suite": "A",
+ "wave": "3D",
+ "note": "Skin entries for WeaponSkins/index.json: append each \"skins\" entry to the profile row with the same id (rows keep their arts/offsets; these entries carry their own per-skin \"file\"). triangles/vertices/slots/bytes/atlas_px_per_mm/texture_size are audit fields, not index fields.",
+ "profiles": [
+  {
+   "id": "mk18",
+   "skins": [
+    {
+     "id": "riot",
+     "label": "RIOT",
+     "file": "mk18-riot.skinbin",
+     "albedo": "mk18-riot-albedo.png",
+     "surface": "mk18-riot-surface.png",
+     "astc": "mk18-riot.r26t",
+     "proxy": "mk18-riot-proxy.r26t",
+     "crc": [
+      1166939553,
+      1403771458
+     ]
+    }
+   ],
+   "triangles": 31613,
+   "vertices": 23159,
+   "slots": {
+    "mk18#0": {
+     "vertices": 17993,
+     "triangles": 24153
+    },
+    "mk18#1": {
+     "vertices": 0,
+     "triangles": 0
+    },
+    "mk18#2": {
+     "vertices": 0,
+     "triangles": 0
+    },
+    "mk18#3": {
+     "vertices": 0,
+     "triangles": 0
+    },
+    "mk18#4": {
+     "vertices": 0,
+     "triangles": 0
+    },
+    "mk18#5": {
+     "vertices": 0,
+     "triangles": 0
+    },
+    "mk18#6": {
+     "vertices": 4860,
+     "triangles": 7228
+    },
+    "mk18#7": {
+     "vertices": 306,
+     "triangles": 232
+    }
+   },
+   "bytes": {
+    "mk18-riot.skinbin": 1583796,
+    "mk18-riot-albedo.png": 2728545,
+    "mk18-riot-surface.png": 4257438,
+    "mk18-riot.r26t": 6087488,
+    "mk18-riot-proxy.r26t": 43784
+   },
+   "atlas_px_per_mm": 1.633,
+   "texture_size": 2048
+  },
+  {
+   "id": "rfb",
+   "skins": [
+    {
+     "id": "phantom",
+     "label": "PHANTOM",
+     "file": "rfb-phantom.skinbin",
+     "albedo": "rfb-phantom-albedo.png",
+     "surface": "rfb-phantom-surface.png",
+     "astc": "rfb-phantom.r26t",
+     "proxy": "rfb-phantom-proxy.r26t",
+     "crc": [
+      756145181,
+      4124845280
+     ]
+    }
+   ],
+   "triangles": 24243,
+   "vertices": 17355,
+   "slots": {
+    "rfb#0": {
+     "vertices": 12253,
+     "triangles": 16847
+    },
+    "rfb#1": {
+     "vertices": 4832,
+     "triangles": 7180
+    },
+    "rfb#2": {
+     "vertices": 270,
+     "triangles": 216
+    }
+   },
+   "bytes": {
+    "rfb-phantom.skinbin": 1193445,
+    "rfb-phantom-albedo.png": 3073041,
+    "rfb-phantom-surface.png": 3579185,
+    "rfb-phantom.r26t": 6087488,
+    "rfb-phantom-proxy.r26t": 43784
+   },
+   "atlas_px_per_mm": 1.645,
+   "texture_size": 2048
+  },
+  {
+   "id": "ump",
+   "skins": [
+    {
+     "id": "anarchy",
+     "label": "ANARCHY",
+     "file": "ump-anarchy.skinbin",
+     "albedo": "ump-anarchy-albedo.png",
+     "surface": "ump-anarchy-surface.png",
+     "astc": "ump-anarchy.r26t",
+     "proxy": "ump-anarchy-proxy.r26t",
+     "crc": [
+      2336903243,
+      632224441
+     ]
+    }
+   ],
+   "triangles": 46246,
+   "vertices": 31195,
+   "slots": {
+    "ump#0": {
+     "vertices": 23121,
+     "triangles": 34153
+    },
+    "ump#1": {
+     "vertices": 6332,
+     "triangles": 9521
+    },
+    "ump#2": {
+     "vertices": 646,
+     "triangles": 960
+    },
+    "ump#3": {
+     "vertices": 816,
+     "triangles": 1224
+    },
+    "ump#4": {
+     "vertices": 280,
+     "triangles": 388
+    }
+   },
+   "bytes": {
+    "ump-anarchy.skinbin": 2177199,
+    "ump-anarchy-albedo.png": 3050790,
+    "ump-anarchy-surface.png": 4866038,
+    "ump-anarchy.r26t": 6087488,
+    "ump-anarchy-proxy.r26t": 43784
+   },
+   "atlas_px_per_mm": 2.085,
+   "texture_size": 2048
+  },
+  {
+   "id": "mp5",
+   "skins": [
+    {
+     "id": "static",
+     "label": "STATIC",
+     "file": "mp5-static.skinbin",
+     "albedo": "mp5-static-albedo.png",
+     "surface": "mp5-static-surface.png",
+     "astc": "mp5-static.r26t",
+     "proxy": "mp5-static-proxy.r26t",
+     "crc": [
+      3728679811,
+      2123081232
+     ]
+    }
+   ],
+   "triangles": 44424,
+   "vertices": 30132,
+   "slots": {
+    "mp5#0": {
+     "vertices": 9163,
+     "triangles": 13188
+    },
+    "mp5#1": {
+     "vertices": 0,
+     "triangles": 0
+    },
+    "mp5#2": {
+     "vertices": 7324,
+     "triangles": 9960
+    },
+    "mp5#3": {
+     "vertices": 1121,
+     "triangles": 1653
+    },
+    "mp5#4": {
+     "vertices": 7406,
+     "triangles": 11766
+    },
+    "mp5#5": {
+     "vertices": 4458,
+     "triangles": 6877
+    },
+    "mp5#6": {
+     "vertices": 660,
+     "triangles": 980
+    }
+   },
+   "bytes": {
+    "mp5-static.skinbin": 2100097,
+    "mp5-static-albedo.png": 3144490,
+    "mp5-static-surface.png": 4738069,
+    "mp5-static.r26t": 6087488,
+    "mp5-static-proxy.r26t": 43784
+   },
+   "atlas_px_per_mm": 2.08,
+   "texture_size": 2048
+  },
+  {
+   "id": "mp9",
+   "skins": [
+    {
+     "id": "volt",
+     "label": "VOLT",
+     "file": "mp9-volt.skinbin",
+     "albedo": "mp9-volt-albedo.png",
+     "surface": "mp9-volt-surface.png",
+     "astc": "mp9-volt.r26t",
+     "proxy": "mp9-volt-proxy.r26t",
+     "crc": [
+      2886930732,
+      4288359445
+     ]
+    }
+   ],
+   "triangles": 32086,
+   "vertices": 22809,
+   "slots": {
+    "mp9#0": {
+     "vertices": 15868,
+     "triangles": 22214
+    },
+    "mp9#1": {
+     "vertices": 3905,
+     "triangles": 5788
+    },
+    "mp9#2": {
+     "vertices": 1204,
+     "triangles": 1540
+    },
+    "mp9#3": {
+     "vertices": 1832,
+     "triangles": 2544
+    }
+   },
+   "bytes": {
+    "mp9-volt.skinbin": 1571188,
+    "mp9-volt-albedo.png": 2965725,
+    "mp9-volt-surface.png": 4396146,
+    "mp9-volt.r26t": 6087488,
+    "mp9-volt-proxy.r26t": 43784
+   },
+   "atlas_px_per_mm": 2.41,
+   "texture_size": 2048
+  }
+ ]
+}

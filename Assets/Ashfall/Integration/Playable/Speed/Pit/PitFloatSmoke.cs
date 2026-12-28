@@ -1,0 +1,34 @@
+#if UNITY_6000_0_OR_NEWER && UNITY_EDITOR
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace Ashfall.Integration.Playable.Speed.Pit
+{
+    internal sealed partial class PitSmoke
+    {
+        /// <summary>play.sh name "float": the real body without gravity, in the plain yard: stick, gliding, grabbing a wall and a rail, flinging, the puff, a blow, foes and things that drift, sinking back down.</summary>
+        IEnumerator Float(Dictionary<string, string> o)
+        {
+            Floors.Yard.OnFloor = ""; Floors.Yard.Room = null; Floors.Yard.Endless = false; Floors.Yard.Who = new[] { "oddsock" }; Floors.Yard.With = new string[0]; Floors.Yard.Kit = new string[0]; yield return Down(new PitTrip { Slug = "yard" }); if (Stage == null) yield break; var run = Stage.Run; var you = Stage.You; var rig = loop.Rig; var home = PitStage.Home; run.ClearFoes();
+            var root = Stage.transform.Find("Plain yard"); Brick(root, new Vector3(-6f, 2.65f, 8f), new Vector3(4f, 5.3f, 4f)); Physics.SyncTransforms(); run.Script.Tell("powers", (int)(PitPowers.Swim | PitPowers.Float)); run.Script.Tell("weightless", 1); man.Instead = SwimFrame; Rests(); float tall = Stage.Run.Floor.Rooms[0].Boxes[0].max.y - home.y;
+            you.Place(home + new Vector3(0f, 2f, -4f), 0f); sYaw = 0f; yield return Secs(1.5f); Check("lifts off softly and hangs there", rig.PitFloats != null && you.Feet.y - home.y - 2f > .05f && you.Feet.y - home.y - 2f < .7f && Mathf.Abs(rig.MotionVelocity.y) < .3f, At_()); var a = you.Head; sY = 1f; yield return Secs(2f); var d = you.Head - a; float v = rig.MotionVelocity.magnitude; Check("the stick goes along the gaze", d.z > 2.6f && d.z < 5f && Mathf.Abs(d.y) < .3f && v > 2f && v < 2.6f, d.ToString("0.00") + " in 2 s, " + F(v, "0.00") + " m/s");
+            Rests(); a = you.Head; yield return Secs(2f); d = you.Head - a; Check("and glides on", d.z > 1.6f && rig.MotionVelocity.magnitude < 1.6f, d.ToString("0.00") + " further, " + F(rig.MotionVelocity.magnitude, "0.00") + " m/s left"); yield return Secs(1f);
+            you.Place(home + new Vector3(0f, 1f, -2f), 0f); yield return Secs(.3f); sPitch = 45f; sY = 1f; a = you.Head; yield return Secs(1.5f); d = you.Head - a; Check("looking up goes up", d.y > 1f && d.z > 1f, d.ToString("0.00")); Rests(); sPitch = 0f; you.Place(home + new Vector3(0f, 1f, 0f), 0f); yield return Secs(.4f); a = you.Head; sButton = true; yield return Secs(.1f); sButton = false; yield return Secs(1.4f); Check("the button is a little puff upward", you.Head.y - a.y > .8f && you.Head.y - a.y < 2.6f && rig.PitFloats.Puffs == 1, F(you.Head.y - a.y, "0.00") + " m, puffs " + rig.PitFloats.Puffs);
+            // The free left hand takes hold of the block (its front is at z 6), pulls, lets go.
+            foreach (bool rail in new[] { false, true })
+            {
+                var at = rail ? new Vector3(3f, 2f, 3f) : new Vector3(-6f, 2f, 5.45f); run.Water.Rails.Clear(); if (rail) { run.Water.Rails.Add(home + new Vector3(2f, 3.3f, 3.55f)); run.Water.Rails.Add(home + new Vector3(4f, 3.3f, 3.55f)); } you.Place(home + at, 0f); yield return Secs(.4f); int grabs = rig.PitFloats.Grabs, flings = rig.PitFloats.Flings; sLeft = new Vector3(-.19f, -.34f, .52f); yield return Secs(.3f); bool near = rig.PitFloats.Near[0]; rig.SmokeGrips[0] = 1f; yield return Secs(.3f); bool holds = rig.PitFloats.Held; a = you.Head; yield return Secs(.4f, t => sLeft = new Vector3(-.19f, -.34f, Mathf.Lerp(.52f, .12f, t / .4f))); d = you.Head - a; Check((rail ? "a rail" : "a wall") + ": the hand holds and pulls", near && holds && rig.PitFloats.Grabs == grabs + 1 && d.z > .25f, "near " + near + " holds " + holds + " moved " + d.ToString("0.00"));
+                yield return Secs(.25f, t => sLeft = new Vector3(-.19f, -.34f, Mathf.Lerp(.12f, .54f, t / .25f))); rig.SmokeGrips[0] = 0f; a = you.Head; yield return Secs(1f); d = you.Head - a; Check((rail ? "a rail" : "a wall") + ": pushing off flings", rig.PitFloats.Flings == flings + 1 && d.z < -.9f && rig.MotionVelocity.magnitude <= 5.05f, d.ToString("0.00") + " in 1 s, thrown at " + F(rig.PitFloats.Thrown, "0.00") + " m/s"); Rests(); yield return Secs(.3f);
+            }
+            run.Water.Rails.Clear(); you.Place(home + new Vector3(3f, 2f, 0f), 0f); yield return Secs(.3f); rig.SmokeGrips[0] = 1f; yield return Secs(.5f); Check("a hand in the air holds nothing", !rig.PitFloats.Held, ""); rig.SmokeGrips[0] = 0f;
+            you.SafeFor = 0f; a = you.Head; you.Hurt(10f, you.Chest + Vector3.forward, PitPain.Bash, Vector3.back * 4f); yield return Secs(.8f); d = you.Head - a; Check("a blow pushes", d.z < -.3f && d.z > -4.2f, d.ToString("0.00")); you.Place(home + new Vector3(0f, 1.5f, -7f), 180f); sYaw = 180f; sY = 1f; yield return Secs(5f); Rests(); Check("a wall stops it, nothing sticks", you.Freed == 0 && run.Floor.RoomAt(you.Feet) == 0, At_()); sYaw = 0f;
+            // Things and foes.
+            you.Place(home + new Vector3(0f, 1.2f, -3f), 0f); run.Items.Drop("soda", home + new Vector3(1f, 1f, 1f)); var f = run.Spawn("oddsock", home + new Vector3(0f, 0f, 2f), 180f, 0, 0, 1f, false); yield return Secs(.5f); run.Kill(f, you.Index, new Vector3(0f, 1f, 5f)); yield return Secs(1.6f); Snap("float_drift"); var i = run.Items.All.Find(x => x.What == "soda" && !x.Gone); Check("a beaten foe drifts away", f.Pos.y > home.y + .15f && f.Pos.z > home.z + 2.4f, (f.Pos - home).ToString("0.00")); Check("a dropped can does not fall", i != null && i.At.y > home.y + .6f, i == null ? "gone" : (i.At - home).ToString("0.00"));
+            var s = run.Shots.Throw(PitShotKind.All.Find(x => x.Id == "record") ?? PitShotKind.All[0], home + new Vector3(0f, 2f, 0f), Vector3.forward * 6f, you); yield return Secs(.7f); Check("a thrown thing flies straight", s.At.y > home.y + 1.9f, (s.At - home).ToString("0.00"));
+            // Down, up again, and gravity comes back.
+            you.GoDown(); a = you.Head; yield return Secs(1f); Check("down: it only hangs there", (you.Head - a).magnitude < 1f, (you.Head - a).ToString("0.00")); you.Rise(60f); you.Place(home + new Vector3(2f, 3.5f, 0f), 0f); yield return Secs(.4f); run.Script.Tell("weightless", 0); run.Script.Tell("powers", 0); float hp = you.Health; float fall = 0f; while (fall < 6f && !(rig.PitFloats == null && rig.SmokeGrounded)) { fall += PitTest.Dt; yield return null; } Check("gravity: sinks softly and stands", rig.PitFloats == null && rig.SmokeGrounded && you.Health >= hp && Mathf.Abs(you.Feet.y - home.y) < .1f, F(fall, "0.0") + " s, " + At_()); a = you.Head; sY = 1f; yield return Secs(1f); Check("and walks", !rig.Swimming && (you.Head - a).z > 1f, (you.Head - a).ToString("0.00")); Rests(); man.Instead = null; loop.ReturnToLobby(); yield return null; yield return null; Check("nothing of it at home", loop.Pit == null && rig.PitFloats == null && !rig.Swimming, "");
+        }
+    }
+}
+#endif

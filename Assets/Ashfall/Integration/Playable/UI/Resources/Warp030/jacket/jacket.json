@@ -1,0 +1,272 @@
+{
+ "texture": "jacket",
+ "width": 1536,
+ "height": 1536,
+ "note": "x, y: patch centre in pixels from the top left. u, v: the same centre from the bottom left, 0 to 1 (Unity). size: edge of the square patch picture. tilt: degrees clockwise; tiltZ: Unity z rotation. No two patches overlap.",
+ "places": [
+  {
+   "id": "terminal_velocity",
+   "x": 356.0,
+   "y": 296.0,
+   "u": 0.23177,
+   "v": 0.80729,
+   "size": 194.0,
+   "sizeUv": 0.12633,
+   "tilt": -9,
+   "tiltZ": 9
+  },
+  {
+   "id": "paper_plane",
+   "x": 551.0,
+   "y": 322.5,
+   "u": 0.35875,
+   "v": 0.79002,
+   "size": 194.0,
+   "sizeUv": 0.12633,
+   "tilt": 7,
+   "tiltZ": -7
+  },
+  {
+   "id": "harmony",
+   "x": 768.0,
+   "y": 340.0,
+   "u": 0.5,
+   "v": 0.77865,
+   "size": 198.0,
+   "sizeUv": 0.12891,
+   "tilt": -3,
+   "tiltZ": 3
+  },
+  {
+   "id": "drive_by",
+   "x": 984.1,
+   "y": 331.4,
+   "u": 0.64068,
+   "v": 0.78427,
+   "size": 194.0,
+   "sizeUv": 0.12633,
+   "tilt": -8,
+   "tiltZ": 8
+  },
+  {
+   "id": "mosh",
+   "x": 1180.0,
+   "y": 296.0,
+   "u": 0.76823,
+   "v": 0.80729,
+   "size": 194.0,
+   "sizeUv": 0.12633,
+   "tilt": 9,
+   "tiltZ": -9
+  },
+  {
+   "id": "low_pass",
+   "x": 358.0,
+   "y": 527.0,
+   "u": 0.23308,
+   "v": 0.65687,
+   "size": 209.9,
+   "sizeUv": 0.13664,
+   "tilt": -6,
+   "tiltZ": 6
+  },
+  {
+   "id": "icarus",
+   "x": 572.6,
+   "y": 516.6,
+   "u": 0.37277,
+   "v": 0.66365,
+   "size": 203.9,
+   "sizeUv": 0.13277,
+   "tilt": 9,
+   "tiltZ": -9
+  },
+  {
+   "id": "winner",
+   "x": 974.4,
+   "y": 526.5,
+   "u": 0.63437,
+   "v": 0.6572,
+   "size": 203.9,
+   "sizeUv": 0.13277,
+   "tilt": -7,
+   "tiltZ": 7
+  },
+  {
+   "id": "clean_set",
+   "x": 1177.0,
+   "y": 524.3,
+   "u": 0.76626,
+   "v": 0.65863,
+   "size": 209.9,
+   "sizeUv": 0.13664,
+   "tilt": 8,
+   "tiltZ": -8
+  },
+  {
+   "id": "road_crew",
+   "x": 270.0,
+   "y": 736.0,
+   "u": 0.17578,
+   "v": 0.52083,
+   "size": 217.8,
+   "sizeUv": 0.1418,
+   "tilt": 6,
+   "tiltZ": -6
+  },
+  {
+   "id": "warp_core",
+   "x": 482.0,
+   "y": 768.0,
+   "u": 0.3138,
+   "v": 0.5,
+   "size": 205.9,
+   "sizeUv": 0.13406,
+   "tilt": -8,
+   "tiltZ": 8
+  },
+  {
+   "id": "top_of_the_bill",
+   "x": 769.3,
+   "y": 776.6,
+   "u": 0.50083,
+   "v": 0.49441,
+   "size": 368.3,
+   "sizeUv": 0.23977,
+   "tilt": 0,
+   "tiltZ": 0
+  },
+  {
+   "id": "gold_record",
+   "x": 1056.2,
+   "y": 768.5,
+   "u": 0.68763,
+   "v": 0.49966,
+   "size": 205.9,
+   "sizeUv": 0.13406,
+   "tilt": 10,
+   "tiltZ": -10
+  },
+  {
+   "id": "full_stack",
+   "x": 1270.1,
+   "y": 735.4,
+   "u": 0.82687,
+   "v": 0.52124,
+   "size": 211.9,
+   "sizeUv": 0.13793,
+   "tilt": -7,
+   "tiltZ": 7
+  },
+  {
+   "id": "last_call",
+   "x": 276.0,
+   "y": 966.0,
+   "u": 0.17969,
+   "v": 0.37109,
+   "size": 209.9,
+   "sizeUv": 0.13664,
+   "tilt": -6,
+   "tiltZ": 6
+  },
+  {
+   "id": "needle_drop",
+   "x": 494.0,
+   "y": 992.0,
+   "u": 0.32161,
+   "v": 0.35417,
+   "size": 209.9,
+   "sizeUv": 0.13664,
+   "tilt": 7,
+   "tiltZ": -7
+  },
+  {
+   "id": "stage_crasher",
+   "x": 1042.0,
+   "y": 992.0,
+   "u": 0.67839,
+   "v": 0.35417,
+   "size": 209.9,
+   "sizeUv": 0.13664,
+   "tilt": -8,
+   "tiltZ": 8
+  },
+  {
+   "id": "eleven",
+   "x": 1260.0,
+   "y": 966.0,
+   "u": 0.82031,
+   "v": 0.37109,
+   "size": 209.9,
+   "sizeUv": 0.13664,
+   "tilt": 7,
+   "tiltZ": -7
+  },
+  {
+   "id": "return_to_sender",
+   "x": 268.0,
+   "y": 1202.1,
+   "u": 0.1745,
+   "v": 0.2174,
+   "size": 217.8,
+   "sizeUv": 0.1418,
+   "tilt": 8,
+   "tiltZ": -8
+  },
+  {
+   "id": "band_practice",
+   "x": 496.0,
+   "y": 1222.4,
+   "u": 0.32289,
+   "v": 0.2042,
+   "size": 211.9,
+   "sizeUv": 0.13793,
+   "tilt": -7,
+   "tiltZ": 7
+  },
+  {
+   "id": "photo_finish",
+   "x": 716.0,
+   "y": 1086.0,
+   "u": 0.46615,
+   "v": 0.29297,
+   "size": 203.9,
+   "sizeUv": 0.13277,
+   "tilt": -5,
+   "tiltZ": 5
+  },
+  {
+   "id": "crowd_surf",
+   "x": 836.3,
+   "y": 1269.1,
+   "u": 0.54446,
+   "v": 0.17374,
+   "size": 211.9,
+   "sizeUv": 0.13793,
+   "tilt": 6,
+   "tiltZ": -6
+  },
+  {
+   "id": "mix_master",
+   "x": 1062.9,
+   "y": 1216.1,
+   "u": 0.69202,
+   "v": 0.20826,
+   "size": 211.9,
+   "sizeUv": 0.13793,
+   "tilt": 9,
+   "tiltZ": -9
+  },
+  {
+   "id": "podium",
+   "x": 1275.9,
+   "y": 1199.5,
+   "u": 0.83067,
+   "v": 0.21906,
+   "size": 202.0,
+   "sizeUv": 0.13148,
+   "tilt": -8,
+   "tiltZ": 8
+  }
+ ]
+}

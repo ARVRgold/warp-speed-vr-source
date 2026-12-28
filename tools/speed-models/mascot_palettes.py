@@ -1,0 +1,73 @@
+"""Inks of the 31 mascots: names used by mascots_a.py, _b.py and _c.py -> color; a, b, c are the skin, the hot accent and the third ink.
+FACES holds the three inks of the printed drawing (tools/speed-outfits/faces.py)."""
+from mascot_kit import col
+K, B = '#1E1826', '#F1E7D0'
+def P(index, a, b, c, main, legs, trim, pat, trim2=K, boot=K, sole=B, shirt=B, accent=None, belly=B, **more):
+    d = dict(a=a, b=b, c=c, main=main, legs=legs, trim=trim, pat=pat, trim2=trim2, boot=boot, sole=sole, shirt=shirt, accent=accent or b, belly=belly, tongue='#E0245E', wood='#E2BE86', rope='#C9A25C', b2=b, c2=c, fur=B, throat='#2B0A18', trim3='#3D7BE8'); d.update(more); return index, d
+_T = dict(
+    cinder_scout=P(0, '#F0461D', '#FFC52E', '#FFF0A8', '#1E1826', '#2E2340', '#F0461D', '#F0561D', trim2='#F0461D', boot='#C8341A', wood='#E8C48C'),
+    slag_warden=P(1, '#C23B1E', '#FFB41F', '#FFF0A8', '#3B5A8C', '#3B5A8C', '#8A4A20', '#1E1826', boot='#8A4A20', shirt='#D9562B'),
+    ember_courier=P(2, '#E8431F', '#FF7A1F', '#FFE27A', '#E8431F', '#2B2138', '#FFC52E', '#8E1F1A', trim2='#7A3B22', boot='#FFC52E'),
+    kiln_duelist=P(3, '#E01B34', '#FFC52E', '#EEE4CD', '#A30F28', '#F1E7D0', '#1E1826', '#1E1826', trim2='#FFC52E', shirt='#F1E7D0'),
+    glasswalker=P(4, '#7B3FF2', '#29E0E6', '#FF4FB8', '#3A1E8C', '#241A3C', '#FF4FB8', '#29E0E6', shirt='#1E1826', boot='#7B3FF2'),
+    tephra_diver=P(5, '#FFD21C', '#E0245E', '#FF7A1F', '#FFD21C', '#1E1826', '#E0245E', '#1E1826', boot='#1E1826', sole='#FFD21C'),
+    caldera_knight=P(6, '#22A06B', '#F0461D', '#FFD84A', '#6D2FA8', '#1D5C48', '#FFC52E', '#0F5A3E', shirt='#17614A', belly='#F6D98A', boot='#6D2FA8'),
+    soot_sparrow=P(7, '#2F8FD0', '#FF9A1F', '#EEE4CD', '#1C4E94', '#E0245E', '#FFD21C', '#143A70', b2='#C8661A', belly='#F1E7D0', boot='#1E1826'),
+    pumice_monk=P(8, '#22A6B3', '#FFB41F', '#FFF0A8', '#7A1F5C', '#5A1546', '#F0461D', '#F1E7D0', b2='#F0461D', boot='#8A5A2C', sole='#4A2E18'),
+    verdant_reclaimer=P(9, '#7ED321', '#FF3D8B', '#2C9A4C', '#6A3FC0', '#6A3FC0', '#FFC52E', '#FF3D8B', shirt='#F1E7D0', c2='#FFD84A', boot='#FFC52E'),
+    neon_smelter=P(10, '#FF4FB8', '#FFC52E', '#29E0E6', '#3C2A66', '#241A3C', '#FF4FB8', '#29E0E6', boot='#1E1826', sole='#29E0E6'),
+    frostline_surveyor=P(11, '#5CC6EA', '#E0245E', '#EEE4CD', '#E8431F', '#1F6FA8', '#FFC52E', '#15467A', boot='#1E1826', fur='#F4F1E6'),
+    dune_signal=P(12, '#FFC52E', '#F0561D', '#29E0E6', '#1F5FE0', '#FF8A1F', '#FF4FB8', '#F0561D', boot='#29C4C9', shirt='#F1E7D0'),
+    tidewrecker=P(13, '#0FA398', '#F2B51F', '#B6F03C', '#FFC52E', '#17505A', '#F0561D', '#0A4A52', boot='#F0561D', shirt='#10272E'),
+    circuit_jester=P(14, '#7B3FF2', '#FFD21C', '#E0245E', '#E0245E', '#F1E7D0', '#FFD21C', '#1E1826', boot='#E0245E', shirt='#F1E7D0'),
+    lantern_keeper=P(15, '#6A4FE0', '#FFC52E', '#3D7BE8', '#241F6E', '#1E1826', '#FFC52E', '#6A4FE0', fur='#F4E9CF', boot='#6A4FE0', c2='#E0245E'),
+    rivet_bruiser=P(16, '#FF8A2A', '#FFD21C', '#E01B34', '#2A2F3E', '#5A3F2A', '#E01B34', '#FFD21C', boot='#8A4A20', shirt='#FFD21C', fur='#F4E3C0'),
+    aurora_medic=P(17, '#FF4F7B', '#7FDCC6', '#EEE4CD', '#DDF3E8', '#7FDCC6', '#FF4F7B', '#FF4F7B', trim2='#2E9C8C', boot='#F1E7D0', sole='#FF4F7B', shirt='#2E9C8C'),
+    thunderhead=P(18, '#5B8CFF', '#EEE4CD', '#FFE01F', '#FFE01F', '#1F3FA8', '#FF4FB8', '#FFE01F', trim2='#1F3FA8', boot='#FF4FB8', accent='#FFE01F', shirt='#1F3FA8'),
+    mirage_thief=P(19, '#A95BE0', '#FF4FB8', '#B6F03C', '#4A1F78', '#1E1826', '#B6F03C', '#B6F03C', boot='#B6F03C', shirt='#1E1826', fur='#E9DDF6'),
+    koi_lancer=P(20, '#FF5A1F', '#FFD21C', '#15325C', '#15325C', '#F1E7D0', '#FF5A1F', '#FF5A1F', trim2='#FF5A1F', boot='#15325C', shirt='#F1E7D0', skin2='#F6EEDC'),
+    static_owl=P(21, '#D9701F', '#E0245E', '#29C4C9', '#5A2A1C', '#241A2C', '#29C4C9', '#F6D9A0', trim2='#F6D9A0', boot='#E0245E', shirt='#F6D9A0', c2='#8A3F14'),
+    magma_golem=P(22, '#3A2630', '#FF5A1F', '#FFD21C', '#3A2630', '#2A1B22', '#FF5A1F', '#FF7A1F', boot='#2A1B22', sole='#FF5A1F', shirt='#2A1B22'),
+    paper_crane=P(23, '#E01B34', '#29C4C9', '#1E1826', '#F6F1E2', '#1E1826', '#E01B34', '#E01B34', trim2='#E01B34', boot='#E01B34', shirt='#1E1826', skin2='#CFC4AE'),
+    # the seven of 0.2
+    volt_mohawk=P(24, '#B9EE24', '#FF2E7E', '#FFE01F', '#1E1826', '#D8203A', '#FF2E7E', '#1E1826', trim2='#FF2E7E', boot='#1E1826', sole='#B9EE24', accent='#FFE01F', scale='#6FB51C', c2='#FFE01F'),
+    crimson_reaper=P(25, '#C8142F', '#FFD21C', '#FF9DB5', '#1E1826', '#1E1826', '#C8142F', '#F1E7D0', trim2='#C8142F', boot='#1E1826', sole='#C8142F', shirt='#1E1826', fur='#8E0F22'),
+    turbo_ghost=P(26, '#7B3FF2', '#29E0E6', '#FF4FB8', '#EFEAFF', '#2A1F4A', '#7B3FF2', '#29E0E6', trim2='#7B3FF2', boot='#7B3FF2', sole='#29E0E6', accent='#FF4FB8', hot='#7B3FF2'),
+    riot_spark=P(27, '#FF3D8B', '#FFD21C', '#FF7A1F', '#FF3D8B', '#F1E7D0', '#1E1826', '#1E1826', boot='#1E1826', sole='#FF3D8B', bomb='#34284E', cap='#7A7288'),
+    nitro_fang=P(28, '#4F86B8', '#E8312A', '#E4F1F6', '#E8312A', '#1B2A4A', '#F1E7D0', '#F1E7D0', trim2='#1B2A4A', boot='#E8312A', tank='#18B7A6', accent='#FFD21C'),
+    ash_drifter=P(29, '#A9A0B8', '#D9542A', '#F2B23A', '#D9542A', '#5E4A3A', '#1F8A8C', '#3E2F28', trim2='#1F8A8C', boot='#8A4A20', sole='#4A2E18', shirt='#EADBB8', accent='#F2B23A', fur='#E9E4EE'),
+    oxblood_ace=P(30, '#9C1B30', '#FFC52E', '#FFB3B8', '#7A4024', '#23304F', '#FFC52E', '#E01B34', trim2='#F4E3C0', boot='#1E1826', sole='#F1E7D0', fur='#F4E3C0', kilt='#23304F'))
+FACES = dict(
+    cinder_scout='#F0461D #FFC52E #EEE4CD',
+    slag_warden='#C23B1E #FFB41F #6C6478',
+    ember_courier='#E8431F #FF7A1F #FFD84A',
+    kiln_duelist='#E01B34 #FFC52E #EEE4CD',
+    glasswalker='#7B3FF2 #29E0E6 #FF4FB8',
+    tephra_diver='#FFD21C #E0245E #FF7A1F',
+    caldera_knight='#22A06B #F0461D #FFD84A',
+    soot_sparrow='#2F8FD0 #EEE4CD #FF9A1F',
+    pumice_monk='#22A6B3 #F0461D #FFC52E',
+    verdant_reclaimer='#7ED321 #FF3D8B #2C9A4C',
+    neon_smelter='#FF4FB8 #FFC52E #29E0E6',
+    frostline_surveyor='#5CC6EA #E0245E #EEE4CD',
+    dune_signal='#FFC52E #F0561D #29E0E6',
+    tidewrecker='#0FA398 #F2B51F #B6F03C',
+    circuit_jester='#7B3FF2 #FFD21C #E0245E',
+    lantern_keeper='#6A4FE0 #FFC52E #3D7BE8',
+    rivet_bruiser='#FF8A2A #FFD21C #E01B34',
+    aurora_medic='#FF4F7B #7FDCC6 #EEE4CD',
+    thunderhead='#5B8CFF #EEE4CD #FFE01F',
+    mirage_thief='#A95BE0 #FF4FB8 #B6F03C',
+    koi_lancer='#FF5A1F #FFD21C #15325C',
+    static_owl='#D9701F #E0245E #29C4C9',
+    magma_golem='#2A1B22 #FF5A1F #FFD21C',
+    paper_crane='#E01B34 #29C4C9 #1B1620',
+    volt_mohawk='#B9EE24 #FF2E7E #FFE01F',
+    crimson_reaper='#C8142F #FFD21C #FF9DB5',
+    turbo_ghost='#7B3FF2 #29E0E6 #FF4FB8',
+    riot_spark='#FF3D8B #FFD21C #FF7A1F',
+    nitro_fang='#4F86B8 #E8312A #E4F1F6',
+    ash_drifter='#A9A0B8 #D9542A #F2B23A',
+    oxblood_ace='#9C1B30 #FFC52E #FFB3B8')
+g = lambda h: tuple(col(h))
+PALETTES = {k: dict(index=i, pal={n: col(v) for n, v in d.items()}, face_name=k, inks=tuple(FACES[k].split()), glove=(g(d['trim2'] if d['trim2'] != K else '#241C2E'), g(d['a']), g(d['b']))) for k, (i, d) in _T.items()}

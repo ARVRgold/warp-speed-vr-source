@@ -1,0 +1,528 @@
+{
+ "texture": "foes_tour",
+ "width": 2048,
+ "height": 2048,
+ "note": "x, y: top left corner of a picture in pixels from the top left. ready false = a dark shape, the foe is not finished yet. line: what the foe says of itself in foe.json; the menu has its own for the others.",
+ "places": [
+  {
+   "id": "pufferpunk",
+   "name": "PUFFER PUNK",
+   "line": "Anarchy in the aquarium.",
+   "x": 1778,
+   "y": 1339,
+   "w": 230,
+   "h": 223,
+   "ready": true
+  },
+  {
+   "id": "moray",
+   "name": "MORAY MI",
+   "line": "When it hums, it is your turn.",
+   "x": 972,
+   "y": 664,
+   "w": 287,
+   "h": 122,
+   "ready": true
+  },
+  {
+   "id": "bottombouncer",
+   "name": "BOTTOM BOUNCER",
+   "line": "You are not getting in. You are not getting up either.",
+   "x": 866,
+   "y": 1535,
+   "w": 217,
+   "h": 237,
+   "ready": true
+  },
+  {
+   "id": "hammerhead",
+   "name": "HAMMERHEAD",
+   "line": "Everything looks like a nail.",
+   "x": 1307,
+   "y": 650,
+   "w": 287,
+   "h": 125,
+   "ready": true
+  },
+  {
+   "id": "jellyroll",
+   "name": "JELLY ROLL",
+   "line": "Shocking on the dance floor.",
+   "x": 901,
+   "y": 792,
+   "w": 275,
+   "h": 187,
+   "ready": true
+  },
+  {
+   "id": "school",
+   "name": "SCHOOL OF ROCK",
+   "line": "Forty fish, one opinion: yours is wrong.",
+   "x": 1778,
+   "y": 1569,
+   "w": 229,
+   "h": 225,
+   "ready": true
+  },
+  {
+   "id": "pearl",
+   "name": "PEARL CLUTCHER",
+   "line": "She clutches. You pull. Nobody claps.",
+   "x": 1033,
+   "y": 350,
+   "w": 268,
+   "h": 308,
+   "ready": true
+  },
+  {
+   "id": "angler",
+   "name": "THE ANGLER",
+   "line": "Kid, he can make you HUGE. He is speaking of himself.",
+   "x": 1380,
+   "y": 6,
+   "w": 333,
+   "h": 315,
+   "ready": true
+  },
+  {
+   "id": "hungerpang",
+   "name": "HUNGER PANG",
+   "line": "It rings for dinner. You are dinner.",
+   "x": 194,
+   "y": 1271,
+   "w": 198,
+   "h": 261,
+   "ready": true
+  },
+  {
+   "id": "butterflies",
+   "name": "BUTTERFLIES",
+   "line": "You always get them when you are nervous.",
+   "x": 867,
+   "y": 1778,
+   "w": 219,
+   "h": 234,
+   "ready": true
+  },
+  {
+   "id": "ufo",
+   "name": "UNIDENTIFIED FRYING OBJECT",
+   "line": "It comes for your breakfast.",
+   "x": 1789,
+   "y": 1054,
+   "w": 185,
+   "h": 278,
+   "ready": true
+  },
+  {
+   "id": "cosmonaught",
+   "name": "COSMO-NAUGHT",
+   "line": "Shaken. Stirred. Still talking.",
+   "x": 398,
+   "y": 1303,
+   "w": 198,
+   "h": 260,
+   "ready": true
+  },
+  {
+   "id": "moonwalker",
+   "name": "MOONWALKER",
+   "line": "One small step. Backwards.",
+   "x": 425,
+   "y": 1569,
+   "w": 213,
+   "h": 243,
+   "ready": true
+  },
+  {
+   "id": "cometbro",
+   "name": "COMET ME BRO",
+   "line": "Do you even orbit?",
+   "x": 1458,
+   "y": 1055,
+   "w": 187,
+   "h": 275,
+   "ready": true
+  },
+  {
+   "id": "masshysteria",
+   "name": "MASS HYSTERIA",
+   "line": "Five voices, one nerve.",
+   "x": 644,
+   "y": 1535,
+   "w": 216,
+   "h": 238,
+   "ready": true
+  },
+  {
+   "id": "rover",
+   "name": "ROVER",
+   "line": "Good boy. Drop it. DROP IT.",
+   "x": 212,
+   "y": 1569,
+   "w": 207,
+   "h": 249,
+   "ready": true
+  },
+  {
+   "id": "ringmaster",
+   "name": "RINGMASTER",
+   "line": "Three rings, no safety net.",
+   "x": 1380,
+   "y": 328,
+   "w": 275,
+   "h": 316,
+   "ready": true
+  },
+  {
+   "id": "supernova",
+   "name": "SUPER NOVA",
+   "line": "The biggest star there is. Ask her.",
+   "x": 437,
+   "y": 271,
+   "w": 276,
+   "h": 400,
+   "ready": true
+  },
+  {
+   "id": "fan",
+   "name": "FAN CLUB",
+   "line": "They have been in the queue since they died.",
+   "x": 365,
+   "y": 978,
+   "w": 106,
+   "h": 286,
+   "ready": true
+  },
+  {
+   "id": "bellhop",
+   "name": "DEAD RINGER",
+   "line": "One ring and the whole hotel is up.",
+   "x": 783,
+   "y": 1266,
+   "w": 196,
+   "h": 263,
+   "ready": true
+  },
+  {
+   "id": "splitends",
+   "name": "SPLIT ENDS",
+   "line": "Braided together till death. Then some.",
+   "x": 589,
+   "y": 1023,
+   "w": 188,
+   "h": 274,
+   "ready": true
+  },
+  {
+   "id": "pallbearer",
+   "name": "PALLBEARER",
+   "line": "He bears. It is a living.",
+   "x": 6,
+   "y": 1538,
+   "w": 200,
+   "h": 257,
+   "ready": true
+  },
+  {
+   "id": "deadhead",
+   "name": "DEADHEAD",
+   "line": "Loses his head at every show.",
+   "x": 1789,
+   "y": 767,
+   "w": 183,
+   "h": 281,
+   "ready": true
+  },
+  {
+   "id": "gravedancer",
+   "name": "GRAVE DANCER",
+   "line": "Two left feet. Neither of them his.",
+   "x": 1320,
+   "y": 1764,
+   "w": 222,
+   "h": 231,
+   "ready": true
+  },
+  {
+   "id": "misterblister",
+   "name": "MISTER BLISTER",
+   "line": "He is on a roll. Mind the toes.",
+   "x": 1719,
+   "y": 6,
+   "w": 273,
+   "h": 317,
+   "ready": true
+  },
+  {
+   "id": "earworm",
+   "name": "THE EARWORM",
+   "line": "Once in, never out.",
+   "x": 865,
+   "y": 6,
+   "w": 162,
+   "h": 411,
+   "ready": true
+  },
+  {
+   "id": "tolltroll",
+   "name": "TOLL TROLL",
+   "line": "Crossing is free. Everything on you is not.",
+   "x": 1096,
+   "y": 1065,
+   "w": 274,
+   "h": 188,
+   "ready": true
+  },
+  {
+   "id": "sirrender",
+   "name": "SIR RENDER",
+   "line": "He gives up. Give him a second.",
+   "x": 777,
+   "y": 730,
+   "w": 118,
+   "h": 287,
+   "ready": true
+  },
+  {
+   "id": "elfesteem",
+   "name": "ELF ESTEEM",
+   "line": "Never misses. A mirror, that is.",
+   "x": 1813,
+   "y": 329,
+   "w": 131,
+   "h": 287,
+   "ready": true
+  },
+  {
+   "id": "shortfuse",
+   "name": "SHORT FUSE",
+   "line": "Grew the beard for years. It takes four seconds to burn.",
+   "x": 1265,
+   "y": 782,
+   "w": 187,
+   "h": 277,
+   "ready": true
+  },
+  {
+   "id": "catapult",
+   "name": "CATAPULT",
+   "line": "Always lands on somebody else's feet.",
+   "x": 1089,
+   "y": 1538,
+   "w": 233,
+   "h": 220,
+   "ready": true
+  },
+  {
+   "id": "spellingbee",
+   "name": "SPELLING BEE",
+   "line": "She knows ten thousand spells. None of them on purpose.",
+   "x": 1549,
+   "y": 1336,
+   "w": 222,
+   "h": 231,
+   "ready": true
+  },
+  {
+   "id": "treasurejest",
+   "name": "TREASURE JEST",
+   "line": "The treasure was the friends he bit along the way.",
+   "x": 1092,
+   "y": 1764,
+   "w": 222,
+   "h": 232,
+   "ready": true
+  },
+  {
+   "id": "knight_e",
+   "name": "SIR PLUS",
+   "line": "Comes with spares.",
+   "x": 1600,
+   "y": 767,
+   "w": 183,
+   "h": 282,
+   "ready": true
+  },
+  {
+   "id": "roundtable",
+   "name": "THE ROUND TABLE",
+   "line": "Everybody gets a turn. Nobody gets off.",
+   "x": 6,
+   "y": 622,
+   "w": 355,
+   "h": 244,
+   "ready": true
+  },
+  {
+   "id": "hoardrock",
+   "name": "HOARD ROCK",
+   "line": "He does not play. He just likes having it.",
+   "x": 6,
+   "y": 6,
+   "w": 425,
+   "h": 284,
+   "ready": true
+  },
+  {
+   "id": "taxidermy",
+   "name": "TAXIDERMY",
+   "line": "Stuffed, mounted, and still on the clock.",
+   "x": 1549,
+   "y": 1800,
+   "w": 228,
+   "h": 226,
+   "ready": true
+  },
+  {
+   "id": "jaywalker",
+   "name": "JAYWALKER",
+   "line": "He has two wings and one opinion about traffic.",
+   "x": 652,
+   "y": 730,
+   "w": 119,
+   "h": 287,
+   "ready": true
+  },
+  {
+   "id": "alleygator",
+   "name": "ALLEYGATOR",
+   "line": "Collection is on Tuesdays. He collects.",
+   "x": 191,
+   "y": 872,
+   "w": 168,
+   "h": 287,
+   "ready": true
+  },
+  {
+   "id": "firehydra",
+   "name": "FIREHYDRA",
+   "line": "Three heads, one opinion about you.",
+   "x": 901,
+   "y": 986,
+   "w": 189,
+   "h": 274,
+   "ready": true
+  },
+  {
+   "id": "watch",
+   "name": "NEIGHBORHOOD WATCH",
+   "line": "He knows what time you came home.",
+   "x": 6,
+   "y": 1165,
+   "w": 182,
+   "h": 284,
+   "ready": true
+  },
+  {
+   "id": "skyscraper",
+   "name": "SKYSCRAPER",
+   "line": "He scrapes. He soaps. He judges your curtains.",
+   "x": 1661,
+   "y": 329,
+   "w": 146,
+   "h": 287,
+   "ready": true
+  },
+  {
+   "id": "trafficjam",
+   "name": "TRAFFIC JAM",
+   "line": "Preserved since rush hour.",
+   "x": 367,
+   "y": 677,
+   "w": 279,
+   "h": 295,
+   "ready": true
+  },
+  {
+   "id": "kingconga",
+   "name": "KING CONGA",
+   "line": "All he ever wanted was to sit in with the band.",
+   "x": 6,
+   "y": 296,
+   "w": 360,
+   "h": 320,
+   "ready": true
+  },
+  {
+   "id": "dustbunny",
+   "name": "DUST BUNNY",
+   "line": "Allergic to himself.",
+   "x": 1661,
+   "y": 622,
+   "w": 287,
+   "h": 139,
+   "ready": true
+  },
+  {
+   "id": "termite",
+   "name": "TERM MITE",
+   "line": "Eats the contract, then your cover.",
+   "x": 6,
+   "y": 872,
+   "w": 179,
+   "h": 287,
+   "ready": true
+  },
+  {
+   "id": "sparkplug",
+   "name": "SPARK PLUG",
+   "line": "Has not been himself since the car.",
+   "x": 477,
+   "y": 978,
+   "w": 106,
+   "h": 287,
+   "ready": true
+  },
+  {
+   "id": "moth",
+   "name": "MOTH BALL",
+   "line": "Your sweater was delicious.",
+   "x": 1096,
+   "y": 1259,
+   "w": 189,
+   "h": 273,
+   "ready": true
+  },
+  {
+   "id": "remote",
+   "name": "REMOTE CONTROLLER",
+   "line": "Hit the button that lights up.",
+   "x": 719,
+   "y": 424,
+   "w": 247,
+   "h": 300,
+   "ready": true
+  },
+  {
+   "id": "clip",
+   "name": "PAPER CLIPPER",
+   "line": "He bends into anything. He never helps.",
+   "x": 644,
+   "y": 1779,
+   "w": 217,
+   "h": 237,
+   "ready": true
+  },
+  {
+   "id": "vacuumtube",
+   "name": "VACUUM TUBE",
+   "line": "Cleans up. Starts with you.",
+   "x": 437,
+   "y": 6,
+   "w": 421,
+   "h": 259,
+   "ready": true
+  },
+  {
+   "id": "offswitch",
+   "name": "THE OFF SWITCH",
+   "line": "Your fun has been paused.",
+   "x": 1033,
+   "y": 6,
+   "w": 341,
+   "h": 337,
+   "ready": true
+  }
+ ]
+}

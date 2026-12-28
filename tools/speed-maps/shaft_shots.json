@@ -1,0 +1,222 @@
+[
+{
+"name": "eye-0",
+"position": [
+16.0,
+1.6500000000000001,
+2.0
+],
+"yaw": 90.0,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-1",
+"position": [
+6.0,
+1.6500000000000001,
+-20.0
+],
+"yaw": 180.0,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-2",
+"position": [
+36.0,
+1.6500000000000001,
+6.0
+],
+"yaw": 90.0,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-3",
+"position": [
+-18.0,
+1.6500000000000001,
+-26.0
+],
+"yaw": 200.0,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-4",
+"position": [
+-8.0,
+1.6500000000000001,
+52.0
+],
+"yaw": 135.0,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-5",
+"position": [
+-15.0,
+61.65,
+44.0
+],
+"yaw": 90.0,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-6",
+"position": [
+128.0,
+1.6500000000000001,
+12.0
+],
+"yaw": 240.0,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-7",
+"position": [
+-48.0,
+1.6500000000000001,
+2.0
+],
+"yaw": 270.0,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "warm",
+"position": [
+0,
+1.65,
+-13
+],
+"yaw": 0,
+"pitch": -4,
+"fov": 90
+},
+{
+"name": "king",
+"position": [
+-2,
+1.65,
+4
+],
+"yaw": 184,
+"pitch": -12,
+"fov": 90
+},
+{
+"name": "face",
+"position": [
+-10,
+20,
+-34
+],
+"yaw": 180,
+"pitch": -8,
+"fov": 90
+},
+{
+"name": "island",
+"position": [
+142,
+1.65,
+2
+],
+"yaw": 262,
+"pitch": -8,
+"fov": 90
+},
+{
+"name": "jetty",
+"position": [
+-56,
+1.65,
+0
+],
+"yaw": 140,
+"pitch": -8,
+"fov": 90
+},
+{
+"name": "well-up",
+"position": [
+-10,
+-146,
+-46
+],
+"yaw": 180,
+"pitch": -60,
+"fov": 90
+},
+{
+"name": "drop-up",
+"position": [
+4,
+2,
+34
+],
+"yaw": 350,
+"pitch": -50,
+"fov": 90
+},
+{
+"name": "chasm",
+"position": [
+77,
+-60,
+8
+],
+"yaw": 270,
+"pitch": -5,
+"fov": 90
+},
+{
+"name": "over-ne",
+"position": [
+120,
+90,
+70
+],
+"yaw": 225,
+"pitch": 22,
+"fov": 90
+},
+{
+"name": "over-nw",
+"position": [
+-62,
+110,
+66
+],
+"yaw": 150,
+"pitch": 25,
+"fov": 90
+},
+{
+"name": "east",
+"position": [
+20,
+8,
+0
+],
+"yaw": 95,
+"pitch": -4,
+"fov": 90
+},
+{
+"name": "gate",
+"position": [
+0,
+1.65,
+6
+],
+"yaw": 0,
+"pitch": -22,
+"fov": 90
+}
+]

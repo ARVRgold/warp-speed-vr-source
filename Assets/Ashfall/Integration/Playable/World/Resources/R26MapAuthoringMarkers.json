@@ -1,0 +1,6 @@
+{
+ "version": 1,
+ "generator": "Tools/PlayableR26/Maps/r26_map_treatments.py apply (r19 rows); earlier rows ~/ashfall/campaign/staging/MAPS/R26MapData.py",
+ "rule": "Visible non-colliding chunks whose every triangle lies inside a same-material source authoring marker AABB (+-0.01 m, Z reflected once), including cache markers and exact translated 110-triangle ring/arrow copies (0.0001 m tolerance). Semantics source hash must match. MAPKIT r19: rows may carry `parts` = per-chunk triangle ranges [start,count,...] of marker components (red hexagon rings and glyphs, warm-up/deathmatch rings, arrows, figures), including colliding chunks; the runtime drops exactly those triangles (material and triangle count must match).",
+ "maps": []
+}

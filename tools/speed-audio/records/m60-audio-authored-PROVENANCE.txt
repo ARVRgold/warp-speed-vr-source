@@ -1,0 +1,9 @@
+ASHFALL ORIGINAL SOUND BANK
+51 mono PCM WAV assets, 32kHz / 16bit.
+Created for this project by deterministic procedural sound design. No third-party recordings, performances, copyrighted song excerpts, or external sample packs.
+Reproducible source: scripts/audio_bank.gd synthesize(kind,variant).
+Baker: tools/bake_audio.gd in workspace. Run Godot --headless --audio-driver Dummy --xr-mode off --path AshfallVR --script <absolute tools/bake_audio.gd>.
+Layers include filtered random excitation, damped resonant modes, timed mechanical transients, gas-body decay and discrete early reflections. Environmental loops use endpoint fades.
+These are designed synthetic assets, not live recordings of real firearms. Auditory realism and headset balance require later listening review; none was performed while the user rested.
+Numerical audit: reports/audio-bank-audit.json. Peak<=0.78 full scale before in-game gain. No clipped PCM samples.
+2026-12-13 (Warp Speed 0.2.0): the m60-source-* mechanical cues (bolt, dry, mag_eject, mag_insert, pouch, open, close) were byte-identical to cues traced to Population: One recordings, not to this bank. They are now original procedural cues from tools/speed-audio/build_v020_gun_audio.py; see v020-procedural-audio-ATTRIBUTION.txt. m60-source-shot-0.wav is a CC0 Free Firearm Sound Library take (CREDITS-ASSETS.md).

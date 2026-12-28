@@ -1,0 +1,23 @@
+WARP SPEED (formerly SPEED) — Original Gritty Spooky Punk Rock Branding
+========================================================================
+Generator: tools/speed-branding/build_branding.py (deterministic Python/PIL/NumPy)
+Android Package ID: org.example.warpspeed
+Product Name: Warp Speed (wordmark: WARP SPEED)
+Tagline: CONSERVE MOMENTUM // BREAK EVERYTHING
+
+Palette:
+- Void Ink:        #0C0A0F / #0E0B14
+- Bone Parchment:  #EFE9DC
+- Punk Crimson:    #FF1E56
+- Toxic Volt:      #C8FF00
+- Haunted Violet:  #7B2CBF / #8A3FFC
+- Rust Steel:      #241E2B / #2A2036
+
+Generated Assets:
+- Assets/Ashfall/Branding/app-icon-1024.png (1024x1024 RGB)
+- Assets/Ashfall/Branding/android-adaptive-foreground-432.png (432x432 RGBA, safe-zone centered)
+- Assets/Ashfall/Branding/android-adaptive-background-432.png (432x432 RGB)
+- Assets/Ashfall/Branding/splash-logo.png (1024x512 RGBA, WARP over SPEED stacked)
+- Assets/Ashfall/Branding/logo-symbol.png (512x512 RGBA) -> mirrored in Assets/StreamingAssets/PlayableR23/Branding/
+- Assets/Ashfall/Branding/logo-wordmark.png (2048x512 RGBA, 4:1 VR title ratio, WARP SPEED on one line) -> mirrored in Assets/StreamingAssets/PlayableR23/Branding/
+- Assets/StreamingAssets/PlayableR23/Construction/build_panel_user.png (768x768 tileable punk corrugated barricade)

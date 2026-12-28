@@ -1,0 +1,8 @@
+<Project>
+  <!-- Build output goes under the Unity project's Library folder (ignored by git), not beside the sources.
+       Set here because the SDK reads these paths before the project file. -->
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)../../../Library/speed-safety-tests/obj/</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(MSBuildThisFileDirectory)../../../Library/speed-safety-tests/bin/</BaseOutputPath>
+  </PropertyGroup>
+</Project>

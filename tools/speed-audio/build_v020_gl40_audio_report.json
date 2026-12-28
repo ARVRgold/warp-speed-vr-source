@@ -1,0 +1,51 @@
+{
+ "files": [
+  {
+   "above_6k_pct": 0.0,
+   "file": "HandsWeapons/audio/gl40-shot-0.wav",
+   "lufs_i": -20.89,
+   "mmax": -15.03,
+   "peak_dbfs": -1.8,
+   "seconds": 2.4,
+   "target_mmax": -15.0
+  },
+  {
+   "above_6k_pct": 0.001,
+   "file": "HandsWeapons/audio/gl40-break_open-0.wav",
+   "lufs_i": -21.69,
+   "mmax": -21.05,
+   "peak_dbfs": -4.36,
+   "seconds": 0.62,
+   "target_mmax": -21.0
+  },
+  {
+   "above_6k_pct": 0.001,
+   "file": "HandsWeapons/audio/gl40-bolt-0.wav",
+   "lufs_i": -23.03,
+   "mmax": -21.02,
+   "peak_dbfs": -3.76,
+   "seconds": 0.42,
+   "target_mmax": -21.0
+  },
+  {
+   "above_6k_pct": 0.0,
+   "file": "HandsWeapons/audio/gl40-bounce-0.wav",
+   "lufs_i": -17.04,
+   "mmax": -17.04,
+   "peak_dbfs": -1.54,
+   "seconds": 0.55,
+   "target_mmax": -17.0
+  },
+  {
+   "above_6k_pct": 0.002,
+   "file": "HandsWeapons/audio/gl40-burst-0.wav",
+   "lufs_i": -18.56,
+   "mmax": -12.22,
+   "peak_dbfs": -1.58,
+   "seconds": 3.0,
+   "target_mmax": -12.2
+  }
+ ],
+ "sr": 48000,
+ "tool": "tools/speed-audio/build_v020_gl40_audio.py"
+}

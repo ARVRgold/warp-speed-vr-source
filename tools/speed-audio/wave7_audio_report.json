@@ -1,0 +1,473 @@
+{
+  "SpeedAudio/kill_confirm_0.wav": {
+    "seconds": 0.62,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -11.8,
+    "speaker_momentary_max_lufs": -13.2,
+    "above_4k_pct": 0.35,
+    "below_250_pct": 39.0,
+    "centroid_hz": 876,
+    "feel": "chug-HIT on low E: the default kill. Tight, two strokes, cut dead like a band stop."
+  },
+  "SpeedAudio/kill_confirm_1.wav": {
+    "seconds": 0.62,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -11.0,
+    "speaker_momentary_max_lufs": -12.2,
+    "above_4k_pct": 0.42,
+    "below_250_pct": 39.2,
+    "centroid_hz": 874,
+    "feel": "one fat open G5 hit with kick+snare, choked at 0.36 s. Shortest, most 'punch'."
+  },
+  "SpeedAudio/kill_confirm_2.wav": {
+    "seconds": 0.62,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -11.5,
+    "speaker_momentary_max_lufs": -12.8,
+    "above_4k_pct": 0.48,
+    "below_250_pct": 36.3,
+    "centroid_hz": 902,
+    "feel": "chug-chug-HIT on A: a little more swagger."
+  },
+  "SpeedAudio/kill_confirm_3.wav": {
+    "seconds": 0.62,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -12.4,
+    "speaker_momentary_max_lufs": -14.2,
+    "above_4k_pct": 0.33,
+    "below_250_pct": 49.2,
+    "centroid_hz": 688,
+    "feel": "C5 -> B5 half-step drop: slightly sinister, still a confirm."
+  },
+  "SpeedAudio/kill_confirm_head_0.wav": {
+    "seconds": 0.7,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -11.8,
+    "speaker_momentary_max_lufs": -13.0,
+    "above_4k_pct": 0.42,
+    "below_250_pct": 36.6,
+    "centroid_hz": 854,
+    "feel": "B5 hit + whammy-dive squeal: 'that one popped'. Higher than the normal kill."
+  },
+  "SpeedAudio/kill_confirm_head_1.wav": {
+    "seconds": 0.7,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -12.2,
+    "speaker_momentary_max_lufs": -13.5,
+    "above_4k_pct": 0.53,
+    "below_250_pct": 39.0,
+    "centroid_hz": 827,
+    "feel": "D5 hit + longer dive squeal; the alternate headshot."
+  },
+  "SpeedAudio/kill_confirm_close_0.wav": {
+    "seconds": 0.62,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -11.5,
+    "speaker_momentary_max_lufs": -12.6,
+    "above_4k_pct": 0.43,
+    "below_250_pct": 34.8,
+    "centroid_hz": 982,
+    "feel": "low D chug-chug-HIT with a bone crunch on the hit: up-close / melee-range kill. Heaviest."
+  },
+  "SpeedAudio/kill_confirm_close_1.wav": {
+    "seconds": 0.62,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -12.0,
+    "speaker_momentary_max_lufs": -13.2,
+    "above_4k_pct": 0.46,
+    "below_250_pct": 34.8,
+    "centroid_hz": 960,
+    "feel": "low E chug ... HIT with crunch: alternate close kill."
+  },
+  "SpeedAudio/kill_confirm_streak_0.wav": {
+    "seconds": 0.78,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -11.9,
+    "speaker_momentary_max_lufs": -13.6,
+    "above_4k_pct": 0.39,
+    "below_250_pct": 41.8,
+    "centroid_hz": 813,
+    "feel": "gallop E-E-G then A5 hit: you are on a run (3rd and 4th kill)."
+  },
+  "SpeedAudio/kill_confirm_streak_1.wav": {
+    "seconds": 0.78,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -11.7,
+    "speaker_momentary_max_lufs": -13.3,
+    "above_4k_pct": 0.42,
+    "below_250_pct": 39.9,
+    "centroid_hz": 824,
+    "feel": "gallop G-G-A then C5 hit: alternate streak."
+  },
+  "SpeedAudio/kill_confirm_rampage_0.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -12.2,
+    "speaker_momentary_max_lufs": -14.1,
+    "above_4k_pct": 0.38,
+    "below_250_pct": 51.0,
+    "centroid_hz": 727,
+    "feel": "E-G-A then a flat-five Bb5 held and choked: the spooky 'rampage' riff (5+ kills)."
+  },
+  "SpeedAudio/kill_confirm_rampage_1.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -11.5,
+    "speaker_momentary_max_lufs": -13.2,
+    "above_4k_pct": 0.39,
+    "below_250_pct": 48.0,
+    "centroid_hz": 729,
+    "feel": "A-C-D then Eb5 (flat five again), choked: alternate rampage."
+  },
+  "SpeedAudio/boost_remote_0.wav": {
+    "seconds": 0.72,
+    "peak_dbfs": -1.8,
+    "momentary_max_lufs": -10.6,
+    "speaker_momentary_max_lufs": -12.7,
+    "above_4k_pct": 0.25,
+    "below_250_pct": 53.6,
+    "centroid_hz": 496,
+    "feel": "rising swept whoosh + electric zap; someone just hit a pad/ring near you"
+  },
+  "SpeedAudio/boost_remote_1.wav": {
+    "seconds": 0.72,
+    "peak_dbfs": -1.8,
+    "momentary_max_lufs": -10.1,
+    "speaker_momentary_max_lufs": -12.2,
+    "above_4k_pct": 0.26,
+    "below_250_pct": 54.0,
+    "centroid_hz": 543,
+    "feel": "lower, heavier variant of the remote boost whoosh"
+  },
+  "SpeedAudio/boost_remote_2.wav": {
+    "seconds": 0.72,
+    "peak_dbfs": -1.8,
+    "momentary_max_lufs": -10.0,
+    "speaker_momentary_max_lufs": -11.4,
+    "above_4k_pct": 0.5,
+    "below_250_pct": 44.9,
+    "centroid_hz": 733,
+    "feel": "brighter variant (still under 4 kHz)"
+  },
+  "TraversalAudio/Wave7/remote_wind_00.wav": {
+    "seconds": 6.0,
+    "peak_dbfs": -3.0,
+    "momentary_max_lufs": -15.4,
+    "speaker_momentary_max_lufs": -16.6,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 33.5,
+    "centroid_hz": 525,
+    "seam_jump": 0.0138,
+    "feel": "rush of air from someone flying past: low roar + broadband rush + faint whistle, slow movement; the game raises its pitch and level with the flier's speed"
+  },
+  "TraversalAudio/Wave7/ricochet_00.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -1.8,
+    "momentary_max_lufs": -15.6,
+    "speaker_momentary_max_lufs": -17.8,
+    "above_4k_pct": 0.37,
+    "below_250_pct": 58.1,
+    "centroid_hz": 792,
+    "feel": "thwack + descending ricochet whine: a round skipping off metal near you"
+  },
+  "TraversalAudio/Wave7/ricochet_01.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -1.8,
+    "momentary_max_lufs": -15.9,
+    "speaker_momentary_max_lufs": -18.3,
+    "above_4k_pct": 0.29,
+    "below_250_pct": 60.0,
+    "centroid_hz": 723,
+    "feel": "thwack + descending ricochet whine: a round skipping off metal near you"
+  },
+  "TraversalAudio/Wave7/ricochet_02.wav": {
+    "seconds": 0.32,
+    "peak_dbfs": -1.8,
+    "momentary_max_lufs": null,
+    "speaker_momentary_max_lufs": null,
+    "above_4k_pct": 1.13,
+    "below_250_pct": 77.4,
+    "centroid_hz": 583,
+    "feel": "dirt/concrete thwack with debris: fire landing on your cover"
+  },
+  "TraversalAudio/Wave7/ricochet_03.wav": {
+    "seconds": 0.32,
+    "peak_dbfs": -1.8,
+    "momentary_max_lufs": null,
+    "speaker_momentary_max_lufs": null,
+    "above_4k_pct": 0.75,
+    "below_250_pct": 83.4,
+    "centroid_hz": 488,
+    "feel": "dirt/concrete thwack with debris: fire landing on your cover"
+  },
+  "Construction/Audio/build_place_t0_floor_0.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -18.4,
+    "speaker_momentary_max_lufs": -22.5,
+    "above_4k_pct": 0.06,
+    "below_250_pct": 85.0,
+    "centroid_hz": 249,
+    "feel": "tier 0 plank, floor piece, take 0: scrap plank slapped in + nail-gun clack(s)"
+  },
+  "Construction/Audio/build_place_t0_floor_1.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -17.8,
+    "speaker_momentary_max_lufs": -22.1,
+    "above_4k_pct": 0.03,
+    "below_250_pct": 86.6,
+    "centroid_hz": 234,
+    "feel": "tier 0 plank, floor piece, take 1: scrap plank slapped in + nail-gun clack(s)"
+  },
+  "Construction/Audio/build_place_t0_floor_2.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -18.8,
+    "speaker_momentary_max_lufs": -22.6,
+    "above_4k_pct": 0.06,
+    "below_250_pct": 83.8,
+    "centroid_hz": 264,
+    "feel": "tier 0 plank, floor piece, take 2: scrap plank slapped in + nail-gun clack(s)"
+  },
+  "Construction/Audio/build_place_t0_wall_0.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -18.1,
+    "speaker_momentary_max_lufs": -22.8,
+    "above_4k_pct": 0.05,
+    "below_250_pct": 88.6,
+    "centroid_hz": 225,
+    "feel": "tier 0 plank, wall piece, take 0: scrap plank slapped in + nail-gun clack(s)"
+  },
+  "Construction/Audio/build_place_t0_wall_1.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -18.4,
+    "speaker_momentary_max_lufs": -23.5,
+    "above_4k_pct": 0.04,
+    "below_250_pct": 87.0,
+    "centroid_hz": 207,
+    "feel": "tier 0 plank, wall piece, take 1: scrap plank slapped in + nail-gun clack(s)"
+  },
+  "Construction/Audio/build_place_t0_wall_2.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -18.1,
+    "speaker_momentary_max_lufs": -22.8,
+    "above_4k_pct": 0.07,
+    "below_250_pct": 85.6,
+    "centroid_hz": 229,
+    "feel": "tier 0 plank, wall piece, take 2: scrap plank slapped in + nail-gun clack(s)"
+  },
+  "Construction/Audio/build_place_t0_small_0.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -19.0,
+    "speaker_momentary_max_lufs": -22.3,
+    "above_4k_pct": 0.05,
+    "below_250_pct": 38.9,
+    "centroid_hz": 280,
+    "feel": "tier 0 plank, small piece, take 0: scrap plank slapped in + nail-gun clack(s)"
+  },
+  "Construction/Audio/build_place_t0_small_1.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -19.4,
+    "speaker_momentary_max_lufs": -22.9,
+    "above_4k_pct": 0.06,
+    "below_250_pct": 45.2,
+    "centroid_hz": 283,
+    "feel": "tier 0 plank, small piece, take 1: scrap plank slapped in + nail-gun clack(s)"
+  },
+  "Construction/Audio/build_place_t0_small_2.wav": {
+    "seconds": 0.55,
+    "peak_dbfs": -2.19,
+    "momentary_max_lufs": -19.0,
+    "speaker_momentary_max_lufs": -22.2,
+    "above_4k_pct": 0.08,
+    "below_250_pct": 40.7,
+    "centroid_hz": 309,
+    "feel": "tier 0 plank, small piece, take 2: scrap plank slapped in + nail-gun clack(s)"
+  },
+  "Construction/Audio/build_place_t1_floor_0.wav": {
+    "seconds": 0.8,
+    "peak_dbfs": -5.07,
+    "momentary_max_lufs": -18.9,
+    "speaker_momentary_max_lufs": -20.3,
+    "above_4k_pct": 0.01,
+    "below_250_pct": 10.0,
+    "centroid_hz": 388,
+    "feel": "tier 1 steel, floor piece, take 0: sheet steel clang with a wobble, tamed ring"
+  },
+  "Construction/Audio/build_place_t1_floor_1.wav": {
+    "seconds": 0.8,
+    "peak_dbfs": -6.12,
+    "momentary_max_lufs": -19.5,
+    "speaker_momentary_max_lufs": -20.9,
+    "above_4k_pct": 0.01,
+    "below_250_pct": 10.7,
+    "centroid_hz": 394,
+    "feel": "tier 1 steel, floor piece, take 1: sheet steel clang with a wobble, tamed ring"
+  },
+  "Construction/Audio/build_place_t1_floor_2.wav": {
+    "seconds": 0.8,
+    "peak_dbfs": -6.39,
+    "momentary_max_lufs": -20.1,
+    "speaker_momentary_max_lufs": -21.5,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 9.6,
+    "centroid_hz": 380,
+    "feel": "tier 1 steel, floor piece, take 2: sheet steel clang with a wobble, tamed ring"
+  },
+  "Construction/Audio/build_place_t1_wall_0.wav": {
+    "seconds": 0.8,
+    "peak_dbfs": -5.4,
+    "momentary_max_lufs": -18.5,
+    "speaker_momentary_max_lufs": -20.3,
+    "above_4k_pct": 0.01,
+    "below_250_pct": 8.7,
+    "centroid_hz": 347,
+    "feel": "tier 1 steel, wall piece, take 0: sheet steel clang with a wobble, tamed ring"
+  },
+  "Construction/Audio/build_place_t1_wall_1.wav": {
+    "seconds": 0.8,
+    "peak_dbfs": -5.55,
+    "momentary_max_lufs": -18.9,
+    "speaker_momentary_max_lufs": -20.9,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 57.6,
+    "centroid_hz": 333,
+    "feel": "tier 1 steel, wall piece, take 1: sheet steel clang with a wobble, tamed ring"
+  },
+  "Construction/Audio/build_place_t1_wall_2.wav": {
+    "seconds": 0.8,
+    "peak_dbfs": -6.55,
+    "momentary_max_lufs": -19.8,
+    "speaker_momentary_max_lufs": -21.5,
+    "above_4k_pct": 0.01,
+    "below_250_pct": 10.4,
+    "centroid_hz": 351,
+    "feel": "tier 1 steel, wall piece, take 2: sheet steel clang with a wobble, tamed ring"
+  },
+  "Construction/Audio/build_place_t1_small_0.wav": {
+    "seconds": 0.8,
+    "peak_dbfs": -7.15,
+    "momentary_max_lufs": -19.2,
+    "speaker_momentary_max_lufs": -20.3,
+    "above_4k_pct": 0.01,
+    "below_250_pct": 7.8,
+    "centroid_hz": 428,
+    "feel": "tier 1 steel, small piece, take 0: sheet steel clang with a wobble, tamed ring"
+  },
+  "Construction/Audio/build_place_t1_small_1.wav": {
+    "seconds": 0.8,
+    "peak_dbfs": -5.41,
+    "momentary_max_lufs": -19.8,
+    "speaker_momentary_max_lufs": -20.9,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 8.0,
+    "centroid_hz": 426,
+    "feel": "tier 1 steel, small piece, take 1: sheet steel clang with a wobble, tamed ring"
+  },
+  "Construction/Audio/build_place_t1_small_2.wav": {
+    "seconds": 0.8,
+    "peak_dbfs": -6.64,
+    "momentary_max_lufs": -20.6,
+    "speaker_momentary_max_lufs": -21.5,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 10.2,
+    "centroid_hz": 458,
+    "feel": "tier 1 steel, small piece, take 2: sheet steel clang with a wobble, tamed ring"
+  },
+  "Construction/Audio/build_place_t2_floor_0.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -2.64,
+    "momentary_max_lufs": -14.5,
+    "speaker_momentary_max_lufs": -20.7,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 87.7,
+    "centroid_hz": 192,
+    "feel": "tier 2 plate, floor piece, take 0: heavy plate slam: deep body, sub thump, struck-edge clank, rivet rattle"
+  },
+  "Construction/Audio/build_place_t2_floor_1.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -2.19,
+    "momentary_max_lufs": -14.5,
+    "speaker_momentary_max_lufs": -21.7,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 90.2,
+    "centroid_hz": 171,
+    "feel": "tier 2 plate, floor piece, take 1: heavy plate slam: deep body, sub thump, struck-edge clank, rivet rattle"
+  },
+  "Construction/Audio/build_place_t2_floor_2.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -3.35,
+    "momentary_max_lufs": -14.5,
+    "speaker_momentary_max_lufs": -21.5,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 90.7,
+    "centroid_hz": 174,
+    "feel": "tier 2 plate, floor piece, take 2: heavy plate slam: deep body, sub thump, struck-edge clank, rivet rattle"
+  },
+  "Construction/Audio/build_place_t2_wall_0.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -14.5,
+    "speaker_momentary_max_lufs": -21.8,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 91.3,
+    "centroid_hz": 161,
+    "feel": "tier 2 plate, wall piece, take 0: heavy plate slam: deep body, sub thump, struck-edge clank, rivet rattle"
+  },
+  "Construction/Audio/build_place_t2_wall_1.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -3.29,
+    "momentary_max_lufs": -14.5,
+    "speaker_momentary_max_lufs": -22.5,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 91.3,
+    "centroid_hz": 151,
+    "feel": "tier 2 plate, wall piece, take 1: heavy plate slam: deep body, sub thump, struck-edge clank, rivet rattle"
+  },
+  "Construction/Audio/build_place_t2_wall_2.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -2.83,
+    "momentary_max_lufs": -14.5,
+    "speaker_momentary_max_lufs": -21.9,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 90.1,
+    "centroid_hz": 164,
+    "feel": "tier 2 plate, wall piece, take 2: heavy plate slam: deep body, sub thump, struck-edge clank, rivet rattle"
+  },
+  "Construction/Audio/build_place_t2_small_0.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -1.6,
+    "momentary_max_lufs": -16.1,
+    "speaker_momentary_max_lufs": -22.1,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 87.3,
+    "centroid_hz": 208,
+    "feel": "tier 2 plate, small piece, take 0: heavy plate slam: deep body, sub thump, struck-edge clank, rivet rattle"
+  },
+  "Construction/Audio/build_place_t2_small_1.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -3.5,
+    "momentary_max_lufs": -14.5,
+    "speaker_momentary_max_lufs": -20.6,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 83.4,
+    "centroid_hz": 200,
+    "feel": "tier 2 plate, small piece, take 1: heavy plate slam: deep body, sub thump, struck-edge clank, rivet rattle"
+  },
+  "Construction/Audio/build_place_t2_small_2.wav": {
+    "seconds": 0.95,
+    "peak_dbfs": -2.48,
+    "momentary_max_lufs": -14.5,
+    "speaker_momentary_max_lufs": -20.8,
+    "above_4k_pct": 0.0,
+    "below_250_pct": 89.9,
+    "centroid_hz": 202,
+    "feel": "tier 2 plate, small piece, take 2: heavy plate slam: deep body, sub thump, struck-edge clank, rivet rattle"
+  }
+}

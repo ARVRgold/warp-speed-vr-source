@@ -1,0 +1,83 @@
+#if UNITY_6000_0_OR_NEWER
+using System;
+using UnityEngine;
+using Ashfall.Integration.Playable.Networking;
+using Ashfall.Integration.Playable.UI;
+namespace Ashfall.Integration.Playable.Soundscape
+{
+    // The LAN countdown owns the downbeat. Offline rounds play from the local live edge.
+    public sealed class R26MatchStartAudio:MonoBehaviour
+    {
+        const double Downbeat=.96, ScheduleAhead=.10;
+        R23PlayableLoop root;AudioSource voice;AudioClip clip;R24LanLobby playedLobby;long epoch=-1;int round;
+        // Wave 7 (playtest-1 item 5): R26MatchStart (Flesh and Blood) plus eight CC0 variants R28MatchStart_1..8
+        // (tools/speed-audio/build_wave7_music.py), all with the riff downbeat at 0.96 s. LAN picks from (epoch, round) so
+        // every player hears the same sting; offline adds a per-launch salt. Never the same sting twice in a row.
+        AudioClip[] stings;int lastSting=-1;readonly int offlineSalt=Environment.TickCount;
+        public static R26MatchStartAudio Active {get;private set;}
+        public int StingIndex {get;private set;}
+        public int Starts {get;private set;}
+        public string Failure {get;private set;}
+        public void Initialize(R23PlayableLoop owner)
+        {
+            Active=this;root=owner;var child=new GameObject("R26 match start sting");child.transform.SetParent(transform,false);
+            voice=child.AddComponent<AudioSource>();voice.playOnAwake=false;voice.loop=false;voice.spatialBlend=0;voice.dopplerLevel=0;voice.priority=64;
+            clip=Resources.Load<AudioClip>("R26MatchStart");
+            var found=new System.Collections.Generic.List<AudioClip>();if(clip!=null)found.Add(clip);
+            for(int i=1;i<=8;i++){var variant=Resources.Load<AudioClip>("R28MatchStart_"+i);if(variant!=null)found.Add(variant);}
+            stings=found.ToArray();if(clip==null&&stings.Length>0)clip=stings[0];
+            if(clip==null){Failure="R26MatchStart resource missing";Debug.LogWarning("R26 match start cue unavailable: "+Failure);}
+        }
+        void LateUpdate()
+        {
+            if(root==null||voice==null||clip==null)return;
+            if(!root.Ready||root.Lobby==null){voice.Stop();return;}
+            voice.volume=R23MenuAudioEdges.Gain(root.UI.Settings.SfxVolume);
+            var lobby=root.LanSession==null?null:root.LanSession.Lobby;
+            if(lobby==null){
+                if(!root.MatchActive||root.Lobby.Visible){voice.Stop();return;}
+                Play(null,root.MatchEpoch,root.MatchRound,false,0);
+                return;
+            }
+            var selection=lobby.SelectedMap;
+            if(selection==null||!selection.Active||selection.Cancelled||selection.Results||selection.Rules==null||!lobby.OwnWorldLoaded||!lobby.ClockSynchronized){voice.Stop();return;}
+            double countdown=lobby.RoundCountdown;
+            if(countdown>Downbeat+ScheduleAhead)return;
+            if(countdown>0||(root.MatchActive&&root.LanRoundBound&&root.MatchRound==selection.Round&&!root.Lobby.Visible))
+                Play(lobby,selection.Epoch,selection.Round,true,countdown);
+        }
+        void Play(R24LanLobby lobby,long nextEpoch,int nextRound,bool synchronized,double countdown)
+        {
+            if(playedLobby==lobby&&epoch==nextEpoch&&round==nextRound)return;
+            playedLobby=lobby;epoch=nextEpoch;round=nextRound;voice.Stop();
+            if(stings!=null&&stings.Length>0)
+            {
+                long mix=nextEpoch*73856093L^(long)nextRound*19349663L^(synchronized?0L:offlineSalt*83492791L);
+                int pick=(int)((mix^(mix>>29))&0x7fffffff)%stings.Length;if(pick==lastSting&&stings.Length>1)pick=(pick+1)%stings.Length;
+                lastSting=StingIndex=pick;clip=stings[pick];
+            }
+            double downbeatDsp=UnityEngine.AudioSettings.dspTime+(synchronized?countdown:Downbeat);
+            if(root.Soundscape!=null)root.Soundscape.CueMatchMusic(voice.volume>0?downbeatDsp+clip.length-Downbeat+.2:downbeatDsp);
+            if(voice.volume<=0)return;
+            double delay=synchronized?countdown-Downbeat:0;
+            voice.clip=clip;voice.timeSamples=delay<0?(int)Math.Round(-delay*clip.frequency):0;
+            int offset=voice.timeSamples;
+            if(delay>0)voice.PlayScheduled(UnityEngine.AudioSettings.dspTime+delay);else voice.Play();
+            Starts++;
+            if(R25NetBot.Requested)Debug.LogFormat("R26 MUSIC start clip={0} length={1:F3} channels={2} rate={3} load={4} epoch={5} round={6} countdown={7:F3} delay={8:F3} offset={9} gain={10:F3}",clip.name,clip.length,clip.channels,clip.frequency,clip.loadState,epoch,round,countdown,delay,offset,voice.volume);
+        }
+        public void PlayWaveCue(int wave)
+        {
+            if(root==null||voice==null||stings==null||stings.Length==0||wave<=1)return;
+            voice.volume=R23MenuAudioEdges.Gain(root.UI.Settings.SfxVolume);
+            if(voice.volume<=0)return;
+            long mix=(root.MatchEpoch+1)*73856093L^(long)wave*19349663L^offlineSalt*83492791L;
+            int pick=(int)((mix^(mix>>29))&0x7fffffff)%stings.Length;if(pick==lastSting&&stings.Length>1)pick=(pick+1)%stings.Length;
+            lastSting=StingIndex=pick;clip=stings[pick];
+            voice.Stop();voice.clip=clip;voice.timeSamples=0;voice.Play();Starts++;
+        }
+        void OnDisable(){if(voice!=null)voice.Stop();}
+        void OnDestroy(){if(Active==this)Active=null;if(voice!=null)Destroy(voice.gameObject);}
+    }
+}
+#endif

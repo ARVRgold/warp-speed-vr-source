@@ -1,0 +1,22 @@
+Library/
+Temp/
+Logs/
+obj/
+Builds/
+build/
+UserSettings/
+Tools/
+*.csproj
+*.sln
+
+# SPEED local build/check artifacts
+deliverables/
+build.lock
+.utmp/
+**/__pycache__/
+tools/speed-maps/build/
+.cc0-work/
+.audio-backup-wave2d/
+
+# crash dumps of the editor
+mono_crash.*

@@ -1,0 +1,72 @@
+"""Floor 5, DEEP CUTS (0.5.0): what water, a whale and a very big fish sound like (group "deep"). Everything here is made by this project's own instruments; the rest down there is borrowed (PitSound.Like)."""
+from sfx_kit import *
+world('deep', 34)
+wet = lambda y, t=.7, w=.28: ev(np.asarray(room(eq(y, ('lp', 4800)), w, t, 'hall', 4), F), .001, .12)       # everything down there happens in a big wet hall
+def slosh(r, d, lo=160, hi=1500, k=3.0): n = ns(d); return norm(noise(r, n, lo, hi)*np.sin(np.pi*np.linspace(0, 1, n)**.55).astype(F)**k)
+# ------------------------------------------------------------------ the swimmer
+G('swim_stroke', lambda r, i: mx((0, slosh(r, .5+.05*i, 170+20*i, 1300+140*i, 2.0)), (.05, BUB(r, .4, 22, 260, 900, 1.7), .4)), 4, -25, rg=12)
+G('swim_splash', lambda r, i: hit_bus(mx((0, B(r, .4, 300, 7000, 8, .004)), (0, TH([170, 140][i], 60, .25, 14, 2.2, 9), .8), (.05, slosh(r, .8, 250, 3200, 1.2), .7), (.1, BUB(r, .9, 34, 240, 1200, 1.8), .7))), 2, -17, rg=26)
+G('swim_bubbles', lambda r, i: mx((0, BUB(r, .5+.1*i, 26, 320, 1300, 1.9)), (0, slosh(r, .4, 300, 1500, 2), .2)), 3, -27, rg=10)
+def scoot(r):           # a kitchen mixer that learned to swim: pieces of 1.2 s that overlap
+    L = 1.2; return ev(eq(norm(norm(MOT(r, L, [62, 62], 5, .16, .25))[:ns(L)]+.55*hum(L, 124, (1, 2, 3, 5), .9)*lfo(L, 11, .25)+.35*noise(r, ns(L), 220, 1500)*lfo(L, 7, .5)), ('lp', 2600), ('hp', 90)), .22, .24)
+G('scooter_loop', lambda r, i: scoot(r), 2, -25, rg=16)
+G('swim_rush', lambda r, i: wet(mx((0, W(r, .75, 150, 1900+300*i, .45, 1.8)), (.05, BUB(r, .6, 40, 220, 900, 1.6), .55), (.0, TH(120, 58, .4, 9, 2.2, 5), .5))), 2, -17, rg=36)
+G('flood_loop', lambda r, i: ev(eq(norm(noise(r, ns(7.2), 90, 2600)*lfo(7.2, 9, .25)*lfo(7.2, 23, .15, 1)+.5*noise(r, ns(7.2), 60, 420)*lfo(7.2, 5, .4)+.35*norm(BUB(r, 7.2, 30, 140, 700, 1.6))[:ns(7.2)]), ('lp', 3000), ('pk', 320, 4, .8)), .5, 1.6), 1, -20, rg=60)
+# ------------------------------------------------------------------ foes
+def humm(r, i):         # it hums before it bites: a tune that climbs three steps, mouth shut
+    f = [98, 110][i]; return wet(mx((0, V(r, [f, f*1.02], 'uu', .42, .5, breath=.05, vib=.02, a=.03, rel=.05)), (.40, V(r, [f*1.12, f*1.14], 'uu', .36, .5, breath=.05, vib=.02, a=.02, rel=.05)), (.74, V(r, [f*1.33, f*1.5], 'uo', .46, .55, breath=.07, vib=.04, a=.02, rel=.07), 1.15)), .5, .22)
+G('moray_hum', humm, 2, -17.5, rg=34)
+G('jelly_zap', lambda r, i: wet(mx((0, ELE(r, .35, [140, 165, 190][i], .7, 5)), (0, K(r, 'glass', [1180, 1400, 1580][i], .3, .8), .4), (0, QU(r, [500, 900, 380], .22, 45, .5), .4)), .4, .2), 3, -18, rg=24)
+G('hammerhead_growl', lambda r, i: wet(mx((0, rawr(r, [[70, 92, 120], [64, 88, 112]][i], .85, .8, 'uoa')), (.0, TH(95, 50, .5, 6, 2, 4), .5), (.55, K(r, 'iron', [240, 210][i], .3), .35)), .6, .25), 2, -16, rg=40)
+G('angler_growl', lambda r, i: wet(mx((0, rawr(r, [[44, 58, 82, 60], [50, 66, 92, 58]][i], 1.35, .45, 'uoau')), (0, V(r, [88, 120, 160], 'uoa', 1.3, .4, rough=.7, breath=.5, a=.1), .5), (.1, BUB(r, 1.2, 14, 90, 340, 1.5), .6)), 1.3, .35), 2, -14.5, rg=80)
+G('angler_snap', lambda r, i: wet(hit_bus(mx((0, K(r, 'box', [150, 128][i], .25), 1), (0, K(r, 'wood', [430, 380][i], .16), .9), (0, TH(170, 48, .5, 11, 2.8, 6), 1), (0, B(r, .07, 300, 5200, 60), .7), (.03, slosh(r, .5, 160, 1400, 1.5), .5))), .9, .3), 2, -12.5, rg=80)
+def inhale(r): d = 2.2; n = ns(d); w = np.linspace(.04, 1, n).astype(F)**1.5; return wet(mx((0, eq(noise(r, n, 120, 2200)*w, ('pk', 480, 7, .8))), (0, V(r, [52, 66, 104], 'uoa', d, .4, rough=.6, breath=.9, a=.4, rel=.05), .7), (.4, BUB(r, 1.8, 20, 120, 600, 1.8), .4)), .9, .3)
+G('angler_inhale', lambda r, i: inhale(r), 1, -15, rg=90)
+G('angler_gulp', lambda r, i: wet(mx((0, PO(r, 150, .3, .45)), (.02, SQ(r, .4, 420, 90, .8), .7), (.12, TH(110, 40, .6, 8, 2.6, 4), 1), (.45, BUB(r, .8, 10, 70, 260, 1.4), .8)), 1.0, .35), 1, -13, rg=90)
+def burp(r): return wet(mx((0, rawr(r, [62, 84, 110, 96, 70], 2.1, .5, 'uoaoa')), (0, ZI(r, 2.0, 38, 62, 260, 1300, .8), .8), (1.95, TH(140, 50, .5, 9, 2.6, 5), .7), (2.0, BUB(r, 1.1, 30, 160, 900, 1.8), .8), (.1, W(r, 2.0, 120, 1800, .7, 1.4), .5)), 1.2, .3)
+G('angler_burp', lambda r, i: burp(r), 1, -11.5, rg=99)
+G('lure_call', lambda r, i: wet(mx((0, K(r, 'ding', [1318, 1568][i], .7, .7)), (.16, K(r, 'ding', [1568, 1976][i], .8, .7), .9), (.32, K(r, 'bell', [2093, 2349][i], .9, .5), .5)), 1.0, .35), 2, -20, rg=60)
+G('hose_whizz', lambda r, i: wet(mx((0, QU(r, [420, 1200, 700, 1500, 520, 980, 300], 1.7, 52, .7, .01, .2, .8)), (0, noise(r, ns(1.7), 500, 5200)*lfo(1.7, 15, .5)*dec(ns(1.7), 1.0), .6), (0, BUB(r, 1.7, 44, 200, 900, 1.8), .5)), .4, .15), 1, -15.5, rg=50)
+G('heart_beat', lambda r, i: hit_bus(mx((0, TH(118, 44, .5, 9, 3.0, 5)), (0, K(r, 'box', 92, .3), .6), (.24, TH(96, 40, .45, 8, 2.8, 6), .75), (0, dirt(norm(np.sin(TAU*58*tv(.5))*np.exp(-tv(.5)*5)).astype(F), 3), .5))), 1, -14, rg=60)
+# ------------------------------------------------------------------ BIG WALTER
+def sing(r):            # the low end: two long notes that slide into each other, and the sea answers
+    y = mx((0, V(r, [58, 65, 87, 82], 'uuou', 2.6, .3, breath=.12, vib=.015, vr=3.2, a=.5, rel=.6)), (2.0, V(r, [87, 73, 65, 49], 'uoou', 3.2, .3, breath=.12, vib=.02, vr=2.8, a=.5, rel=.9)), (.3, whi(r, [180, 220, 330, 290], 2.6, .1, .01, .6, .8), .22), (2.4, whi(r, [330, 262, 196], 2.9, .1, .01, .6, 1.0), .22)); y = norm(y)+.45*norm(np.tanh(y*3)); return ev(room(y.astype(F), .55, 2.6, 'hall', 7), .02, .6)
+G('whale_sing', lambda r, i: sing(r), 1, -13.5, rg=120)
+G('whale_low', lambda r, i: ev(room(norm(V(r, [[72, 58, 49], [62, 66, 46]][i], 'uou', 1.9, .3, rough=.25, breath=.2, vib=.02, vr=4, a=.15, rel=.5)+0).astype(F), .5, 1.8, 'hall', 6), .01, .4), 2, -15.5, rg=90)
+G('sock_pull', lambda r, i: wet(mx((0, SQ(r, .6, [300, 360, 420][i], [520, 640, 760][i], .8)), (0, CLO(r, .6, 180, 1600, 5), .8), (.1, STR(r, [[90, 120], [104, 140], [120, 165]][i], .5), .4)), .5, .2), 3, -17, rg=30)
+G('sock_pop', lambda r, i: wet(hit_bus(mx((0, PO(r, 190, .28, 3.0)), (0, TH(210, 60, .4, 10, 2.8, 7), .8), (.02, BUB(r, 1.4, 60, 180, 1300, 1.9), .8), (.05, W(r, .9, 200, 2600, .3, 1.6), .5))), 1.0, .3), 1, -12.5, rg=60)
+# ------------------------------------------------------------------ things
+G('glass_crack', lambda r, i: hit_bus(mx((0, K(r, 'glass', [1900, 1650, 1450][i], .25), .8), (0, B(r, .03, 1500, 11000, 160)), (.02, CK(r, .4+.1*i, [120, 40, 14], (900, 2400, 5200), .004, .8), .8), (.0, TH(190, 90, .15), .4))), 3, -16, rg=50)
+G('glass_burst', lambda r, i: hit_bus(mx((0, BANG(r, .5, 90, 7000, 9), .8), (0, SHA(r, 1.3, 70, 1500, 8200, .4), .9), (0, TH(150, 42, .8, 8, 3, 4), 1), (.05, noise(r, ns(2.2), 120, 3000)*dec(ns(2.2), 1.3), .9), (.3, BUB(r, 1.8, 40, 140, 800, 1.7), .6))), 1, -11.5, rg=99)
+G('chain_break', lambda r, i: wet(hit_bus(mx((0, K(r, 'iron', [310, 270][i], .7), 1), (0, B(r, .05, 700, 9000, 90), .7), (0, TH(180, 60, .3), .7), *[(.08+.07*k, K(r, 'iron', 520+60*(k % 3), .2), .4*.85**k) for k in range(8)])), .8, .22), 2, -14, rg=50)
+G('oyster_creak', lambda r, i: wet(CK(r, .5, [[26, 40, 34], [32, 24, 44], [22, 36, 50]][i], (300, 760, 1700), .012, .4), .4, .2), 3, -21, rg=16)
+G('oyster_open', lambda r, i: wet(mx((0, CK(r, .55, [18, 60, 90], (260, 700, 1500), .012, .4), .7), (.45, PO(r, 240, .2, 2.2)), (.5, BUB(r, .9, 34, 260, 1300, 1.9), .7), (.55, K(r, 'ding', 1568, .8, .6), .35)), .7, .25), 1, -17, rg=24)
+G('wheel_turn', lambda r, i: wet(mx((0, CK(r, .42, [[34, 52], [40, 30], [28, 46]][i], (210, 640, 1500), .014, .35)), (0, K(r, 'iron', [180, 200, 165][i], .3), .4), (.05, QU(r, [[520, 700], [640, 540], [480, 760]][i], .3, 38, .5), .3)), .5, .2), 3, -19, rg=24)
+G('fork_ring', lambda r, i: ev(room(mx((0, K(r, 'ding', [880, 988, 784][i], 1.6, 1.0), 1), (0, K(r, 'bell', [1760, 1976, 1568][i], 1.0, .7), .35), (0, K(r, 'tin', 2400, .08), .3), (0, TH(200, 90, .12), .4)).astype(F), .3, .9, 'hall', 5), .0005, .3), 3, -16.5, rg=34)
+# ------------------------------------------------------------------ 0.5.1: a wall, a mouth, and who lives in the stomach
+G('cork_in', lambda r, i: wet(hit_bus(mx((0, SQ(r, .22, 260, 520, .6), .7), (.18, PO(r, 150, .22, .5), 1), (.18, K(r, 'wood', [260, 230][i], .14), .8), (.20, TH(130, 60, .25, 8, 2, 5), .7), (.26, BUB(r, .5, 24, 260, 1100, 1.8), .4))), .5, .2), 2, -15.5, rg=34)
+G('chain_drop', lambda r, i: wet(mx((0, K(r, 'iron', [250, 215][i], .5), 1), *[(.10+.13*k+.02*(k % 3), K(r, 'iron', 330+50*(k % 4)-8*k, .22), .55*.93**k) for k in range(11)], (1.2, TH(110, 50, .4, 8, 2, 5), .8), (1.25, slosh(r, .7, 140, 1100, 1.6), .5)), 1.0, .26), 2, -15.5, rg=50)
+def dies(r): d = 1.5; n = ns(d); f = np.linspace(1, .28, n)**1.4*124; p = np.cumsum(f)/SR*TAU; y = sum(np.sin(p*k)/k for k in (1, 2, 3, 5)); return wet(mx((0, (norm(y)*np.linspace(1, .25, n)*(1+.4*np.sin(np.cumsum(np.linspace(13, 3, n))/SR*TAU))).astype(F)), (1.42, K(r, 'tin', 420, .12), .5), (1.5, BUB(r, 1.0, 30, 160, 900, 1.8), .8)), .5, .2)
+G('scooter_die', lambda r, i: dies(r), 1, -16, rg=30)
+G('wall_crack', lambda r, i: wet(hit_bus(mx((0, TH(120, 34, 1.0, 9, 3.2, 5), 1), (0, B(r, .09, 90, 3200, 30), .8), (.02, CK(r, 1.5, [90, 60, 24, 8], (180, 520, 1500), .012, .7), .9), (.05, noise(r, ns(1.6), 60, 700)*dec(ns(1.6), 1.6), .7), (.5, BUB(r, 1.1, 22, 120, 600, 1.7), .4))), 1.3, .3), 2, -12.5, rg=120)
+def falls(r): d = 4.2; n = ns(d); return ev(room(hit_bus(mx((0, BANG(r, 1.0, 40, 5200, 6), 1), (0, TH(105, 28, 1.6, 9, 3.4, 5), 1), (.03, noise(r, n, 50, 1900)*dec(n, .9), 1), (.05, CK(r, 2.4, [80, 90, 50, 26, 12, 6], (140, 420, 1200), .016, .8), .9), *[(.5+.33*k+.09*(k % 2), TH(120-8*(k % 4), 42, .4, 8, 2.4, 6), .55*.86**k) for k in range(8)], (.4, BUB(r, 3.2, 40, 90, 700, 1.6), .6), (.3, W(r, 3.0, 90, 1500, .3, 1.4), .6))).astype(F), .45, 2.2, 'hall', 6), .001, .7)
+G('wall_burst', lambda r, i: falls(r), 1, -10.0, rg=160)
+G('stone_land', lambda r, i: wet(mx((0, TH([120, 104, 92][i], 40, .5, 8, 2.4, 6), 1), (0, B(r, .06, 120, 1500, 40), .5), (.04, slosh(r, .7, 120, 1000, 1.6), .6)), .7, .2), 3, -17, rg=44)
+def maw(r): d = 2.0; return wet(mx((0, rawr(r, [44, 52, 74, 90], d, .4, 'uoaa'), .8), (0, W(r, d, 80, 900, .7, 1.3), .8), (.2, CLO(r, 1.4, 120, 900, 4), .5), (.5, BUB(r, 1.4, 18, 80, 420, 1.6), .5)), 1.2, .36)
+G('maw_open', lambda r, i: maw(r), 1, -13, rg=80)
+G('maw_shut', lambda r, i: wet(hit_bus(mx((0, CLO(r, .7, 140, 900, 4), .5), (.55, K(r, 'wood', 210, .28), 1), (.55, TH(120, 36, .9, 9, 2.8, 5), 1), (.62, K(r, 'box', 100, .3), .7), (.7, BUB(r, 1.0, 20, 80, 400, 1.6), .5))), 1.2, .36), 1, -12.5, rg=80)
+# HUNGER PANG: a gong on two legs in a bad mood; what he strikes is his own stomach
+gong = lambda r, f, d: room(mx((0, K(r, 'iron', f, d, .8), .8), (0, K(r, 'bell', f*1.48, d*.9, .6), .6), (0, K(r, 'bell', f*2.07, d*.6, .5), .4), (0, K(r, 'iron', f*.51, d*1.1, .7), .8), (0, TH(f*1.1, f*.5, .5, 7, 2, 5), .8), (.02, noise(r, ns(d), 700, 5200)*np.sin(np.pi*np.linspace(0, 1, ns(d))**.35).astype(F)**2*dec(ns(d), 2.0), .22)).astype(F), .4, 1.4, 'hall', 6)
+G('hungerpang_do_gong', lambda r, i: hit_bus(ev(gong(r, [98, 87][i], 2.2), .0005, .5)), 2, -12.5, rg=60)
+G('hungerpang_tell_gong', lambda r, i: ev(mx((0, V(r, [70, 92, 118, 150], 'uoo', .85, .35, rough=.6, breath=.4, a=.05, rel=.04)), (.0, BUB(r, .9, 14, 70, 260, 1.5), .7), (.2, K(r, 'iron', [98, 87][i], .7, .15), .25)), .01, .08), 2, -16, rg=40)
+G('hungerpang_grr', lambda r, i: ev(mx((0, ZI(r, 1.1, [34, 30, 38][i], [58, 48, 66][i], 120, 700, .8), .8), (0, V(r, [[62, 80, 58], [54, 70, 88], [76, 60, 72]][i], 'uou', 1.0, .35, rough=.7, breath=.4, a=.1, rel=.15)), (.2, BUB(r, .9, 9, 60, 220, 1.4), .6)), .03, .2), 3, -18, rg=24)
+G('hungerpang_step', lambda r, i: mx((0, TH([95, 86, 104][i], 45, .2, 9, 2, 7)), (0, K(r, 'iron', [392, 350, 415][i], .22, .2), .22), (.02, SQ(r, .12, 200, 320, .4), .3)), 3, -21, rg=16)
+G('hungerpang_hit', lambda r, i: ev(gong(r, [220, 196, 247][i], .8), .0005, .2), 3, -16, rg=34)
+G('hungerpang_die', lambda r, i: ev(mx((0, gong(r, 98, 1.6), .7), (.3, V(r, [150, 110, 72, 50], 'aou', 1.2, .4, rough=.6, breath=.4), .9), *[(1.2+.20*k*(.9**k), K(r, 'iron', 196+14*k, .4*.86**k, .5), .7*.86**k) for k in range(9)]), .001, .4), 1, -13.5, rg=50)
+# BUTTERFLIES: a cloud of nerves; the wings are what you hear, the teeth are in them
+def flut(r, d, f, up=1.0): n = ns(d); a = np.linspace(1, up, n); p = np.cumsum(f*a)/SR*TAU; g = np.clip(np.sin(p), 0, 1)**3; return norm(noise(r, n, 700, 5200)*g*(1+.3*np.sin(tv(d)*TAU*3.1))).astype(F)
+G('butterflies_loop', lambda r, i: ev(mx((0, flut(r, 1.5, [21, 25][i])), (0, flut(r, 1.5, [27, 19][i]), .8), (0, whi(r, [[1240, 1320, 1180], [1100, 1210, 1160]][i], 1.5, .1, .02, .7, .4), .10)), .25, .3), 2, -25, rg=18)
+G('butterflies_tell_dive', lambda r, i: ev(mx((0, flut(r, .75, 24, 2.4)), (0, whi(r, [[700, 1100, 1900], [780, 1240, 2100]][i], .7, .1, .02, .8, .3), .35), (.0, CK(r, .7, [14, 30, 60], (1600, 3200, 5200), .003, .6), .5)), .03, .05), 2, -17.5, rg=34)
+G('butterflies_do_bite', lambda r, i: hit_bus(mx(*[(.035*k, K(r, 'wood', 900+110*((k*5+i) % 7), .05), .8) for k in range(6)], (0, B(r, .05, 900, 7000, 70), .5), (0, flut(r, .3, 34), .5))), 3, -16.5, rg=26)
+G('butterflies_hit', lambda r, i: hit_bus(mx((0, flut(r, .35, 40, .5), .8), (0, B(r, .04, 500, 5200, 60), .6), (.02, whi(r, [[2100, 1200], [1900, 1000], [2300, 1400]][i], .2, .1, .02, .6, .1), .3))), 3, -18.5, rg=26)
+G('butterflies_die', lambda r, i: ev(mx((0, flut(r, .9, 34, .25)), (0, whi(r, [1900, 1300, 700, 420], .9, .12, .03, .8, .3), .4), (.1, PO(r, 380, .12, 1.5), .5), (.22, PO(r, 460, .12, 1.5), .4), (.35, PO(r, 330, .12, 1.5), .4)), .002, .15), 2, -17, rg=34)

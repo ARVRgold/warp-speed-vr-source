@@ -1,0 +1,188 @@
+[
+{
+"name": "eye-0",
+"kind": "spawn",
+"position": [
+-206.0,
+4.651,
+183.0
+],
+"yaw": 146.6,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-1",
+"kind": "spawn",
+"position": [
+205.0,
+4.436,
+-101.0
+],
+"yaw": 296.2,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-2",
+"kind": "spawn",
+"position": [
+-209.0,
+10.966,
+-196.0
+],
+"yaw": 336.8,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-3",
+"kind": "spawn",
+"position": [
+101.0,
+7.601000000000001,
+-207.0
+],
+"yaw": 259.0,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-4",
+"kind": "spawn",
+"position": [
+-111.0,
+5.016,
+-49.0
+],
+"yaw": 66.2,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-5",
+"kind": "spawn",
+"position": [
+110.0,
+5.942,
+197.0
+],
+"yaw": 209.2,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-6",
+"kind": "spawn",
+"position": [
+-75.0,
+6.621,
+117.0
+],
+"yaw": 197.3,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "eye-7",
+"kind": "spawn",
+"position": [
+71.0,
+7.047000000000001,
+125.0
+],
+"yaw": 209.6,
+"pitch": 2,
+"fov": 90
+},
+{
+"name": "ov-south",
+"position": [
+0,
+150,
+-300
+],
+"lookAt": [
+0,
+20,
+0
+],
+"fov": 70
+},
+{
+"name": "warm",
+"position": [
+-68,
+9.2,
+-54
+],
+"yaw": 48,
+"pitch": -8,
+"fov": 90
+},
+{
+"name": "glide",
+"position": [
+-150,
+75,
+-60
+],
+"lookAt": [
+0,
+55,
+20
+],
+"fov": 80
+},
+{
+"name": "crown",
+"position": [
+60,
+85,
+-70
+],
+"lookAt": [
+-10,
+55,
+10
+],
+"fov": 80
+},
+{
+"name": "court-w",
+"position": [
+-212,
+18.5,
+-83
+],
+"yaw": 70,
+"pitch": -4,
+"fov": 90
+},
+{
+"name": "river",
+"position": [
+10,
+9,
+-70
+],
+"lookAt": [
+0,
+14,
+0
+],
+"fov": 85
+},
+{
+"name": "plan",
+"ortho": true,
+"position": [
+0,
+400,
+0
+],
+"yaw": 0,
+"pitch": 90,
+"orthoSize": 240
+}
+]

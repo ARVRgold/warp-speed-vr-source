@@ -1,0 +1,348 @@
+{
+  "schema": "warpspeed.profile/1",
+  "created": "2026-12-23T17:51:47Z",
+  "xp": 8822,
+  "counters": {
+    "play:left_early": 1,
+    "soundcheck": 1,
+    "events": 7,
+    "soundcheck_events": 1,
+    "warps": 1,
+    "road_m": 61927,
+    "top_speed": 95,
+    "longest_glide": 36,
+    "biggest_climb": 109,
+    "patch:terminal_velocity": 1,
+    "play:pedal:fuzz": 5,
+    "play:pedal:mute": 1,
+    "play:pedal:reverb": 8,
+    "play:pedal:delay": 9,
+    "race_events": 5,
+    "races_finished": 5,
+    "rings": 521,
+    "gold_rings": 60,
+    "sour_notes": 9,
+    "rival_hits": 107,
+    "groove_m": 6957,
+    "active_seconds": 1316,
+    "patch:road_crew": 1,
+    "picks": 9,
+    "play:stayed": 1,
+    "gig_events": 1,
+    "kills": 14,
+    "deaths": 3,
+    "headshot_kills": 3,
+    "speed_kills": 1,
+    "streaks_earned": 1,
+    "race_wins": 4,
+    "podiums": 4,
+    "patch:podium": 1,
+    "patch:winner": 1,
+    "gold_records": 1,
+    "patch:gold_record": 1,
+    "patch:needle_drop": 1,
+    "clean_races": 1,
+    "patch:clean_set": 1
+  },
+  "lastFirstEventBonus": "2026-12-23",
+  "unlocked": {
+    "mode:waves": {
+      "at": "2026-12-23T17:53:17Z",
+      "by": "level:2"
+    },
+    "map:no-vacancy": {
+      "at": "2026-12-23T17:53:17Z",
+      "by": "level:2"
+    },
+    "trail-color:solar-flame": {
+      "at": "2026-12-23T17:53:17Z",
+      "by": "level:2"
+    },
+    "outfit:cinder_scout": {
+      "at": "2026-12-23T17:53:17Z",
+      "by": "patch:terminal_velocity"
+    },
+    "map:amp-sky": {
+      "at": "2026-12-23T17:57:44Z",
+      "by": "level:3"
+    },
+    "riff:slam_dance": {
+      "at": "2026-12-23T17:57:44Z",
+      "by": "level:3"
+    },
+    "riff:feedback_loop": {
+      "at": "2026-12-23T17:57:44Z",
+      "by": "level:3"
+    },
+    "outfit:turbo_ghost": {
+      "at": "2026-12-23T17:57:44Z",
+      "by": "level:3"
+    },
+    "outfit:rivet_bruiser": {
+      "at": "2026-12-23T17:57:44Z",
+      "by": "patch:road_crew"
+    },
+    "grenade:shield": {
+      "at": "2026-12-23T17:58:29Z",
+      "by": "pick:3"
+    },
+    "gun:drum45": {
+      "at": "2026-12-23T17:58:46Z",
+      "by": "pick:3"
+    },
+    "vehicle:hoverbike": {
+      "at": "2026-12-23T18:05:41Z",
+      "by": "level:4"
+    },
+    "map:starwell": {
+      "at": "2026-12-23T18:05:41Z",
+      "by": "level:4"
+    },
+    "gun:scorch": {
+      "at": "2026-12-23T18:05:41Z",
+      "by": "level:5"
+    },
+    "trail-pattern:hazard": {
+      "at": "2026-12-23T18:05:41Z",
+      "by": "level:5"
+    },
+    "gun:mp5": {
+      "at": "2026-12-23T18:06:01Z",
+      "by": "pick:5"
+    },
+    "melee:cyberblade": {
+      "at": "2026-12-23T18:06:14Z",
+      "by": "pick:5"
+    },
+    "gun:s85": {
+      "at": "2026-12-23T18:06:24Z",
+      "by": "pick:5"
+    },
+    "streak:ground_drone": {
+      "at": "2026-12-23T18:10:45Z",
+      "by": "level:6"
+    },
+    "mode:free_for_all": {
+      "at": "2026-12-23T18:10:45Z",
+      "by": "level:6"
+    },
+    "feature:build": {
+      "at": "2026-12-23T18:10:45Z",
+      "by": "level:6"
+    },
+    "circuit:2": {
+      "at": "2026-12-23T18:10:45Z",
+      "by": "level:6"
+    },
+    "map:backstage": {
+      "at": "2026-12-23T18:10:45Z",
+      "by": "level:6"
+    },
+    "outfit:tidewrecker": {
+      "at": "2026-12-23T18:10:45Z",
+      "by": "patch:podium"
+    },
+    "outfit:verdant_reclaimer": {
+      "at": "2026-12-23T18:10:45Z",
+      "by": "patch:winner"
+    },
+    "glider:switchblade": {
+      "at": "2026-12-23T18:14:25Z",
+      "by": "level:7"
+    },
+    "riff:live_wire": {
+      "at": "2026-12-23T18:14:25Z",
+      "by": "level:7"
+    },
+    "riff:roadie": {
+      "at": "2026-12-23T18:14:25Z",
+      "by": "level:7"
+    },
+    "outfit:riot_spark": {
+      "at": "2026-12-23T18:14:25Z",
+      "by": "level:7"
+    },
+    "record:2": {
+      "at": "2026-12-23T18:14:25Z",
+      "by": "race-stars:5"
+    },
+    "glider:baton": {
+      "at": "2026-12-23T18:14:25Z",
+      "by": "beat:conductor"
+    },
+    "outfit:circuit_jester": {
+      "at": "2026-12-23T18:14:25Z",
+      "by": "patch:gold_record"
+    },
+    "mode:bootleg": {
+      "at": "2026-12-23T18:17:37Z",
+      "by": "level:8"
+    },
+    "map:lullaby": {
+      "at": "2026-12-23T18:17:37Z",
+      "by": "level:8"
+    },
+    "trail-color:violet-magenta": {
+      "at": "2026-12-23T18:17:37Z",
+      "by": "level:8"
+    },
+    "outfit:riot": {
+      "at": "2026-12-23T18:17:37Z",
+      "by": "level:8"
+    },
+    "outfit:mirage_thief": {
+      "at": "2026-12-23T18:17:37Z",
+      "by": "patch:needle_drop"
+    },
+    "map:hot-wax": {
+      "at": "2026-12-23T18:21:05Z",
+      "by": "level:9"
+    },
+    "mode:team_revive": {
+      "at": "2026-12-23T18:21:05Z",
+      "by": "level:9"
+    },
+    "rule:katanas": {
+      "at": "2026-12-23T18:21:05Z",
+      "by": "level:9"
+    },
+    "record:3": {
+      "at": "2026-12-23T18:21:05Z",
+      "by": "race-stars:12"
+    },
+    "outfit:lantern_keeper": {
+      "at": "2026-12-23T18:21:05Z",
+      "by": "patch:clean_set"
+    },
+    "gun:awp": {
+      "at": "2026-12-23T18:22:02Z",
+      "by": "pick:9"
+    },
+    "gun:vec": {
+      "at": "2026-12-23T18:22:23Z",
+      "by": "pick:9"
+    },
+    "gun:hand50": {
+      "at": "2026-12-23T18:22:28Z",
+      "by": "pick:9"
+    },
+    "gun:m60": {
+      "at": "2026-12-23T18:23:03Z",
+      "by": "pick:9"
+    }
+  },
+  "notes": {
+    "passed": "gun:uzis,gun:pump12"
+  },
+  "career": {
+    "tracks": {
+      "soundhole": {
+        "place": 4,
+        "race": 257.423,
+        "lap": 77.412,
+        "runs": 1,
+        "stars": 4
+      },
+      "tape-deck": {
+        "place": 1,
+        "race": 204.311,
+        "lap": 63.707,
+        "runs": 1,
+        "stars": 7
+      },
+      "ghost-train": {
+        "place": 1,
+        "race": 194.702,
+        "lap": 59.791,
+        "runs": 1,
+        "stars": 7
+      },
+      "underpass": {
+        "place": 1,
+        "race": 175.331,
+        "lap": 51.612,
+        "runs": 1,
+        "stars": 7
+      },
+      "scrapheap": {
+        "place": 1,
+        "race": 184.941,
+        "lap": 55.487,
+        "runs": 1,
+        "stars": 7
+      }
+    },
+    "band": {
+      "TREBLE": {
+        "you": 5,
+        "streak": 5,
+        "flyer": 1
+      },
+      "BASS": {
+        "you": 5,
+        "streak": 5,
+        "flyer": 1
+      },
+      "ALTO": {
+        "them": 1,
+        "streak": 4,
+        "you": 4,
+        "flyer": 1
+      },
+      "TENOR": {
+        "them": 1,
+        "streak": 4,
+        "you": 4,
+        "flyer": 1
+      },
+      "REED": {
+        "them": 1,
+        "streak": 4,
+        "you": 4,
+        "flyer": 1
+      },
+      "CONDUCTOR": {
+        "you": 1,
+        "streak": 1
+      }
+    },
+    "gigs": {
+      "first_night": {
+        "runs": 1,
+        "done": 1,
+        "stars": 1
+      }
+    },
+    "beaten": {
+      "conductor": {
+        "times": 1
+      }
+    }
+  },
+  "bests": {
+    "track:soundhole": {
+      "seconds": 257.423,
+      "place": 4
+    },
+    "track:tape-deck": {
+      "seconds": 204.311,
+      "place": 1
+    },
+    "track:ghost-train": {
+      "seconds": 194.702,
+      "place": 1
+    },
+    "track:underpass": {
+      "seconds": 175.331,
+      "place": 1
+    },
+    "track:scrapheap": {
+      "seconds": 184.941,
+      "place": 1
+    }
+  },
+  "seen": ["grenade:shield", "gun:drum45", "gun:mp5", "melee:cyberblade", "gun:s85", "gun:vec", "gun:hand50", "gun:m60"],
+  "mastery": {
+    "drum45": 160
+  }
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "file": "build_place_t0_floor_0.wav",
+    "note": "tier 0 plank, floor, take 0: kick + snare + fuzz bass 88 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.1,
+    "momentary_max": -15.4,
+    "speaker_momentary_max": -21.0
+  },
+  {
+    "file": "build_place_t0_floor_1.wav",
+    "note": "tier 0 plank, floor, take 1: kick + tom + fuzz bass 79 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -1.91,
+    "momentary_max": -15.0,
+    "speaker_momentary_max": -21.4
+  },
+  {
+    "file": "build_place_t0_floor_2.wav",
+    "note": "tier 0 plank, floor, take 2: kick + snare flam + fuzz bass 105 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.7,
+    "momentary_max": -16.1,
+    "speaker_momentary_max": -21.9
+  },
+  {
+    "file": "build_place_t0_wall_0.wav",
+    "note": "tier 0 plank, wall, take 0: kick + snare + fuzz bass 98 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.5,
+    "momentary_max": -16.8,
+    "speaker_momentary_max": -21.1
+  },
+  {
+    "file": "build_place_t0_wall_1.wav",
+    "note": "tier 0 plank, wall, take 1: kick + tom + fuzz bass 87 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.1,
+    "momentary_max": -14.9,
+    "speaker_momentary_max": -21.4
+  },
+  {
+    "file": "build_place_t0_wall_2.wav",
+    "note": "tier 0 plank, wall, take 2: kick + snare flam + fuzz bass 117 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.49,
+    "momentary_max": -15.8,
+    "speaker_momentary_max": -21.9
+  },
+  {
+    "file": "build_place_t0_small_0.wav",
+    "note": "tier 0 plank, small, take 0: kick + snare + fuzz bass 110 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.31,
+    "momentary_max": -16.1,
+    "speaker_momentary_max": -21.0
+  },
+  {
+    "file": "build_place_t0_small_1.wav",
+    "note": "tier 0 plank, small, take 1: kick + tom + fuzz bass 98 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.53,
+    "momentary_max": -15.8,
+    "speaker_momentary_max": -21.5
+  },
+  {
+    "file": "build_place_t0_small_2.wav",
+    "note": "tier 0 plank, small, take 2: kick + snare flam + fuzz bass 131 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -3.21,
+    "momentary_max": -16.3,
+    "speaker_momentary_max": -21.8
+  },
+  {
+    "file": "build_place_t1_floor_0.wav",
+    "note": "tier 1 steel, floor, take 0: kick + snare + fuzz bass 74 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.33,
+    "momentary_max": -14.8,
+    "speaker_momentary_max": -20.6
+  },
+  {
+    "file": "build_place_t1_floor_1.wav",
+    "note": "tier 1 steel, floor, take 1: kick + tom + fuzz bass 66 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.8,
+    "momentary_max": -15.8,
+    "speaker_momentary_max": -21.1
+  },
+  {
+    "file": "build_place_t1_floor_2.wav",
+    "note": "tier 1 steel, floor, take 2: kick + snare flam + fuzz bass 88 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -3.0,
+    "momentary_max": -16.9,
+    "speaker_momentary_max": -21.4
+  },
+  {
+    "file": "build_place_t1_wall_0.wav",
+    "note": "tier 1 steel, wall, take 0: kick + snare + fuzz bass 82 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.48,
+    "momentary_max": -14.7,
+    "speaker_momentary_max": -20.6
+  },
+  {
+    "file": "build_place_t1_wall_1.wav",
+    "note": "tier 1 steel, wall, take 1: kick + tom + fuzz bass 73 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.62,
+    "momentary_max": -15.5,
+    "speaker_momentary_max": -21.1
+  },
+  {
+    "file": "build_place_t1_wall_2.wav",
+    "note": "tier 1 steel, wall, take 2: kick + snare flam + fuzz bass 98 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -3.66,
+    "momentary_max": -17.5,
+    "speaker_momentary_max": -21.4
+  },
+  {
+    "file": "build_place_t1_small_0.wav",
+    "note": "tier 1 steel, small, take 0: kick + snare + fuzz bass 92 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.72,
+    "momentary_max": -16.5,
+    "speaker_momentary_max": -20.7
+  },
+  {
+    "file": "build_place_t1_small_1.wav",
+    "note": "tier 1 steel, small, take 1: kick + tom + fuzz bass 82 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.88,
+    "momentary_max": -15.6,
+    "speaker_momentary_max": -21.1
+  },
+  {
+    "file": "build_place_t1_small_2.wav",
+    "note": "tier 1 steel, small, take 2: kick + snare flam + fuzz bass 110 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -3.69,
+    "momentary_max": -17.3,
+    "speaker_momentary_max": -21.4
+  },
+  {
+    "file": "build_place_t2_floor_0.wav",
+    "note": "tier 2 plate, floor, take 0: kick + snare + fuzz bass 66 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.3,
+    "momentary_max": -15.4,
+    "speaker_momentary_max": -20.3
+  },
+  {
+    "file": "build_place_t2_floor_1.wav",
+    "note": "tier 2 plate, floor, take 1: kick + tom + fuzz bass 59 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.31,
+    "momentary_max": -14.4,
+    "speaker_momentary_max": -21.2
+  },
+  {
+    "file": "build_place_t2_floor_2.wav",
+    "note": "tier 2 plate, floor, take 2: kick + snare flam + fuzz bass 79 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.44,
+    "momentary_max": -15.1,
+    "speaker_momentary_max": -21.1
+  },
+  {
+    "file": "build_place_t2_wall_0.wav",
+    "note": "tier 2 plate, wall, take 0: kick + snare + fuzz bass 73 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.33,
+    "momentary_max": -15.0,
+    "speaker_momentary_max": -20.2
+  },
+  {
+    "file": "build_place_t2_wall_1.wav",
+    "note": "tier 2 plate, wall, take 1: kick + tom + fuzz bass 65 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.22,
+    "momentary_max": -14.4,
+    "speaker_momentary_max": -21.2
+  },
+  {
+    "file": "build_place_t2_wall_2.wav",
+    "note": "tier 2 plate, wall, take 2: kick + snare flam + fuzz bass 87 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.71,
+    "momentary_max": -15.0,
+    "speaker_momentary_max": -21.1
+  },
+  {
+    "file": "build_place_t2_small_0.wav",
+    "note": "tier 2 plate, small, take 0: kick + snare + fuzz bass 82 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.55,
+    "momentary_max": -14.4,
+    "speaker_momentary_max": -20.6
+  },
+  {
+    "file": "build_place_t2_small_1.wav",
+    "note": "tier 2 plate, small, take 1: kick + tom + fuzz bass 73 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.2,
+    "momentary_max": -14.5,
+    "speaker_momentary_max": -21.1
+  },
+  {
+    "file": "build_place_t2_small_2.wav",
+    "note": "tier 2 plate, small, take 2: kick + snare flam + fuzz bass 98 Hz + grit",
+    "seconds": 0.3,
+    "peak_dbfs": -2.69,
+    "momentary_max": -15.2,
+    "speaker_momentary_max": -21.1
+  }
+]

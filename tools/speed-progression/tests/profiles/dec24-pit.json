@@ -1,0 +1,63 @@
+{
+  "schema": "warpspeed.profile/1",
+  "created": "2026-12-24T08:00:08Z",
+  "xp": 1125,
+  "notes": {
+    "start": "cx4",
+    "pit_floor": "death-by-catering",
+    "pit_level": "1",
+    "dealt": "gun:p90,gun:magnum,melee:knife"
+  },
+  "career": {
+    "pit": {
+      "lost-and-found": {
+        "picks": ["02"],
+        "beat_1": 1,
+        "best_1": 100.8,
+        "falls": 0,
+        "stars": 7
+      },
+      "death-by-catering": {
+        "point": {
+          "beat": 3,
+          "beats": 13,
+          "level": 1,
+          "lowest": 1,
+          "falls": 0,
+          "seconds": 29.3,
+          "room": "MEAT LOCKER",
+          "whole": true,
+          "bag": []
+        }
+      }
+    },
+    "pit_foes": {
+      "oddsock": {
+        "n": 3
+      },
+      "mamahoard": {
+        "n": 1
+      }
+    }
+  },
+  "counters": {
+    "events": 3,
+    "pit_events": 3,
+    "active_seconds": 130
+  },
+  "lastFirstEventBonus": "2026-12-23",
+  "unlocked": {
+    "mode:waves": {
+      "at": "2026-12-24T08:00:30Z",
+      "by": "level:2"
+    },
+    "map:no-vacancy": {
+      "at": "2026-12-24T08:00:30Z",
+      "by": "level:2"
+    },
+    "trail-color:solar-flame": {
+      "at": "2026-12-24T08:00:30Z",
+      "by": "level:2"
+    }
+  }
+}

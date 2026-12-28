@@ -1,0 +1,104 @@
+{
+  "schema": "warpspeed.profile/1",
+  "created": "2026-12-22T19:12:38Z",
+  "xp": 4660,
+  "career": {
+    "night": {
+      "duets": {
+        "full_chord": 1
+      },
+      "best": {
+        "wave": 12,
+        "volume": 1
+      }
+    }
+  },
+  "counters": {
+    "duets": 1,
+    "events": 1,
+    "waves_events": 1,
+    "kills": 73,
+    "headshot_kills": 29,
+    "streaks_earned": 1,
+    "best_wave": 12,
+    "warps": 1,
+    "nights_survived": 1,
+    "best_volume": 1,
+    "active_seconds": 45,
+    "patch:last_call": 1
+  },
+  "lastFirstEventBonus": "2026-12-22",
+  "mastery": {
+    "mk18": 750
+  },
+  "unlocked": {
+    "mode:waves": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:2"
+    },
+    "map:no-vacancy": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:2"
+    },
+    "trail-color:solar-flame": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:2"
+    },
+    "map:amp-sky": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:3"
+    },
+    "riff:slam_dance": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:3"
+    },
+    "riff:feedback_loop": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:3"
+    },
+    "outfit:turbo_ghost": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:3"
+    },
+    "vehicle:hoverbike": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:4"
+    },
+    "map:starwell": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:4"
+    },
+    "gun:scorch": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:5"
+    },
+    "trail-pattern:hazard": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:5"
+    },
+    "streak:ground_drone": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:6"
+    },
+    "mode:free_for_all": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:6"
+    },
+    "feature:build": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:6"
+    },
+    "circuit:2": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:6"
+    },
+    "map:backstage": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "level:6"
+    },
+    "outfit:verdant_reclaimer": {
+      "at": "2026-12-22T19:15:13Z",
+      "by": "patch:last_call"
+    }
+  }
+}

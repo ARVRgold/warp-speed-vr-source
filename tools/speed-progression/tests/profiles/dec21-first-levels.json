@@ -1,0 +1,310 @@
+{
+  "schema": "warpspeed.profile/1",
+  "created": "2026-12-22T04:47:25Z",
+  "xp": 76600,
+  "unlocked": {
+    "map:screamline": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:2"
+    },
+    "gun:p90": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:2"
+    },
+    "trail-color:solar-flame": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:2"
+    },
+    "mode:free_for_all": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:3"
+    },
+    "gun:awp": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:3"
+    },
+    "outfit:turbo_ghost": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:3"
+    },
+    "map:starwell": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:3"
+    },
+    "mode:waves": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:4"
+    },
+    "gun:akm": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:4"
+    },
+    "melee:knife": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:4"
+    },
+    "streak:ground_drone": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:5"
+    },
+    "gun:px4": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:5"
+    },
+    "trail-pattern:hazard": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:5"
+    },
+    "map:lullaby": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:5"
+    },
+    "feature:build": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:6"
+    },
+    "gun:mp5": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:6"
+    },
+    "vehicle:hoverbike": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:7"
+    },
+    "gun:pump12": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:7"
+    },
+    "grenade:smoke": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:7"
+    },
+    "outfit:riot_spark": {
+      "at": "2026-12-22T04:47:33Z",
+      "by": "level:7"
+    },
+    "mode:team_revive": {
+      "at": "2026-12-22T04:47:34Z",
+      "by": "level:8"
+    },
+    "gun:cx4": {
+      "at": "2026-12-22T04:47:34Z",
+      "by": "level:8"
+    },
+    "trail-color:violet-magenta": {
+      "at": "2026-12-22T04:47:34Z",
+      "by": "level:8"
+    },
+    "map:windseam": {
+      "at": "2026-12-22T04:47:34Z",
+      "by": "level:8"
+    },
+    "gun:magnum": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:9"
+    },
+    "grenade:flash": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:9"
+    },
+    "feature:more_rules": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:10"
+    },
+    "gun:uzis": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:10"
+    },
+    "outfit:nitro_fang": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:10"
+    },
+    "map:last-berth": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:10"
+    },
+    "streak:ultralight": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:11"
+    },
+    "gun:fal": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:11"
+    },
+    "gun:mp9": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:12"
+    },
+    "gun:m60": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:12"
+    },
+    "trail-pattern:checker": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:12"
+    },
+    "map:cloudweir": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:12"
+    },
+    "map:spillway": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:12"
+    },
+    "map:sodium-knot": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:12"
+    },
+    "vehicle:tank": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:13"
+    },
+    "gun:tec9": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:13"
+    },
+    "gun:spr": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:13"
+    },
+    "gun:dt11": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:14"
+    },
+    "melee:excalibur": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:14"
+    },
+    "trail-color:acid-teal": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:14"
+    },
+    "map:stonewood": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:14"
+    },
+    "gun:rfb": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:15"
+    },
+    "outfit:oxblood_ace": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:15"
+    },
+    "gun:vec": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:16"
+    },
+    "grenade:zone": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:16"
+    },
+    "map:shaft": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:16"
+    },
+    "vehicle:helicopter": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:17"
+    },
+    "gun:hand50": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:17"
+    },
+    "gun:s85": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:18"
+    },
+    "grenade:shield": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:18"
+    },
+    "trail-color:rose-gold": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:18"
+    },
+    "gun:drum45": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:19"
+    },
+    "trail-pattern:circuit": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:19"
+    },
+    "gun:hyper2": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:20"
+    },
+    "gun:lever": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:21"
+    },
+    "melee:cyberblade": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:21"
+    },
+    "gun:matadors": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:22"
+    },
+    "trail-color:ice-sky": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:22"
+    },
+    "gun:scorch": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:23"
+    },
+    "trail-pattern:flame-pulse": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:23"
+    },
+    "gun:drum12": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:24"
+    },
+    "gun:amr50": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:25"
+    },
+    "gun:smaw": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:26"
+    },
+    "trail-color:lime-indigo": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:26"
+    },
+    "gun:xbow": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:27"
+    },
+    "trail-pattern:glitch-bars": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:28"
+    },
+    "trail-pattern:overdrive": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:29"
+    },
+    "gun:gl40": {
+      "at": "2026-12-22T04:47:35Z",
+      "by": "level:30"
+    }
+  },
+  "lastFirstEventBonus": "2026-12-21",
+  "mastery": {
+    "mk18": 110
+  },
+  "counters": {
+    "events": 1,
+    "match_events": 1,
+    "kills": 9,
+    "assists": 3,
+    "headshot_kills": 1,
+    "speed_kills": 2,
+    "streaks_earned": 1,
+    "wins": 1,
+    "active_seconds": 470
+  }
+}

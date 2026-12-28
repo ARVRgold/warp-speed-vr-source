@@ -1,0 +1,48 @@
+"""Floor 10 (0.5.0): what nobody on the other floors makes (group "home"). 27 names. The five instruments that can be played at the end are one sample each: the floor plays them at the pitch of the chord
+(PitSound.Play has a pitch for that). Notes: bass C2 (36), high string D3 (50), power chord A1 (33), key A4 (69), pedal G4 (67). Everything else is borrowed (PitSound.Like)."""
+from sfx_kit import *
+def soft(y, a=.001, rel=.04): return ev(np.asarray(y, F), a, rel)
+def wire(m, d, k=2.4, bright=.5, hum_=0.0):          # a thick string over a pickup
+    t = tv(d); f = hz(m); return norm(sum(np.sin(TAU*f*q*t*(1+.00012*q*q))*np.exp(-t*(k+.9*q))/q**(1.15-bright*.6)*math.sin(math.pi*q*.19) for q in range(1, 16)).astype(F))
+def ding(m, d=.7, k=5.0): t = tv(d); f = hz(m); return norm(sum(np.sin(TAU*f*q*t+q)*np.exp(-t*k*(1+.5*j))*g for j, (q, g) in enumerate(((1, 1), (2.0, .35), (3.01, .22), (5.4, .10)))).astype(F))
+def servo(r, d, a, b): n = ns(d); f = np.linspace(a, b, n); p = TAU*np.cumsum(f)/SR; return norm((np.sin(p)+.5*np.sin(2*p+1)+.35*np.sin(3.01*p)+.16*noise(r, n, 900, 6000)).astype(F))
+world('home', 34)
+# ------------------------------------------------------------------ the band room
+G('h_bass', lambda r, i: soft(mx((0, dirt(eq(wire(36, 1.7, 1.5, .55), ('lp', 3400)), 1.5)), (0, B(r, .018, 700, 5200, 210), [.16, .22][i])), .0006, .3), 2, -15, rg=30)
+G('h_high', lambda r, i: soft(mx((0, dirt(eq(wire(50, 1.3, 2.0, .8), ('lp', 5200)), 1.7)), (0, B(r, .014, 1200, 7000, 240), [.18, .25][i])), .0005, .25), 2, -16, rg=30)
+G('h_chord', lambda r, i: soft(GT([(0, [33, 40, 45, 52], 1.9, 1, 'open')], 2.1, 'crunch', 910+i, 3), .0008, .45), 2, -14, rg=34)
+G('h_key', lambda r, i: soft(mx((0, dirt(mx((0, ding(69, 1.1, 3.6)), (0, ding(81, .7, 7), .3), (0, wire(57, 1.0, 3, .3), .35)), 1.4)), (0, K(r, 'plastic', 900, .03), .14)), .0008, .2), 1, -17, rg=28)
+G('h_pedal', lambda r, i: hit_bus(mx((0, K(r, 'iron', 520, .10), .8), (0, TH(170, 80, .09), .8), (.05, K(r, 'plastic', 1500, .03), .5), (.06, ding(67, .6, 5), .7), (.06, servo(r, .3, 300, 780)*dec(ns(.3), 7), .3)), 1.2), 1, -16, rg=24)
+# ------------------------------------------------------------------ the story
+G('h_plug', lambda r, i: hit_bus(mx((0, K(r, 'iron', 300, .22), .8), (0, TH(150, 46, .5), 1), (.0, B(r, .05, 200, 5000, 60), .8), (.05, hum(1.2, 55, (1, 2, 3, 5, 7, 9), .6)*dec(ns(1.2), 2.6), .6), (.08, ELE(r, .4, 100, .6), .35)), 1.5), 1, -13, rg=80)
+G('h_shrink', lambda r, i: soft(mx((0, bend(GT([(0, [33, 40, 45, 52], 1.6, 1, 'open')], 1.7, 'crunch', 921, 3), [1, 1, 1.25, 1.8, 2.8, 4.2]), .9), (.15, whi(r, [240, 420, 900, 2400, 4200], 1.2, .3, .02, .05, .3), .5), (1.15, PO(r, 1500, .07), .8)), .002, .2), 1, -13, rg=60)
+G('h_dim', lambda r, i: hit_bus(mx((0, K(r, 'plastic', 420, .06), .7), *[(.05+.085*k, K(r, 'plastic', 1250-120*k, .03), .55) for k in range(6)], (.05, servo(r, .62, 330, 74)*dec(ns(.62), 1.4), .55), (.62, TH(110, 40, .4), 1)), 1.3), 1, -14, rg=80)
+G('h_cymbal', lambda r, i: soft(mx((0, noise(r, ns(2.6), 500, 13000)*dec(ns(2.6), 2.3), .6), *[(0, K(r, 'dish', f*(1+.06*i), 2.6, 1, 0, 9), g) for f, g in ((170, .9), (263, .7), (411, .6), (640, .5))], (0, TH(140, 60, .2), .6)), .0006, .5), 2, -14, rg=70)
+# ------------------------------------------------------------------ the small ones
+world('dustbunny', 26)
+G('dustbunny_tell', lambda r, i: soft(mx((0, W(r, .5, 300, 3600, .85, 1.7), .7), (.04, V(r, [[300, 520, 760], [330, 560, 820]][i], 'uoi', .42, 1.7, breath=.5, rough=.1, a=.05), .7)), .01, .04), 2, -18, rg=24)
+G('dustbunny_do', lambda r, i: soft(mx((0, B(r, .24, 160, 2600, 17)), (0, V(r, [[620, 900, 420], [560, 820, 380]][i], 'aeu', .20, 1.8, breath=.5), .6), (.03, FL(r, .25, 34, 300, 3200, 4), .4)), .002, .05), 2, -17, rg=26)
+world('termite', 26)
+G('termite_tell', lambda r, i: soft(mx((0, CK(r, .55, [18, 46], [(420, 1100, 2600), (480, 1250, 2900)][i], .012, .4)), (.05, QU(r, [500, 760], .45, 40, .5), .35)), .002, .04), 2, -17.5, rg=24)
+G('termite_do', lambda r, i: hit_bus(mx((0, K(r, 'wood', [520, 610][i], .09)), (.05, K(r, 'wood', [430, 500][i], .08), .8), (.0, RIP(r, .16, 140, 380), .5)), 1.3), 2, -16, rg=26)
+world('sparkplug', 28)
+G('sparkplug_tell', lambda r, i: soft(mx((0, ELE(r, .7, 120, .35, 0, 8000)*cv([.15, .4, 1], ns(.7)).astype(F), .7), (0, servo(r, .7, [260, 300][i], [980, 1100][i]), .4)), .01, .02), 2, -17, rg=26)
+G('sparkplug_do', lambda r, i: hit_bus(mx((0, B(r, .03, 900, 12000, 120)), (0, ELE(r, .28, 100, 1, 9), .7), (0, K(r, 'tin', [900, 1040][i], .16), .5), (0, TH(210, 80, .1), .6)), 1.4), 2, -15.5, rg=30)
+world('moth', 26)
+G('moth_tell', lambda r, i: soft(mx((0, FL(r, .6, [21, 24][i], 260, 3400, 4)*cv([.3, .6, 1], ns(.6)).astype(F)), (.06, V(r, [[520, 640, 900], [480, 600, 860]][i], 'uui', .45, 1.9, breath=.35, vib=.05), .4)), .01, .04), 2, -18, rg=24)
+world('remote', 28)
+G('remote_tell', lambda r, i: soft(mx(*[(k*[.13, .105][i], ding([76, 76, 79, 83][k], .1, 18), .8) for k in range(4)], (0, servo(r, .5, 190, 420), .25)), .001, .03), 2, -18, rg=26)
+G('remote_do', lambda r, i: hit_bus(mx((0, K(r, 'plastic', 640, .08), .9), (0, whi(r, [1320, 900, 420, 300], .34, .08, 0, .002, .12), .7), (0, B(r, .02, 900, 8000, 160), .5)), 1.3), 1, -16, rg=28)
+world('clip', 26)
+G('clip_tell', lambda r, i: soft(mx((0, CK(r, .5, [30, 70], (900, 2300, 5200), .02, .2), .6), (.05, bend(K(r, 'bar', [540, 600][i], .5, .7, .04, 2), [.8, .9, 1.1, 1.5]), .6)), .002, .03), 2, -18, rg=24)
+G('clip_do', lambda r, i: hit_bus(mx((0, TW(r, [150, 172][i], [380, 430][i], .3, (900, 2300, 5200)), .9), (0, K(r, 'bar', [700, 790][i], .22), .6), (0, B(r, .012, 1500, 9000, 260), .4)), 1.3), 2, -16, rg=28)
+# ------------------------------------------------------------------ room 06 and rooms 10, 11
+world('vacuumtube', 60)
+G('vacuumtube_tell', lambda r, i: soft(mx((0, servo(r, 1.05, [70, 80][i], [210, 236][i]), .8), (0, noise(r, ns(1.05), 200, 5200)*cv([.1, .5, 1], ns(1.05)).astype(F), .5), (.1, V(r, [[70, 90, 130], [76, 100, 146]][i], 'uoa', .85, .5, rough=.7, breath=.4, drive=1.8), .5)), .02, .05), 2, -15.5, rg=60)
+G('vacuumtube_do', lambda r, i: hit_bus(mx((0, noise(r, ns(1.3), 160, 6500)*cv([0, 1, .9, .7, 0], ns(1.3)).astype(F), .7), (0, servo(r, 1.3, [236, 220][i], [120, 104][i])*dec(ns(1.3), 1.2), .7), (0, TH(140, 48, .4), .9), (.02, TIN(r, .5, 24), .25)), 1.4), 2, -14, rg=66)
+world('offswitch', 60)
+G('offswitch_tell', lambda r, i: soft(mx((0, ding([72, 74][i], .5, 5), .9), (.16, ding([67, 69][i], .7, 4), .9), (.02, servo(r, .5, 130, 190), .22), (0, K(r, 'plastic', 700, .05), .4)), .001, .1), 2, -15.5, rg=60)
+G('offswitch_do', lambda r, i: hit_bus(mx((0, K(r, 'plastic', [330, 290][i], .12)), (0, TH(150, 52, .26), .9), (.0, B(r, .02, 700, 8000, 170), .6), (.02, W(r, .35, 300, 4200, .2, 2), .6)), 1.4), 2, -15, rg=60)
+world('offopen', 80)
+G('offopen_tell', lambda r, i: soft(mx((0, ding([60, 62][i], .8, 3.4), .8), (.18, ding([55, 57][i], 1.0, 3), .8), (0, servo(r, .95, [52, 58][i], [118, 130][i]), .6), (0, CK(r, .7, [14, 34], (180, 520, 1400), .02, .4), .35), (0, TH(120, 44, .3), .7)), .002, .08), 2, -14.5, rg=80)
+G('offopen_do', lambda r, i: hit_bus(mx((0, K(r, 'iron', [150, 132][i], .5), .7), (0, TH(130, 36, .7), 1.1), (0, B(r, .05, 200, 5200, 60), .8), (.03, W(r, .6, 180, 3200, .25, 1.8), .8), (.06, SHA(r, .5, 18, 1400, 6000), .25)), 1.6), 2, -13.5, rg=80)

@@ -1,0 +1,638 @@
+{
+ "texture": "foes",
+ "width": 2048,
+ "height": 2048,
+ "note": "x, y: top left corner of a picture in pixels from the top left. ready false = a dark shape, the foe is not finished yet. line: what the foe says of itself in foe.json; the menu has its own for the others.",
+ "places": [
+  {
+   "id": "oddsock",
+   "name": "ODD SOCK",
+   "line": "Lost its twin in the dryer. Blames you.",
+   "x": 867,
+   "y": 1544,
+   "w": 202,
+   "h": 262,
+   "ready": true
+  },
+  {
+   "id": "binbelly",
+   "name": "BIN BELLY",
+   "line": "Eats everything. Keeps nothing down.",
+   "x": 1067,
+   "y": 1259,
+   "w": 205,
+   "h": 258,
+   "ready": true
+  },
+  {
+   "id": "brollybat",
+   "name": "BROLLY BAT",
+   "line": "Brings its own bad weather.",
+   "x": 748,
+   "y": 839,
+   "w": 260,
+   "h": 203,
+   "ready": true
+  },
+  {
+   "id": "popstar",
+   "name": "POP STAR",
+   "line": "Full of itself. Handle with tacks.",
+   "x": 846,
+   "y": 210,
+   "w": 198,
+   "h": 267,
+   "ready": true
+  },
+  {
+   "id": "jackrat",
+   "name": "JACK RATS",
+   "line": "Two rats, one cable. Do not trip.",
+   "x": 1299,
+   "y": 479,
+   "w": 243,
+   "h": 217,
+   "ready": true
+  },
+  {
+   "id": "klepto",
+   "name": "KLEPTO",
+   "line": "Has your time. And your gun.",
+   "x": 1737,
+   "y": 1421,
+   "w": 224,
+   "h": 236,
+   "ready": true
+  },
+  {
+   "id": "stompers",
+   "name": "STOMPERS",
+   "line": "Left and wrong.",
+   "x": 1752,
+   "y": 257,
+   "w": 245,
+   "h": 216,
+   "ready": true
+  },
+  {
+   "id": "boxershorts",
+   "name": "BOXER SHORTS",
+   "line": "Undefeated. Unwashed.",
+   "x": 708,
+   "y": 1067,
+   "w": 264,
+   "h": 200,
+   "ready": true
+  },
+  {
+   "id": "cartblanche",
+   "name": "CART BLANCHE",
+   "line": "No brakes. No list. No mercy.",
+   "x": 296,
+   "y": 1842,
+   "w": 279,
+   "h": 189,
+   "ready": true
+  },
+  {
+   "id": "moptop",
+   "name": "MOP TOP",
+   "line": "Wipes the floor with you.",
+   "x": 188,
+   "y": 1545,
+   "w": 172,
+   "h": 291,
+   "ready": true
+  },
+  {
+   "id": "lockjaw",
+   "name": "LOCKJAW",
+   "line": "What goes in stays in. What goes near goes in.",
+   "x": 345,
+   "y": 589,
+   "w": 118,
+   "h": 291,
+   "ready": true
+  },
+  {
+   "id": "bside",
+   "name": "B-SIDE",
+   "line": "It knows what you want to hear. It plays the other one.",
+   "x": 449,
+   "y": 6,
+   "w": 187,
+   "h": 284,
+   "ready": true
+  },
+  {
+   "id": "coatcheck",
+   "name": "COAT CHECK",
+   "line": "May I take your coat? And your arms?",
+   "x": 1083,
+   "y": 475,
+   "w": 210,
+   "h": 252,
+   "ready": true
+  },
+  {
+   "id": "sucker",
+   "name": "SUCKER",
+   "line": "It never forgets. It keeps everything in the bag.",
+   "x": 1533,
+   "y": 702,
+   "w": 243,
+   "h": 218,
+   "ready": true
+  },
+  {
+   "id": "sircuddles",
+   "name": "SIR CUDDLES",
+   "line": "He only wants a hug. A long one.",
+   "x": 1752,
+   "y": 948,
+   "w": 239,
+   "h": 222,
+   "ready": true
+  },
+  {
+   "id": "baggageclaim",
+   "name": "BAGGAGE CLAIM",
+   "line": "Please keep your hands and feet with you at all times.",
+   "x": 644,
+   "y": 290,
+   "w": 196,
+   "h": 270,
+   "ready": true
+  },
+  {
+   "id": "mamahoard",
+   "name": "MAMA HOARD",
+   "line": "She kept your drums. She kept everybody's everything.",
+   "x": 6,
+   "y": 6,
+   "w": 387,
+   "h": 243,
+   "ready": true
+  },
+  {
+   "id": "sunnyside",
+   "name": "SUNNY SIDE",
+   "line": "Best served on your face.",
+   "x": 1015,
+   "y": 748,
+   "w": 255,
+   "h": 208,
+   "ready": true
+  },
+  {
+   "id": "kernel",
+   "name": "KERNEL",
+   "line": "Drafted yesterday. Popping today.",
+   "x": 503,
+   "y": 1067,
+   "w": 199,
+   "h": 265,
+   "ready": true
+  },
+  {
+   "id": "popper",
+   "name": "POPPER",
+   "line": "Medium rare, fully loaded.",
+   "x": 6,
+   "y": 1248,
+   "w": 181,
+   "h": 290,
+   "ready": true
+  },
+  {
+   "id": "knifeblock",
+   "name": "KNIFE BLOCK",
+   "line": "Five knives. One idea. Then no knives.",
+   "x": 1501,
+   "y": 950,
+   "w": 244,
+   "h": 216,
+   "ready": true
+  },
+  {
+   "id": "hotdog",
+   "name": "HOT DOG",
+   "line": "Best in show. Worst in stomach.",
+   "x": 1276,
+   "y": 733,
+   "w": 251,
+   "h": 211,
+   "ready": true
+  },
+  {
+   "id": "nigiri",
+   "name": "NIGIRI",
+   "line": "Small rice. Big sword. Bigger ego.",
+   "x": 469,
+   "y": 582,
+   "w": 192,
+   "h": 276,
+   "ready": true
+  },
+  {
+   "id": "hothead",
+   "name": "HOTHEAD",
+   "line": "Rated five peppers. Wanted six.",
+   "x": 1748,
+   "y": 6,
+   "w": 216,
+   "h": 244,
+   "ready": true
+  },
+  {
+   "id": "discjockey",
+   "name": "DISC JOCKEY",
+   "line": "Takes requests. Never plays them.",
+   "x": 1497,
+   "y": 1178,
+   "w": 244,
+   "h": 216,
+   "ready": true
+  },
+  {
+   "id": "silverservice",
+   "name": "SILVER SERVICE",
+   "line": "Would sir care for a bomb?",
+   "x": 1075,
+   "y": 1523,
+   "w": 207,
+   "h": 256,
+   "ready": true
+  },
+  {
+   "id": "icescream",
+   "name": "ICE SCREAM",
+   "line": "Dropped once. Never got over it.",
+   "x": 1782,
+   "y": 703,
+   "w": 222,
+   "h": 239,
+   "ready": true
+  },
+  {
+   "id": "colonelkernel",
+   "name": "COLONEL KERNEL",
+   "line": "Never popped under pressure. Has others for that.",
+   "x": 642,
+   "y": 6,
+   "w": 191,
+   "h": 278,
+   "ready": true
+  },
+  {
+   "id": "pinch",
+   "name": "PINCH",
+   "line": "You are not on the list. You are on the menu.",
+   "x": 978,
+   "y": 1048,
+   "w": 259,
+   "h": 205,
+   "ready": true
+  },
+  {
+   "id": "wobble",
+   "name": "WOBBLE",
+   "line": "Dessert. Yours or his.",
+   "x": 1288,
+   "y": 1433,
+   "w": 215,
+   "h": 245,
+   "ready": true
+  },
+  {
+   "id": "smoothie",
+   "name": "SMOOTHIE OPERATOR",
+   "line": "Everyone gets drawn to him. Eventually.",
+   "x": 667,
+   "y": 566,
+   "w": 199,
+   "h": 267,
+   "ready": true
+  },
+  {
+   "id": "wokstar",
+   "name": "WOK STAR",
+   "line": "Patience. Then the wok.",
+   "x": 6,
+   "y": 1842,
+   "w": 284,
+   "h": 186,
+   "ready": true
+  },
+  {
+   "id": "coldsnap",
+   "name": "COLD SNAP",
+   "line": "Keeps everything. Forgives nothing.",
+   "x": 1050,
+   "y": 210,
+   "w": 204,
+   "h": 259,
+   "ready": true
+  },
+  {
+   "id": "calamari",
+   "name": "CALAMARI DAMAGE",
+   "line": "He was here before the plumbing.",
+   "x": 1782,
+   "y": 479,
+   "w": 242,
+   "h": 218,
+   "ready": true
+  },
+  {
+   "id": "cordonbleugh",
+   "name": "CORDON BLEUGH",
+   "line": "Nine stars. He counted them himself.",
+   "x": 158,
+   "y": 255,
+   "w": 285,
+   "h": 328,
+   "ready": true
+  },
+  {
+   "id": "yesman",
+   "name": "YES MAN",
+   "line": "Great point. Great point. Great point.",
+   "x": 6,
+   "y": 1545,
+   "w": 176,
+   "h": 291,
+   "ready": true
+  },
+  {
+   "id": "spindoctor",
+   "name": "SPIN DOCTOR",
+   "line": "Nobody died. They took a creative pause.",
+   "x": 1132,
+   "y": 1785,
+   "w": 208,
+   "h": 255,
+   "ready": true
+  },
+  {
+   "id": "copycat",
+   "name": "COPYCAT",
+   "line": "One is real. The rest is paper with an attitude.",
+   "x": 839,
+   "y": 6,
+   "w": 268,
+   "h": 198,
+   "ready": true
+  },
+  {
+   "id": "staplegator",
+   "name": "STAPLEGATOR",
+   "line": "Holds everything together. Mostly your trousers.",
+   "x": 1587,
+   "y": 1663,
+   "w": 231,
+   "h": 229,
+   "ready": true
+  },
+  {
+   "id": "talkinghead",
+   "name": "TALKING HEAD",
+   "line": "And now the news. It is about you. It is bad.",
+   "x": 656,
+   "y": 1339,
+   "w": 199,
+   "h": 265,
+   "ready": true
+  },
+  {
+   "id": "tapeworm",
+   "name": "TAPEWORM",
+   "line": "It has heard everything. It hums it back, wrong.",
+   "x": 474,
+   "y": 864,
+   "w": 268,
+   "h": 197,
+   "ready": true
+  },
+  {
+   "id": "groupie",
+   "name": "GROUPIE",
+   "line": "It only wants one picture. Then one more.",
+   "x": 360,
+   "y": 1233,
+   "w": 137,
+   "h": 291,
+   "ready": true
+  },
+  {
+   "id": "boybanned",
+   "name": "BOY BANNED",
+   "line": "Off the air. Not off the beat.",
+   "x": 318,
+   "y": 936,
+   "w": 150,
+   "h": 291,
+   "ready": true
+  },
+  {
+   "id": "subwoofer",
+   "name": "SUB WOOFER",
+   "line": "His bark is worse than your bite.",
+   "x": 1346,
+   "y": 1685,
+   "w": 235,
+   "h": 225,
+   "ready": true
+  },
+  {
+   "id": "ghostwriter",
+   "name": "GHOST WRITER",
+   "line": "Wrote every hit you know. Ask him about it.",
+   "x": 1509,
+   "y": 1400,
+   "w": 221,
+   "h": 238,
+   "ready": true
+  },
+  {
+   "id": "mrtick",
+   "name": "MISTER TICK",
+   "line": "You are late. He is not.",
+   "x": 861,
+   "y": 1274,
+   "w": 200,
+   "h": 264,
+   "ready": true
+  },
+  {
+   "id": "levels",
+   "name": "LEVELS",
+   "line": "It goes up. It goes down. It takes you with it.",
+   "x": 193,
+   "y": 1248,
+   "w": 161,
+   "h": 291,
+   "ready": true
+  },
+  {
+   "id": "bouncer",
+   "name": "BOUNCER",
+   "line": "Your name is not on the list. There is no list.",
+   "x": 872,
+   "y": 483,
+   "w": 205,
+   "h": 259,
+   "ready": true
+  },
+  {
+   "id": "loanshark",
+   "name": "LOAN SHARK",
+   "line": "Low interest. High appetite.",
+   "x": 1243,
+   "y": 962,
+   "w": 252,
+   "h": 210,
+   "ready": true
+  },
+  {
+   "id": "cease",
+   "name": "CEASE",
+   "line": "He objects to everything that is fired.",
+   "x": 1278,
+   "y": 1178,
+   "w": 213,
+   "h": 249,
+   "ready": true
+  },
+  {
+   "id": "desist",
+   "name": "DESIST",
+   "line": "He objects to everything that touches him.",
+   "x": 1299,
+   "y": 6,
+   "w": 230,
+   "h": 229,
+   "ready": true
+  },
+  {
+   "id": "hush",
+   "name": "MISTER HUSH",
+   "line": "Good evening. Please do not make a sound.",
+   "x": 6,
+   "y": 255,
+   "w": 146,
+   "h": 358,
+   "ready": true
+  },
+  {
+   "id": "bighush",
+   "name": "THE BIG HUSH",
+   "line": "Did you think that suit was all of me?",
+   "x": 6,
+   "y": 936,
+   "w": 306,
+   "h": 306,
+   "ready": true
+  },
+  {
+   "id": "pigeon",
+   "name": "CARRIER PIGEON",
+   "line": "Neither snow nor rain nor manners.",
+   "x": 582,
+   "y": 1804,
+   "w": 279,
+   "h": 189,
+   "ready": true
+  },
+  {
+   "id": "spotter",
+   "name": "SPOTTER",
+   "line": "It has seen better. It says so.",
+   "x": 867,
+   "y": 1812,
+   "w": 259,
+   "h": 205,
+   "ready": true
+  },
+  {
+   "id": "dish",
+   "name": "DISH BEST SERVED COLD",
+   "line": "Revenge, with a view.",
+   "x": 449,
+   "y": 296,
+   "w": 189,
+   "h": 280,
+   "ready": true
+  },
+  {
+   "id": "cableguy",
+   "name": "CABLE GUY",
+   "line": "Somewhere between eight and never.",
+   "x": 1748,
+   "y": 1176,
+   "w": 221,
+   "h": 239,
+   "ready": true
+  },
+  {
+   "id": "hotair",
+   "name": "HOT AIR",
+   "line": "Full of it. Has always been full of it.",
+   "x": 366,
+   "y": 1530,
+   "w": 284,
+   "h": 268,
+   "ready": true
+  },
+  {
+   "id": "headliner",
+   "name": "THE HEADLINER",
+   "line": "He never left the stage. The stage left with him.",
+   "x": 6,
+   "y": 620,
+   "w": 333,
+   "h": 310,
+   "ready": true
+  },
+  {
+   "id": "baggagecase",
+   "name": "BAGGAGE CASE",
+   "line": "Has never been opened by its owner. Has opened several owners.",
+   "x": 1346,
+   "y": 1916,
+   "w": 158,
+   "h": 116,
+   "ready": true
+  },
+  {
+   "id": "icecube",
+   "name": "ICE CUBE",
+   "line": "Best before: long ago.",
+   "x": 1511,
+   "y": 1916,
+   "w": 145,
+   "h": 126,
+   "ready": true
+  },
+  {
+   "id": "tentacle",
+   "name": "TENTACLE",
+   "line": "He washes. You get dried.",
+   "x": 656,
+   "y": 1611,
+   "w": 78,
+   "h": 170,
+   "ready": true
+  },
+  {
+   "id": "cb_arm_a",
+   "name": "SOUS ARM",
+   "line": "He cuts corners. You are standing in one.",
+   "x": 503,
+   "y": 1339,
+   "w": 82,
+   "h": 170,
+   "ready": true
+  }
+ ]
+}

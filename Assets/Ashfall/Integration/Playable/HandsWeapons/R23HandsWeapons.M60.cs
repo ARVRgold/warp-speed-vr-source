@@ -1,0 +1,17 @@
+#if UNITY_6000_0_OR_NEWER
+using System;using System.Collections;using Ashfall.Core;using Ashfall.Modules.WeaponHandling;using UnityEngine;
+namespace Ashfall.Integration.Playable.HandsWeapons {
+ public sealed partial class R23HandsWeapons {
+  R24M60View m60View;readonly R23MagazineControls m60Controls=new R23MagazineControls();bool IsM60{get{return ActiveWeaponId=="m60";}}int M60Index{get{return Array.IndexOf(weaponIds,"m60");}}
+  public bool M60Ready{get{return m60View!=null&&m60View.Ready;}}
+  IEnumerator LoadM60Presentation(){m60View=gameObject.AddComponent<R24M60View>();m60View.InitializeModel(weaponModels[M60Index]);while(!m60View.Ready){if(m60View.Failure!=null)throw new InvalidOperationException(m60View.Failure);yield return null;}}
+  void RenderM60Pose(){if(!M60Ready)return;R23ShotPose model;var f=ActiveFeedback;R23WeaponPoseMath.Resolve(NeutralGunFrame(),R24M60Definition.Muzzle,1,f.Distance*ActiveRecoilScale,f.PitchRadians*ActiveRecoilScale,f.YawRadians*ActiveRecoilScale,false,out model,out _);weaponModels[selectedWeapon].SetPositionAndRotation(From(model.Origin),Quaternion.LookRotation(From(model.Forward),From(model.Up)));displayedShot=m60View.ShotPose();muzzle.SetPositionAndRotation(From(displayedShot.Origin),Quaternion.LookRotation(From(displayedShot.Forward),From(displayedShot.Up)));displayedPoseValid=true;}
+  void PresentM60(){if(!M60Ready||round==null)return;var owner=round.ReadM60Instance(IsM60?activeActionId:"m60");if(owner==null)return;bool valid=IsM60&&FeedbackAllowed;m60View.Present(owner,SupportTransform,primaryHand==0,valid);}
+
+  bool TickM60(float dt,bool fire,bool reload){bool suspended=!FeedbackAllowed;var before=round.ActiveSnapshot;ActiveFeedback.Advance(dt);feedbackAdvancedFrame=Time.frameCount;ApplySourceAimTuning(dt,suspended);RenderM60Pose();var accepted=displayedShot;bool wallBlocked=!suspended&&WeaponWallObstructed(ClampedHandPosition(primaryHand),From(accepted.Origin));var controls=haveTrackedControls?trackedControls:new HandlingInput{Enabled=true,PrimaryTracked=true,SupportTracked=true,Desktop=true};controls.Trigger=fire&&!wallBlocked;var hand=haveInputSnapshot?lastInput.Hand(primaryHand):new R23HandInput();var action=m60Controls.Project(!suspended,haveTrackedControls&&reload,true,hand.StickX,hand.StickY,(desktopReloadRequest||!haveTrackedControls)&&reload);controls.Desktop=action==HandlingAction.ReloadStep;if(M60Ready&&haveTrackedControls){
+   controls.SupportLocal=To(m60View.Model.InverseTransformPoint(SupportTransform.position));
+   m60View.AdjustTrackedReloadPoint(round.ReadM60Instance(activeActionId),ref controls);
+  }bool shot=round.StepM60(dt,controls,action,accepted,suspended);var after=round.ActiveSnapshot;if(shot){lastAcceptedShot=accepted;lastAcceptedPoseValid=true;LastAcceptedShotActionId=activeActionId;LastAcceptedNativeShot=after.Shots;ActiveFeedback.AcceptedShot(after.Shots,round.LastM60Shot.Supported);Pulse(primaryHand,.5f,.055f);}if(!suspended&&!String.IsNullOrEmpty(round.M60.ReloadCue)&&audioCues!=null)audioCues.Play("m60",round.M60.ReloadCue,false);if(!suspended&&after.Supported&&!before.Supported)Pulse(SupportHand,.16f,.035f);UpdateWeaponPresentation(true);foreach(var target in targets)target.Refresh(round);previousTrigger=fire;if(!shot)return false;if(audioCues!=null)audioCues.Play("m60","shot",true);return LaunchBullets(accepted.Origin,new[]{accepted.Forward},.045f);}
+ }
+}
+#endif

@@ -1,0 +1,114 @@
+{
+ "entries": [
+  {
+   "id": "zone",
+   "title": "Sci-Fi Granade",
+   "author": "petersoon",
+   "authorUrl": "https://sketchfab.com/petersoon",
+   "sourceUrl": "https://sketchfab.com/3d-models/sci-fi-granade-c2b229ee2f0a4ea39a55f90eb9d90960",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "changes": "The zone grenade. Scaled, fitted and split into moving parts for Warp Speed.",
+   "notice": ""
+  },
+  {
+   "id": "hands",
+   "title": "Godot XR Tools hands",
+   "author": "DigitalN8m4r3 (Miodrag Sejic), Bastiaan Olij and contributors",
+   "authorUrl": "https://github.com/DigitalN8m4r3",
+   "sourceUrl": "https://github.com/GodotVR/godot-xr-tools",
+   "license": "CC0 (model), MIT (toolkit)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "The hands and gloves. Repainted for every character, with our own finger poses.",
+   "notice": "Copyright (c) 2018-2023 Bastiaan Olij and Contributors. MIT License. Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE."
+  },
+  {
+   "id": "ashfall",
+   "title": "Ashfall and OpenPop game code",
+   "author": "The ASHFALL authors",
+   "authorUrl": "",
+   "sourceUrl": "",
+   "license": "MIT",
+   "licenseUrl": "https://opensource.org/license/mit",
+   "changes": "Warp Speed grew out of this code.",
+   "notice": "Copyright (c) 2026 the ASHFALL authors. MIT License, text above."
+  },
+  {
+   "id": "godot",
+   "title": "Filmic tone mapping from Godot Engine",
+   "author": "Godot Engine contributors, Juan Linietsky, Ariel Manzur",
+   "authorUrl": "https://godotengine.org/",
+   "sourceUrl": "https://github.com/godotengine/godot",
+   "license": "MIT",
+   "licenseUrl": "https://opensource.org/license/mit",
+   "changes": "The color curve of the picture, ported to our shader.",
+   "notice": "Copyright (c) 2014-present Godot Engine contributors. Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur. MIT License, text above."
+  },
+  {
+   "id": "firearm",
+   "title": "The Free Firearm Sound Library",
+   "author": "Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney",
+   "authorUrl": "https://opengameart.org/content/the-free-firearm-sound-library",
+   "sourceUrl": "https://opengameart.org/content/the-free-firearm-sound-library",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "Some of the gunshots. Mixed for the game.",
+   "notice": ""
+  },
+  {
+   "id": "karoryfer",
+   "title": "Big Rusty Drums, Black And Green Guitars, Growlybass, 272 Merry Orks",
+   "author": "Karoryfer Samples",
+   "authorUrl": "https://www.karoryfer.com/",
+   "sourceUrl": "https://github.com/sfzinstruments",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "Single notes and hits. The race songs, riffs and mixes are our own.",
+   "notice": ""
+  },
+  {
+   "id": "vcsl",
+   "title": "Versilian Community Sample Library, Legato Vocal Tutorial",
+   "author": "Versilian Studios, sfzinstruments",
+   "authorUrl": "https://versilian-studios.com/",
+   "sourceUrl": "https://github.com/sgossner/VCSL",
+   "license": "CC0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "changes": "Pipe organ, metal hits, claps and choir notes.",
+   "notice": ""
+  },
+  {
+   "id": "voices",
+   "title": "Kokoro-82M speech model",
+   "author": "hexgrad",
+   "authorUrl": "https://huggingface.co/hexgrad",
+   "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M",
+   "license": "Apache 2.0",
+   "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+   "changes": "The voices of the crew are computer voices, pitched and treated. No real person is imitated.",
+   "notice": ""
+  },
+  {
+   "id": "fonts",
+   "title": "Anton, Barlow Condensed, Open Sans, Noto Sans Symbols",
+   "author": "The Anton, Barlow, Open Sans and Noto Project Authors",
+   "authorUrl": "https://fonts.google.com/",
+   "sourceUrl": "https://fonts.google.com/",
+   "license": "SIL Open Font License 1.1",
+   "licenseUrl": "https://openfontlicense.org/",
+   "changes": "Lettering in menus and signs.",
+   "notice": "Copyright 2020 The Anton Project Authors. Copyright 2017 The Barlow Project Authors. Copyright 2020 The Open Sans Project Authors. Copyright 2022 The Noto Project Authors."
+  },
+  {
+   "id": "marker",
+   "title": "Permanent Marker",
+   "author": "Font Diner",
+   "authorUrl": "https://fonts.google.com/specimen/Permanent+Marker",
+   "sourceUrl": "https://fonts.google.com/specimen/Permanent+Marker",
+   "license": "Apache 2.0",
+   "licenseUrl": "https://www.apache.org/licenses/LICENSE-2.0",
+   "changes": "Handwriting in menus and signs.",
+   "notice": ""
+  }
+ ]
+}

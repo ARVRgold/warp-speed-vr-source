@@ -1,0 +1,1350 @@
+{
+ "note": "resource is the Resources.Load path (no extension). Riff and duet posters are pictures only: band is the color strip for the title, body is the quiet paper for the rule text; both are [x, y, width, height] in pixels from the top left. jacket: load the Texture2D and the TextAsset by type, they share one name.",
+ "poster": {
+  "width": 512,
+  "height": 768,
+  "band": [
+   24,
+   560,
+   464,
+   84
+  ],
+  "body": [
+   28,
+   656,
+   456,
+   96
+  ]
+ },
+ "inks": {
+  "gas": "F2EA00",
+  "road": "9DF01A",
+  "noise": "FF2F24",
+  "nerve": "9A5CFF",
+  "gold": "FFC21F"
+ },
+ "count": 179,
+ "pictures": [
+  {
+   "id": "pilot_light",
+   "group": "riffs",
+   "resource": "Warp030/riffs/pilot_light",
+   "width": 512,
+   "height": 768,
+   "family": "gas"
+  },
+  {
+   "id": "hard_landing",
+   "group": "riffs",
+   "resource": "Warp030/riffs/hard_landing",
+   "width": 512,
+   "height": 768,
+   "family": "gas"
+  },
+  {
+   "id": "slam_dance",
+   "group": "riffs",
+   "resource": "Warp030/riffs/slam_dance",
+   "width": 512,
+   "height": 768,
+   "family": "gas"
+  },
+  {
+   "id": "redline",
+   "group": "riffs",
+   "resource": "Warp030/riffs/redline",
+   "width": 512,
+   "height": 768,
+   "family": "gas"
+  },
+  {
+   "id": "slow_burn",
+   "group": "riffs",
+   "resource": "Warp030/riffs/slow_burn",
+   "width": 512,
+   "height": 768,
+   "family": "gas"
+  },
+  {
+   "id": "chain_reaction",
+   "group": "riffs",
+   "resource": "Warp030/riffs/chain_reaction",
+   "width": 512,
+   "height": 768,
+   "family": "gas"
+  },
+  {
+   "id": "rolling_stage",
+   "group": "riffs",
+   "resource": "Warp030/riffs/rolling_stage",
+   "width": 512,
+   "height": 768,
+   "family": "road"
+  },
+  {
+   "id": "toll_booth",
+   "group": "riffs",
+   "resource": "Warp030/riffs/toll_booth",
+   "width": 512,
+   "height": 768,
+   "family": "road"
+  },
+  {
+   "id": "live_wire",
+   "group": "riffs",
+   "resource": "Warp030/riffs/live_wire",
+   "width": 512,
+   "height": 768,
+   "family": "road"
+  },
+  {
+   "id": "lit_fuse",
+   "group": "riffs",
+   "resource": "Warp030/riffs/lit_fuse",
+   "width": 512,
+   "height": 768,
+   "family": "road"
+  },
+  {
+   "id": "long_play",
+   "group": "riffs",
+   "resource": "Warp030/riffs/long_play",
+   "width": 512,
+   "height": 768,
+   "family": "road"
+  },
+  {
+   "id": "ghost_note",
+   "group": "riffs",
+   "resource": "Warp030/riffs/ghost_note",
+   "width": 512,
+   "height": 768,
+   "family": "road"
+  },
+  {
+   "id": "power_chord",
+   "group": "riffs",
+   "resource": "Warp030/riffs/power_chord",
+   "width": 512,
+   "height": 768,
+   "family": "noise"
+  },
+  {
+   "id": "downstroke",
+   "group": "riffs",
+   "resource": "Warp030/riffs/downstroke",
+   "width": 512,
+   "height": 768,
+   "family": "noise"
+  },
+  {
+   "id": "feedback_loop",
+   "group": "riffs",
+   "resource": "Warp030/riffs/feedback_loop",
+   "width": 512,
+   "height": 768,
+   "family": "noise"
+  },
+  {
+   "id": "double_time",
+   "group": "riffs",
+   "resource": "Warp030/riffs/double_time",
+   "width": 512,
+   "height": 768,
+   "family": "noise"
+  },
+  {
+   "id": "smashed_guitar",
+   "group": "riffs",
+   "resource": "Warp030/riffs/smashed_guitar",
+   "width": 512,
+   "height": 768,
+   "family": "noise"
+  },
+  {
+   "id": "wall_of_sound",
+   "group": "riffs",
+   "resource": "Warp030/riffs/wall_of_sound",
+   "width": 512,
+   "height": 768,
+   "family": "noise"
+  },
+  {
+   "id": "thick_skin",
+   "group": "riffs",
+   "resource": "Warp030/riffs/thick_skin",
+   "width": 512,
+   "height": 768,
+   "family": "nerve"
+  },
+  {
+   "id": "blood_drive",
+   "group": "riffs",
+   "resource": "Warp030/riffs/blood_drive",
+   "width": 512,
+   "height": 768,
+   "family": "nerve"
+  },
+  {
+   "id": "roadie",
+   "group": "riffs",
+   "resource": "Warp030/riffs/roadie",
+   "width": 512,
+   "height": 768,
+   "family": "nerve"
+  },
+  {
+   "id": "merch_table",
+   "group": "riffs",
+   "resource": "Warp030/riffs/merch_table",
+   "width": 512,
+   "height": 768,
+   "family": "nerve"
+  },
+  {
+   "id": "hold_music",
+   "group": "riffs",
+   "resource": "Warp030/riffs/hold_music",
+   "width": 512,
+   "height": 768,
+   "family": "nerve"
+  },
+  {
+   "id": "second_encore",
+   "group": "riffs",
+   "resource": "Warp030/riffs/second_encore",
+   "width": 512,
+   "height": 768,
+   "family": "nerve"
+  },
+  {
+   "id": "mains_hum",
+   "group": "duets",
+   "resource": "Warp030/duets/mains_hum",
+   "width": 512,
+   "height": 768,
+   "family": "duet",
+   "ink": "road"
+  },
+  {
+   "id": "pinball",
+   "group": "duets",
+   "resource": "Warp030/duets/pinball",
+   "width": 512,
+   "height": 768,
+   "family": "duet",
+   "ink": "gas"
+  },
+  {
+   "id": "full_chord",
+   "group": "duets",
+   "resource": "Warp030/duets/full_chord",
+   "width": 512,
+   "height": 768,
+   "family": "duet",
+   "ink": "noise"
+  },
+  {
+   "id": "cash_out",
+   "group": "duets",
+   "resource": "Warp030/duets/cash_out",
+   "width": 512,
+   "height": 768,
+   "family": "duet",
+   "ink": "road"
+  },
+  {
+   "id": "soundhole",
+   "group": "tracks",
+   "resource": "Warp030/tracks/soundhole",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "tape_deck",
+   "group": "tracks",
+   "resource": "Warp030/tracks/tape_deck",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "ghost_train",
+   "group": "tracks",
+   "resource": "Warp030/tracks/ghost_train",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "underpass",
+   "group": "tracks",
+   "resource": "Warp030/tracks/underpass",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "scrapheap",
+   "group": "tracks",
+   "resource": "Warp030/tracks/scrapheap",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "static",
+   "group": "tracks",
+   "resource": "Warp030/tracks/static",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "sunken_cost",
+   "group": "tracks",
+   "resource": "Warp030/tracks/sunken_cost",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "conga_line",
+   "group": "tracks",
+   "resource": "Warp030/tracks/conga_line",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "knight_shift",
+   "group": "tracks",
+   "resource": "Warp030/tracks/knight_shift",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "star_jar",
+   "group": "tracks",
+   "resource": "Warp030/tracks/star_jar",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "windfall",
+   "group": "tracks",
+   "resource": "Warp030/tracks/windfall",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "ceasefire",
+   "group": "tracks",
+   "resource": "Warp030/tracks/ceasefire",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "all_nighter",
+   "group": "modes",
+   "resource": "Warp030/modes/all_nighter",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "bootleg",
+   "group": "modes",
+   "resource": "Warp030/modes/bootleg",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "mixtape",
+   "group": "modes",
+   "resource": "Warp030/modes/mixtape",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "tonight",
+   "group": "modes",
+   "resource": "Warp030/modes/tonight",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "demo_tape",
+   "group": "records",
+   "resource": "Warp030/records/demo_tape",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "loud",
+   "group": "records",
+   "resource": "Warp030/records/loud",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "souvenirs",
+   "group": "records",
+   "resource": "Warp030/records/souvenirs",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "big_ideas",
+   "group": "records",
+   "resource": "Warp030/records/big_ideas",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "first_night",
+   "group": "gigs",
+   "resource": "Warp030/gigs/first_night",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "noise_complaint",
+   "group": "gigs",
+   "resource": "Warp030/gigs/noise_complaint",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "runaways",
+   "group": "gigs",
+   "resource": "Warp030/gigs/runaways",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "stage_dive",
+   "group": "gigs",
+   "resource": "Warp030/gigs/stage_dive",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "gravity_run",
+   "group": "gigs",
+   "resource": "Warp030/gigs/gravity_run",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "bootleggers",
+   "group": "gigs",
+   "resource": "Warp030/gigs/bootleggers",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "lightning_rod",
+   "group": "gigs",
+   "resource": "Warp030/gigs/lightning_rod",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "the_heist",
+   "group": "gigs",
+   "resource": "Warp030/gigs/the_heist",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "hoverbike",
+   "group": "toys",
+   "resource": "Warp030/toys/hoverbike",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "tank",
+   "group": "toys",
+   "resource": "Warp030/toys/tank",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "helicopter",
+   "group": "toys",
+   "resource": "Warp030/toys/helicopter",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "ground_drone",
+   "group": "toys",
+   "resource": "Warp030/toys/ground_drone",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "ultralight",
+   "group": "toys",
+   "resource": "Warp030/toys/ultralight",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "nightmare",
+   "group": "toys",
+   "resource": "Warp030/toys/nightmare",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "free_for_all",
+   "group": "toys",
+   "resource": "Warp030/toys/free_for_all",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "team_revive",
+   "group": "toys",
+   "resource": "Warp030/toys/team_revive",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "double_bill",
+   "group": "toys",
+   "resource": "Warp030/toys/double_bill",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "gold_road",
+   "group": "toys",
+   "resource": "Warp030/toys/gold_road",
+   "width": 768,
+   "height": 512
+  },
+  {
+   "id": "fuzz",
+   "group": "icons",
+   "resource": "Warp030/icons/fuzz",
+   "width": 256,
+   "height": 256,
+   "kind": "pedal"
+  },
+  {
+   "id": "flanger",
+   "group": "icons",
+   "resource": "Warp030/icons/flanger",
+   "width": 256,
+   "height": 256,
+   "kind": "pedal"
+  },
+  {
+   "id": "reverb",
+   "group": "icons",
+   "resource": "Warp030/icons/reverb",
+   "width": 256,
+   "height": 256,
+   "kind": "pedal"
+  },
+  {
+   "id": "delay",
+   "group": "icons",
+   "resource": "Warp030/icons/delay",
+   "width": 256,
+   "height": 256,
+   "kind": "pedal"
+  },
+  {
+   "id": "mute",
+   "group": "icons",
+   "resource": "Warp030/icons/mute",
+   "width": 256,
+   "height": 256,
+   "kind": "pedal"
+  },
+  {
+   "id": "screamer",
+   "group": "icons",
+   "resource": "Warp030/icons/screamer",
+   "width": 256,
+   "height": 256,
+   "kind": "pedal"
+  },
+  {
+   "id": "katanas",
+   "group": "icons",
+   "resource": "Warp030/icons/katanas",
+   "width": 256,
+   "height": 256,
+   "kind": "rule"
+  },
+  {
+   "id": "low_gravity",
+   "group": "icons",
+   "resource": "Warp030/icons/low_gravity",
+   "width": 256,
+   "height": 256,
+   "kind": "rule"
+  },
+  {
+   "id": "glass",
+   "group": "icons",
+   "resource": "Warp030/icons/glass",
+   "width": 256,
+   "height": 256,
+   "kind": "rule"
+  },
+  {
+   "id": "lights_out",
+   "group": "icons",
+   "resource": "Warp030/icons/lights_out",
+   "width": 256,
+   "height": 256,
+   "kind": "rule"
+  },
+  {
+   "id": "tank_night",
+   "group": "icons",
+   "resource": "Warp030/icons/tank_night",
+   "width": 256,
+   "height": 256,
+   "kind": "rule"
+  },
+  {
+   "id": "warp_night",
+   "group": "icons",
+   "resource": "Warp030/icons/warp_night",
+   "width": 256,
+   "height": 256,
+   "kind": "rule"
+  },
+  {
+   "id": "win",
+   "group": "icons",
+   "resource": "Warp030/icons/win",
+   "width": 256,
+   "height": 256,
+   "kind": "job"
+  },
+  {
+   "id": "smash",
+   "group": "icons",
+   "resource": "Warp030/icons/smash",
+   "width": 256,
+   "height": 256,
+   "kind": "job"
+  },
+  {
+   "id": "chase",
+   "group": "icons",
+   "resource": "Warp030/icons/chase",
+   "width": 256,
+   "height": 256,
+   "kind": "job"
+  },
+  {
+   "id": "escape",
+   "group": "icons",
+   "resource": "Warp030/icons/escape",
+   "width": 256,
+   "height": 256,
+   "kind": "job"
+  },
+  {
+   "id": "carry",
+   "group": "icons",
+   "resource": "Warp030/icons/carry",
+   "width": 256,
+   "height": 256,
+   "kind": "job"
+  },
+  {
+   "id": "boss",
+   "group": "icons",
+   "resource": "Warp030/icons/boss",
+   "width": 256,
+   "height": 256,
+   "kind": "job"
+  },
+  {
+   "id": "treble",
+   "group": "icons",
+   "resource": "Warp030/icons/treble",
+   "width": 256,
+   "height": 256,
+   "kind": "band"
+  },
+  {
+   "id": "bass",
+   "group": "icons",
+   "resource": "Warp030/icons/bass",
+   "width": 256,
+   "height": 256,
+   "kind": "band"
+  },
+  {
+   "id": "alto",
+   "group": "icons",
+   "resource": "Warp030/icons/alto",
+   "width": 256,
+   "height": 256,
+   "kind": "band"
+  },
+  {
+   "id": "tenor",
+   "group": "icons",
+   "resource": "Warp030/icons/tenor",
+   "width": 256,
+   "height": 256,
+   "kind": "band"
+  },
+  {
+   "id": "reed",
+   "group": "icons",
+   "resource": "Warp030/icons/reed",
+   "width": 256,
+   "height": 256,
+   "kind": "band"
+  },
+  {
+   "id": "star_empty",
+   "group": "icons",
+   "resource": "Warp030/icons/star_empty",
+   "width": 128,
+   "height": 128,
+   "kind": "extra"
+  },
+  {
+   "id": "star_filled",
+   "group": "icons",
+   "resource": "Warp030/icons/star_filled",
+   "width": 128,
+   "height": 128,
+   "kind": "extra"
+  },
+  {
+   "id": "padlock",
+   "group": "icons",
+   "resource": "Warp030/icons/padlock",
+   "width": 256,
+   "height": 256,
+   "kind": "extra"
+  },
+  {
+   "id": "new",
+   "group": "icons",
+   "resource": "Warp030/icons/new",
+   "width": 256,
+   "height": 256,
+   "kind": "extra"
+  },
+  {
+   "id": "terminal_velocity",
+   "group": "patches",
+   "resource": "Warp030/patches/terminal_velocity",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "paper_plane",
+   "group": "patches",
+   "resource": "Warp030/patches/paper_plane",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "low_pass",
+   "group": "patches",
+   "resource": "Warp030/patches/low_pass",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "icarus",
+   "group": "patches",
+   "resource": "Warp030/patches/icarus",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "road_crew",
+   "group": "patches",
+   "resource": "Warp030/patches/road_crew",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "warp_core",
+   "group": "patches",
+   "resource": "Warp030/patches/warp_core",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "drive_by",
+   "group": "patches",
+   "resource": "Warp030/patches/drive_by",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "mosh",
+   "group": "patches",
+   "resource": "Warp030/patches/mosh",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "full_stack",
+   "group": "patches",
+   "resource": "Warp030/patches/full_stack",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "last_call",
+   "group": "patches",
+   "resource": "Warp030/patches/last_call",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "eleven",
+   "group": "patches",
+   "resource": "Warp030/patches/eleven",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "harmony",
+   "group": "patches",
+   "resource": "Warp030/patches/harmony",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "podium",
+   "group": "patches",
+   "resource": "Warp030/patches/podium",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "winner",
+   "group": "patches",
+   "resource": "Warp030/patches/winner",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "gold_record",
+   "group": "patches",
+   "resource": "Warp030/patches/gold_record",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "clean_set",
+   "group": "patches",
+   "resource": "Warp030/patches/clean_set",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "needle_drop",
+   "group": "patches",
+   "resource": "Warp030/patches/needle_drop",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "return_to_sender",
+   "group": "patches",
+   "resource": "Warp030/patches/return_to_sender",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "band_practice",
+   "group": "patches",
+   "resource": "Warp030/patches/band_practice",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "mix_master",
+   "group": "patches",
+   "resource": "Warp030/patches/mix_master",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "photo_finish",
+   "group": "patches",
+   "resource": "Warp030/patches/photo_finish",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "crowd_surf",
+   "group": "patches",
+   "resource": "Warp030/patches/crowd_surf",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "stage_crasher",
+   "group": "patches",
+   "resource": "Warp030/patches/stage_crasher",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "top_of_the_bill",
+   "group": "patches",
+   "resource": "Warp030/patches/top_of_the_bill",
+   "width": 384,
+   "height": 384
+  },
+  {
+   "id": "top_of_the_bill_steel",
+   "group": "patches",
+   "resource": "Warp030/patches/top_of_the_bill_steel",
+   "width": 384,
+   "height": 384,
+   "plate": "steel",
+   "of": "top_of_the_bill"
+  },
+  {
+   "id": "top_of_the_bill_brass",
+   "group": "patches",
+   "resource": "Warp030/patches/top_of_the_bill_brass",
+   "width": 384,
+   "height": 384,
+   "plate": "brass",
+   "of": "top_of_the_bill"
+  },
+  {
+   "id": "top_of_the_bill_gold",
+   "group": "patches",
+   "resource": "Warp030/patches/top_of_the_bill_gold",
+   "width": 384,
+   "height": 384,
+   "plate": "gold",
+   "of": "top_of_the_bill"
+  },
+  {
+   "id": "top_of_the_bill_black",
+   "group": "patches",
+   "resource": "Warp030/patches/top_of_the_bill_black",
+   "width": 384,
+   "height": 384,
+   "plate": "black",
+   "of": "top_of_the_bill"
+  },
+  {
+   "id": "jacket",
+   "group": "jacket",
+   "resource": "Warp030/jacket/jacket",
+   "width": 1536,
+   "height": 1536,
+   "places": "Warp030/jacket/jacket"
+  },
+  {
+   "id": "kit",
+   "group": "peek",
+   "resource": "Warp030/peek/kit",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "gliders",
+   "group": "peek",
+   "resource": "Warp030/peek/gliders",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "outfits",
+   "group": "peek",
+   "resource": "Warp030/peek/outfits",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "paint",
+   "group": "peek",
+   "resource": "Warp030/peek/paint",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "pause",
+   "group": "peek",
+   "resource": "Warp030/peek/pause",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "setlist",
+   "group": "peek",
+   "resource": "Warp030/peek/setlist",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "rules",
+   "group": "peek",
+   "resource": "Warp030/peek/rules",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "settings",
+   "group": "peek",
+   "resource": "Warp030/peek/settings",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "confirm",
+   "group": "peek",
+   "resource": "Warp030/peek/confirm",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "death",
+   "group": "peek",
+   "resource": "Warp030/peek/death",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "error",
+   "group": "peek",
+   "resource": "Warp030/peek/error",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "maps",
+   "group": "peek",
+   "resource": "Warp030/peek/maps",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "results",
+   "group": "peek",
+   "resource": "Warp030/peek/results",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "circuit",
+   "group": "peek",
+   "resource": "Warp030/peek/circuit",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "jacket",
+   "group": "peek",
+   "resource": "Warp030/peek/jacket",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "toybox",
+   "group": "peek",
+   "resource": "Warp030/peek/toybox",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "comfort",
+   "group": "peek",
+   "resource": "Warp030/peek/comfort",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "mixtape",
+   "group": "peek",
+   "resource": "Warp030/peek/mixtape",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "picks",
+   "group": "peek",
+   "resource": "Warp030/peek/picks",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "records",
+   "group": "peek",
+   "resource": "Warp030/peek/records",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "stats",
+   "group": "peek",
+   "resource": "Warp030/peek/stats",
+   "width": 512,
+   "height": 704
+  },
+  {
+   "id": "kit",
+   "group": "backs",
+   "resource": "Warp030/backs/kit",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "gliders",
+   "group": "backs",
+   "resource": "Warp030/backs/gliders",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "outfits",
+   "group": "backs",
+   "resource": "Warp030/backs/outfits",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "paint",
+   "group": "backs",
+   "resource": "Warp030/backs/paint",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "pause",
+   "group": "backs",
+   "resource": "Warp030/backs/pause",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "setlist",
+   "group": "backs",
+   "resource": "Warp030/backs/setlist",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "rules",
+   "group": "backs",
+   "resource": "Warp030/backs/rules",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "settings",
+   "group": "backs",
+   "resource": "Warp030/backs/settings",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "confirm",
+   "group": "backs",
+   "resource": "Warp030/backs/confirm",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "death",
+   "group": "backs",
+   "resource": "Warp030/backs/death",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "error",
+   "group": "backs",
+   "resource": "Warp030/backs/error",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "maps",
+   "group": "backs",
+   "resource": "Warp030/backs/maps",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "results",
+   "group": "backs",
+   "resource": "Warp030/backs/results",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "circuit",
+   "group": "backs",
+   "resource": "Warp030/backs/circuit",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "jacket",
+   "group": "backs",
+   "resource": "Warp030/backs/jacket",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "toybox",
+   "group": "backs",
+   "resource": "Warp030/backs/toybox",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "comfort",
+   "group": "backs",
+   "resource": "Warp030/backs/comfort",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "mixtape",
+   "group": "backs",
+   "resource": "Warp030/backs/mixtape",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "picks",
+   "group": "backs",
+   "resource": "Warp030/backs/picks",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "records",
+   "group": "backs",
+   "resource": "Warp030/backs/records",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "stats",
+   "group": "backs",
+   "resource": "Warp030/backs/stats",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "foes",
+   "group": "pit",
+   "resource": "Warp030/pit/foes",
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "id": "lost_and_found",
+   "group": "pit",
+   "resource": "Warp030/pit/lost_and_found",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "death_by_catering",
+   "group": "pit",
+   "resource": "Warp030/pit/death_by_catering",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "dead_air",
+   "group": "pit",
+   "resource": "Warp030/pit/dead_air",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "after_party",
+   "group": "pit",
+   "resource": "Warp030/pit/after_party",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "on_air",
+   "group": "pit",
+   "resource": "Warp030/pit/on_air",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "pit",
+   "group": "backs",
+   "resource": "Warp030/backs/pit",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "foes_tour",
+   "group": "pit",
+   "resource": "Warp030/pit/foes_tour",
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "id": "deep_cuts",
+   "group": "pit",
+   "resource": "Warp030/pit/deep_cuts",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "space_bar",
+   "group": "pit",
+   "resource": "Warp030/pit/space_bar",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "dead_on_tour",
+   "group": "pit",
+   "resource": "Warp030/pit/dead_on_tour",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "heavy_medieval",
+   "group": "pit",
+   "resource": "Warp030/pit/heavy_medieval",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "block_party",
+   "group": "pit",
+   "resource": "Warp030/pit/block_party",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "home_sweet_home",
+   "group": "pit",
+   "resource": "Warp030/pit/home_sweet_home",
+   "width": 1024,
+   "height": 480
+  },
+  {
+   "id": "secret",
+   "group": "pit",
+   "resource": "Warp030/pit/secret",
+   "width": 1024,
+   "height": 480
+  }
+ ]
+}

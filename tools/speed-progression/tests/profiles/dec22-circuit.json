@@ -1,0 +1,38 @@
+{
+  "schema": "warpspeed.profile/1",
+  "created": "2026-12-23T00:21:36Z",
+  "xp": 324,
+  "career": {
+    "gigs": {
+      "the_heist": {
+        "runs": 1,
+        "done": 1,
+        "stars": 7
+      }
+    }
+  },
+  "counters": {
+    "events": 1,
+    "gig_events": 1,
+    "road_m": 1187,
+    "top_speed": 86,
+    "longest_glide": 29,
+    "biggest_climb": 73,
+    "active_seconds": 36,
+    "patch:terminal_velocity": 1
+  },
+  "unlocked": {
+    "circuit:2": {
+      "at": "2026-12-23T00:22:28Z",
+      "by": "gig-stars:3"
+    },
+    "map:backstage": {
+      "at": "2026-12-23T00:22:28Z",
+      "by": "gig-stars:3"
+    },
+    "outfit:cinder_scout": {
+      "at": "2026-12-23T00:22:28Z",
+      "by": "patch:terminal_velocity"
+    }
+  }
+}
