@@ -1,0 +1,45 @@
+{
+ "id": "wheel",
+ "title": "WHEEL",
+ "card": "",
+ "floor": 6,
+ "size": 0.8,
+ "radius": 0.24,
+ "height": 0.8,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "hub": {
+   "bone": "wheel",
+   "at": [
+    0.0,
+    0.0,
+    0.06
+   ]
+  },
+  "rim": {
+   "bone": "wheel",
+   "at": [
+    0.0,
+    0.345,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 3086
+}

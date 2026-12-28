@@ -1,0 +1,28 @@
+{
+ "id": "shutter",
+ "title": "SHUTTER",
+ "card": "",
+ "floor": 2,
+ "size": 4.0,
+ "radius": 1.2,
+ "height": 4.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "scene",
+ "triangles": 4024
+}

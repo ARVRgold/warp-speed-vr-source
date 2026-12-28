@@ -1,0 +1,37 @@
+{
+ "id": "ticket",
+ "title": "TICKET",
+ "card": "",
+ "floor": 8,
+ "size": 0.28,
+ "radius": 0.084,
+ "height": 0.15,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "grip": {
+   "bone": "a",
+   "at": [
+    0.05,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 364
+}

@@ -1,0 +1,37 @@
+{
+ "id": "potion_tiny",
+ "title": "TINY POTION",
+ "card": "Throw. Duck. Giggle.",
+ "floor": 9,
+ "size": 0.24,
+ "radius": 0.08,
+ "height": 0.24,
+ "accent": [
+  0.478,
+  1.0,
+  0.353
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "neck": {
+   "bone": "cork",
+   "at": [
+    0.0,
+    0.045,
+    0.0
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 1088
+}

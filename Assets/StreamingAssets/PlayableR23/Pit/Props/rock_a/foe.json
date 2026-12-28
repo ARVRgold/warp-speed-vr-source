@@ -1,0 +1,28 @@
+{
+ "id": "rock_a",
+ "title": "ROCK A",
+ "card": "",
+ "floor": 7,
+ "size": 3.0,
+ "radius": 0.8999999999999999,
+ "height": 3.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "scene",
+ "triangles": 2720
+}

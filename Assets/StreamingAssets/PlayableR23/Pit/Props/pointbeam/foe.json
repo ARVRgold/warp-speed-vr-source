@@ -1,0 +1,29 @@
+{
+ "id": "pointbeam",
+ "title": "POINTBEAM",
+ "card": "",
+ "floor": 3,
+ "size": 0.52,
+ "radius": 0.156,
+ "height": 0.52,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "shot",
+ "triangles": 216,
+ "spin": "none"
+}

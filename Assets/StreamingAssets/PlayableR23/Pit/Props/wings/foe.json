@@ -1,0 +1,28 @@
+{
+ "id": "wings",
+ "title": "WINGS",
+ "card": "",
+ "floor": 5,
+ "size": 1.4,
+ "radius": 0.42,
+ "height": 0.95,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "scene",
+ "triangles": 3672
+}

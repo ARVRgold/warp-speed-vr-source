@@ -1,0 +1,28 @@
+{
+ "id": "plate",
+ "title": "PLATE",
+ "card": "",
+ "floor": 2,
+ "size": 0.28,
+ "radius": 0.084,
+ "height": 0.11,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "scene",
+ "triangles": 1680
+}

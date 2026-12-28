@@ -1,0 +1,53 @@
+{
+ "id": "shovel",
+ "title": "SHOVEL",
+ "card": "",
+ "floor": 8,
+ "size": 1.25,
+ "radius": 0.375,
+ "height": 1.25,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "grip": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.85,
+    0.0
+   ]
+  },
+  "grip2": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.585,
+    0.0
+   ]
+  },
+  "tip": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 1766
+}

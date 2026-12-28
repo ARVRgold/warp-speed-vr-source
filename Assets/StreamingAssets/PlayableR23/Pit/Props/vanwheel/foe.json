@@ -1,0 +1,53 @@
+{
+ "id": "vanwheel",
+ "title": "VANWHEEL",
+ "card": "",
+ "floor": 8,
+ "size": 0.46,
+ "radius": 0.138,
+ "height": 0.46,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "gripL": {
+   "bone": "wheel",
+   "at": [
+    -0.2,
+    0.0,
+    0.0
+   ]
+  },
+  "gripR": {
+   "bone": "wheel",
+   "at": [
+    0.2,
+    0.0,
+    0.0
+   ]
+  },
+  "nose": {
+   "bone": "wheel",
+   "at": [
+    0.0,
+    0.0,
+    0.08
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 2516
+}

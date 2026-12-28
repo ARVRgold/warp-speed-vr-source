@@ -1,0 +1,37 @@
+{
+ "id": "playpedal_b",
+ "title": "PLAYPEDAL B",
+ "card": "",
+ "floor": 11,
+ "size": 0.34,
+ "radius": 0.17,
+ "height": 0.2,
+ "accent": [
+  0.184,
+  0.553,
+  1.0
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "top": {
+   "bone": "cap",
+   "at": [
+    0.0,
+    0.052,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 1288
+}

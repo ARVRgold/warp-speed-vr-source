@@ -1,0 +1,45 @@
+{
+ "id": "walkie",
+ "title": "WALKIE",
+ "card": "",
+ "floor": 11,
+ "size": 17.0,
+ "radius": 7.0,
+ "height": 4.6,
+ "accent": [
+  1.0,
+  0.541,
+  0.165
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "speaker": {
+   "bone": "body",
+   "at": [
+    0.0,
+    2.3,
+    1.35
+   ]
+  },
+  "mouth": {
+   "bone": "body",
+   "at": [
+    0.0,
+    2.3,
+    1.35
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 4480
+}

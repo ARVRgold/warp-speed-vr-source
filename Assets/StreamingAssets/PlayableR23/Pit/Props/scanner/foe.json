@@ -1,0 +1,28 @@
+{
+ "id": "scanner",
+ "title": "SCANNER",
+ "card": "",
+ "floor": 3,
+ "size": 3.2,
+ "radius": 0.96,
+ "height": 2.8,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "scene",
+ "triangles": 8008
+}

@@ -1,0 +1,28 @@
+{
+ "id": "party_bill_3",
+ "title": "OFFICE PARTY",
+ "card": "",
+ "floor": null,
+ "size": 1.5,
+ "radius": 0.44999999999999996,
+ "height": 1.5,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "scene",
+ "triangles": 204
+}

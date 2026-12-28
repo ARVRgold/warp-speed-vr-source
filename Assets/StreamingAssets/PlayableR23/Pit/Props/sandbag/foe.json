@@ -1,0 +1,29 @@
+{
+ "id": "sandbag",
+ "title": "SANDBAG",
+ "card": "",
+ "floor": 5,
+ "size": 0.48,
+ "radius": 0.144,
+ "height": 0.48,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "shot",
+ "triangles": 600,
+ "spin": "x"
+}

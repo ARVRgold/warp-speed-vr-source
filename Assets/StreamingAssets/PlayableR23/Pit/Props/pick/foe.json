@@ -1,0 +1,28 @@
+{
+ "id": "pick",
+ "title": "GOLDEN PICK",
+ "card": "Lost in 1974, still warm.",
+ "floor": 0,
+ "size": 0.18,
+ "radius": 0.07,
+ "height": 0.18,
+ "accent": [
+  1.0,
+  0.824,
+  0.122
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "thing",
+ "triangles": 1470
+}

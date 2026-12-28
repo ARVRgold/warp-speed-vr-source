@@ -1,0 +1,42 @@
+{
+ "id": "redbutton",
+ "title": "REDBUTTON",
+ "card": "",
+ "floor": 5,
+ "size": 0.38,
+ "radius": 0.11399999999999999,
+ "height": 0.22,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [
+  {
+   "bone": "all",
+   "shape": "sphere",
+   "at": [
+    0.0,
+    0.1,
+    0.0
+   ],
+   "size": [
+    0.24
+   ],
+   "kind": "weak"
+  }
+ ],
+ "points": {},
+ "kind": "scene",
+ "triangles": 884
+}

@@ -1,0 +1,37 @@
+{
+ "id": "pan",
+ "title": "FRYING PAN",
+ "card": "Real pig iron.",
+ "floor": 2,
+ "size": 0.7,
+ "radius": 0.18,
+ "height": 0.7,
+ "accent": [
+  1.0,
+  0.478,
+  0.612
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "face": {
+   "bone": "disk",
+   "at": [
+    0.0,
+    0.17,
+    0.0
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 6060
+}

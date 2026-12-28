@@ -1,0 +1,37 @@
+{
+ "id": "theremin",
+ "title": "THEREMIN GLOVES",
+ "card": "Hands apart: a choir. Hands together: a sentence.",
+ "floor": 0,
+ "size": 0.3,
+ "radius": 0.12,
+ "height": 0.3,
+ "accent": [
+  0.722,
+  1.0,
+  0.165
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "tip": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.158,
+    0.034
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 6932
+}

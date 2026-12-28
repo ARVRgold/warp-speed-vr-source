@@ -1,0 +1,37 @@
+{
+ "id": "pedallamp",
+ "title": "PEDALLAMP",
+ "card": "",
+ "floor": 11,
+ "size": 1.1,
+ "radius": 0.33,
+ "height": 1.1,
+ "accent": [
+  0.361,
+  1.0,
+  0.541
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "lamp": {
+   "bone": "gem",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 1484
+}

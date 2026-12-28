@@ -1,0 +1,37 @@
+{
+ "id": "poster_circuit",
+ "title": "POSTER CIRCUIT",
+ "card": "",
+ "floor": 5,
+ "size": 2.45,
+ "radius": 0.735,
+ "height": 2.42,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "middle": {
+   "bone": "frame",
+   "at": [
+    0.0,
+    0.88,
+    0.06
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 2812
+}

@@ -1,0 +1,28 @@
+{
+ "id": "party_tone",
+ "title": "PARTY TONE",
+ "card": "",
+ "floor": 4,
+ "size": 5.0,
+ "radius": 1.5,
+ "height": 4.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "scene",
+ "triangles": 1354
+}

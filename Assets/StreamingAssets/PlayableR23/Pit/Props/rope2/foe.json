@@ -1,0 +1,37 @@
+{
+ "id": "rope2",
+ "title": "ROPE2",
+ "card": "",
+ "floor": 10,
+ "size": 2.0,
+ "radius": 0.12,
+ "height": 2.0,
+ "accent": [
+  1.0,
+  0.839,
+  0.102
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "grip": {
+   "bone": "grip",
+   "at": [
+    0.0,
+    -0.26,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 1130
+}

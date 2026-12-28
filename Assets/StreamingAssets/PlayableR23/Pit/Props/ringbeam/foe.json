@@ -1,0 +1,28 @@
+{
+ "id": "ringbeam",
+ "title": "RINGBEAM",
+ "card": "",
+ "floor": 5,
+ "size": 1.2,
+ "radius": 0.36,
+ "height": 1.2,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "shot",
+ "triangles": 1044
+}

@@ -1,0 +1,45 @@
+{
+ "id": "trophystand",
+ "title": "TROPHYSTAND",
+ "card": "",
+ "floor": 11,
+ "size": 9.0,
+ "radius": 4.4,
+ "height": 2.2,
+ "accent": [
+  1.0,
+  0.839,
+  0.102
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "pad": {
+   "bone": "pad",
+   "at": [
+    0.0,
+    0.28,
+    0.0
+   ]
+  },
+  "top": {
+   "bone": "root",
+   "at": [
+    0.0,
+    2.2,
+    -0.9
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 2588
+}

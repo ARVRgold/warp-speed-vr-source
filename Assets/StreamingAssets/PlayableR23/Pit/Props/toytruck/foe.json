@@ -1,0 +1,69 @@
+{
+ "id": "toytruck",
+ "title": "TOYTRUCK",
+ "card": "",
+ "floor": 11,
+ "size": 4.6,
+ "radius": 1.6,
+ "height": 2.3,
+ "accent": [
+  1.0,
+  0.29,
+  0.227
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "seat1": {
+   "bone": "body",
+   "at": [
+    -0.42,
+    0.34,
+    -0.95
+   ]
+  },
+  "seat2": {
+   "bone": "body",
+   "at": [
+    0.42,
+    0.34,
+    -1.75
+   ]
+  },
+  "bed": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.34,
+    -1.34
+   ]
+  },
+  "hood": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.8,
+    1.45
+   ]
+  },
+  "hook": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.1,
+    -2.62
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 7408
+}

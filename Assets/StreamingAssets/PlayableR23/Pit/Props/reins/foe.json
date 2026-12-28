@@ -1,0 +1,37 @@
+{
+ "id": "reins",
+ "title": "REINS",
+ "card": "She steers. You suggest.",
+ "floor": 9,
+ "size": 0.7,
+ "radius": 0.1,
+ "height": 0.7,
+ "accent": [
+  0.208,
+  0.91,
+  1.0
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "end": {
+   "bone": "end",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 2094
+}

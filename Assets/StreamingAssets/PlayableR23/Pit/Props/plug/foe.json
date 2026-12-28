@@ -1,0 +1,53 @@
+{
+ "id": "plug",
+ "title": "THE PLUG",
+ "card": "Two teeth. One purpose.",
+ "floor": 10,
+ "size": 0.95,
+ "radius": 0.2,
+ "height": 0.6,
+ "accent": [
+  0.478,
+  0.353,
+  1.0
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "gripL": {
+   "bone": "root",
+   "at": [
+    -0.48,
+    0.0,
+    0.0
+   ]
+  },
+  "gripR": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "tip": {
+   "bone": "nose",
+   "at": [
+    0.0,
+    0.0,
+    0.29
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 3510
+}

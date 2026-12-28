@@ -1,0 +1,37 @@
+{
+ "id": "window",
+ "title": "WINDOW",
+ "card": "",
+ "floor": 6,
+ "size": 6.0,
+ "radius": 1.7999999999999998,
+ "height": 3.5,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "hole": {
+   "bone": "pane",
+   "at": [
+    0.35,
+    0.15,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 1820
+}

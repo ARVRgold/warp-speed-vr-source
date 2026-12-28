@@ -1,0 +1,28 @@
+{
+ "id": "ring",
+ "title": "RING",
+ "card": "",
+ "floor": 5,
+ "size": 2.6,
+ "radius": 0.78,
+ "height": 1.4,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "scene",
+ "triangles": 4914
+}

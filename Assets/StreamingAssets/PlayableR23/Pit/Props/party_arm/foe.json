@@ -1,0 +1,45 @@
+{
+ "id": "party_arm",
+ "title": "PARTY ARM",
+ "card": "",
+ "floor": 4,
+ "size": 9.0,
+ "radius": 2.6999999999999997,
+ "height": 5.0,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "labelA": {
+   "bone": "recA",
+   "at": [
+    0.0,
+    -0.053,
+    -0.053
+   ]
+  },
+  "labelB": {
+   "bone": "recB",
+   "at": [
+    0.0,
+    -0.053,
+    0.053
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 6644
+}

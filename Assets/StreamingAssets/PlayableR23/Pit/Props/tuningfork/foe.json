@@ -1,0 +1,61 @@
+{
+ "id": "tuningfork",
+ "title": "TUNING FORK",
+ "card": "Two prongs, one note, everybody is sorry.",
+ "floor": 6,
+ "size": 1.5,
+ "radius": 0.2,
+ "height": 1.5,
+ "accent": [
+  0.208,
+  0.91,
+  1.0
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "tip": {
+   "bone": "yoke",
+   "at": [
+    0.0,
+    0.73,
+    0.0
+   ]
+  },
+  "tip1": {
+   "bone": "tL",
+   "at": [
+    -0.006,
+    0.25,
+    0.0
+   ]
+  },
+  "tip2": {
+   "bone": "tR",
+   "at": [
+    0.006,
+    0.25,
+    0.0
+   ]
+  },
+  "mouth": {
+   "bone": "yoke",
+   "at": [
+    0.0,
+    0.048,
+    -0.06
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 4880
+}

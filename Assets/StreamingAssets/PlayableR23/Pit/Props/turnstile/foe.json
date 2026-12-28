@@ -1,0 +1,45 @@
+{
+ "id": "turnstile",
+ "title": "TURNSTILE",
+ "card": "",
+ "floor": 8,
+ "size": 1.2,
+ "radius": 0.36,
+ "height": 1.2,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "slot": {
+   "bone": "head",
+   "at": [
+    0.0,
+    0.195,
+    0.25
+   ]
+  },
+  "arm": {
+   "bone": "rotor",
+   "at": [
+    -0.5,
+    0.0,
+    0.05
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 3586
+}

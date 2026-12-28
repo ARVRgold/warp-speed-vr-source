@@ -1,0 +1,45 @@
+{
+ "id": "shirtgun",
+ "title": "T-SHIRT CANNON",
+ "card": "One size hits all.",
+ "floor": 0,
+ "size": 0.74,
+ "radius": 0.2,
+ "height": 0.74,
+ "accent": [
+  1.0,
+  0.4,
+  0.753
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "muzzle": {
+   "bone": "gun",
+   "at": [
+    0.0,
+    0.0,
+    0.39
+   ]
+  },
+  "pump": {
+   "bone": "pump",
+   "at": [
+    0.0,
+    -0.03,
+    0.0
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 6988
+}

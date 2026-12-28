@@ -1,0 +1,29 @@
+{
+ "id": "paperbag",
+ "title": "PAPERBAG",
+ "card": "",
+ "floor": 5,
+ "size": 0.25,
+ "radius": 0.075,
+ "height": 0.25,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "shot",
+ "triangles": 224,
+ "spin": "x"
+}

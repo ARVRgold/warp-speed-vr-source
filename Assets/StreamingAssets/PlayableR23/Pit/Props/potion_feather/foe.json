@@ -1,0 +1,37 @@
+{
+ "id": "potion_feather",
+ "title": "FEATHER POTION",
+ "card": "Throw. Duck. Giggle.",
+ "floor": 9,
+ "size": 0.32,
+ "radius": 0.08,
+ "height": 0.32,
+ "accent": [
+  0.29,
+  0.753,
+  1.0
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "neck": {
+   "bone": "cork",
+   "at": [
+    0.0,
+    0.04,
+    0.0
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 1892
+}

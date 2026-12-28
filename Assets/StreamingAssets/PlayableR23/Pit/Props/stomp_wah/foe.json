@@ -1,0 +1,37 @@
+{
+ "id": "stomp_wah",
+ "title": "STOMP WAH",
+ "card": "",
+ "floor": 11,
+ "size": 1.7,
+ "radius": 0.85,
+ "height": 0.95,
+ "accent": [
+  0.353,
+  0.847,
+  0.18
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "top": {
+   "bone": "cap",
+   "at": [
+    0.0,
+    0.3,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 2784
+}

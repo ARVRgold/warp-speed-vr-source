@@ -1,0 +1,28 @@
+{
+ "id": "ringshot",
+ "title": "RINGSHOT",
+ "card": "",
+ "floor": 7,
+ "size": 4.3,
+ "radius": 1.2899999999999998,
+ "height": 4.3,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "shot",
+ "triangles": 2568
+}

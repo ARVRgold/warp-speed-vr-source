@@ -1,0 +1,45 @@
+{
+ "id": "washer",
+ "title": "WASHER",
+ "card": "",
+ "floor": 10,
+ "size": 1.1,
+ "radius": 0.48,
+ "height": 1.12,
+ "accent": [
+  0.227,
+  0.816,
+  0.941
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "door": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.47,
+    0.36
+   ]
+  },
+  "top": {
+   "bone": "body",
+   "at": [
+    0.0,
+    0.97,
+    0.0
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 3196
+}

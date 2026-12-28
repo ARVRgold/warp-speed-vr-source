@@ -1,0 +1,37 @@
+{
+ "id": "shield",
+ "title": "THE SHIELD",
+ "card": "Push. It pushes back.",
+ "floor": 9,
+ "size": 0.64,
+ "radius": 0.3,
+ "height": 0.64,
+ "accent": [
+  0.208,
+  0.91,
+  1.0
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "face": {
+   "bone": "box",
+   "at": [
+    0.0,
+    -0.03,
+    0.045
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 5566
+}

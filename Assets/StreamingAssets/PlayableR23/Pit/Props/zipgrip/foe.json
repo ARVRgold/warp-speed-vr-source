@@ -1,0 +1,37 @@
+{
+ "id": "zipgrip",
+ "title": "ZIP GRIP",
+ "card": "Hold on.",
+ "floor": 9,
+ "size": 0.34,
+ "radius": 0.12,
+ "height": 0.34,
+ "accent": [
+  0.208,
+  0.91,
+  1.0
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "ring": {
+   "bone": "root",
+   "at": [
+    0.0,
+    0.254,
+    0.0
+   ]
+  }
+ },
+ "kind": "hand",
+ "triangles": 1156
+}

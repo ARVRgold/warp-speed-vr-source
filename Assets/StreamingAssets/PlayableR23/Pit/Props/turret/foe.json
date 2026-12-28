@@ -1,0 +1,61 @@
+{
+ "id": "turret",
+ "title": "TURRET",
+ "card": "",
+ "floor": 7,
+ "size": 1.9,
+ "radius": 0.57,
+ "height": 1.45,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "muzzle1": {
+   "bone": "hornL",
+   "at": [
+    0.0,
+    0.0,
+    0.76
+   ]
+  },
+  "muzzle2": {
+   "bone": "hornR",
+   "at": [
+    0.0,
+    0.0,
+    0.76
+   ]
+  },
+  "grip1": {
+   "bone": "pitch",
+   "at": [
+    -0.335,
+    -0.02,
+    -0.52
+   ]
+  },
+  "grip2": {
+   "bone": "pitch",
+   "at": [
+    0.335,
+    -0.02,
+    -0.52
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 7212
+}

@@ -1,0 +1,28 @@
+{
+ "id": "radio",
+ "title": "RADIO",
+ "card": "",
+ "floor": 1,
+ "size": 0.46,
+ "radius": 0.138,
+ "height": 0.46,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {},
+ "kind": "scene",
+ "triangles": 2902
+}

@@ -1,0 +1,61 @@
+{
+ "id": "scooter",
+ "title": "SCOOTER",
+ "card": "",
+ "floor": 6,
+ "size": 1.15,
+ "radius": 0.345,
+ "height": 0.62,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "gripL": {
+   "bone": "bar",
+   "at": [
+    -0.31,
+    0.08,
+    -0.108
+   ]
+  },
+  "gripR": {
+   "bone": "bar",
+   "at": [
+    0.31,
+    0.08,
+    -0.108
+   ]
+  },
+  "prop": {
+   "bone": "prop",
+   "at": [
+    0.0,
+    0.0,
+    -0.09
+   ]
+  },
+  "lamp": {
+   "bone": "all",
+   "at": [
+    0.0,
+    0.185,
+    0.25
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 3632
+}

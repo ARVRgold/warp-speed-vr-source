@@ -1,0 +1,69 @@
+{
+ "id": "wormtail",
+ "title": "WORMTAIL",
+ "card": "",
+ "floor": 8,
+ "size": 5.5,
+ "radius": 1.65,
+ "height": 1.7,
+ "accent": [
+  1.0,
+  0.31,
+  0.627
+ ],
+ "stride": 0.0,
+ "stats": {
+  "hp": 1,
+  "speed": 0
+ },
+ "aim": "",
+ "aimLimit": [
+  60,
+  35
+ ],
+ "hit": [],
+ "points": {
+  "gripL": {
+   "bone": "n8",
+   "at": [
+    -0.586,
+    0.0,
+    0.2473
+   ]
+  },
+  "gripR": {
+   "bone": "n8",
+   "at": [
+    0.586,
+    0.0,
+    0.2473
+   ]
+  },
+  "grip2L": {
+   "bone": "n10",
+   "at": [
+    -0.5033,
+    0.0,
+    -0.1909
+   ]
+  },
+  "grip2R": {
+   "bone": "n10",
+   "at": [
+    0.5033,
+    0.0,
+    -0.1909
+   ]
+  },
+  "tip": {
+   "bone": "n11",
+   "at": [
+    0.0,
+    0.0,
+    0.87
+   ]
+  }
+ },
+ "kind": "scene",
+ "triangles": 5392
+}
